@@ -1,4 +1,4 @@
-# Ordre du jour de la prochaine réunion
+## Ordre du jour de la prochaine réunion
 
 - Gestion des retours utilisateurs (sugar track)
   * qui le fait ?
@@ -12,3 +12,5 @@
     - InVision
   * Autres
     - Gestion de emails
+
+## Historique
