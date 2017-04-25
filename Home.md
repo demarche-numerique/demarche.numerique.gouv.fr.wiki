@@ -1,1 +1,4 @@
-Welcome to the tps wiki!
+# Réunions
+
+- [[Réunion de priorisation]], tous les lundis à 10 h 15
+- [[Stand-ups]], du mardi au jeudi à 10 h 15
