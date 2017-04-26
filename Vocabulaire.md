@@ -25,14 +25,14 @@
 
 ## Objets
 
-- **Procédure**, constituée :
+- **Procédure**, créée par un *administrateur*, constituée :
   * D'un **formulaire**
   * D'**annotations privées**
   * D'**avis**
   * D'un **fil de discussion**
   * Elle est créée par un **organisme**
 
-- **Dossier**, réponse à une procédure constitué :
+- **Dossier**, réponse à une procédure par un *usager* constituée :
   * D'une **demande** (*formulaire* rempli)
   * D'**annotations privées**
   * D'**avis**
