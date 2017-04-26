@@ -33,7 +33,7 @@
   * Elle est créée par un **organisme**
 
 - **Dossier**, réponse à une procédure constitué :
-  * D'une **demande** (**formulaire** rempli)
+  * D'une **demande** (*formulaire* rempli)
   * D'**annotations privées**
   * D'**avis**
   * D'un **fil de discussion**
