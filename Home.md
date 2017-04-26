@@ -6,3 +6,7 @@
 # Règles de développement
 
 - [[Workflow Git]]
+
+# Style guides
+
+- [[Vocabulaire]]
