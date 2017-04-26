@@ -7,6 +7,10 @@
 
 ## Historique
 
+### 26/04/2017
+
+- Pas d'annonces / de décisions
+
 ### 25/04/2017
 
 - Le stand-up devient quotidien 10 h 15
