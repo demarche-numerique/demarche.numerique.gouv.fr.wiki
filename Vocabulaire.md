@@ -32,8 +32,8 @@
   * D'un **fil de discussion**
   * Elle est créée par un **organisme**
 
-- **Dossier**, réponse à une procédure par un *usager* constituée :
-  * D'une **demande** (*formulaire* rempli)
+- **Dossier**, instance d'une *procédure* constituée :
+  * D'une **demande** (*formulaire* rempli par un *usager*)
   * D'**annotations privées**
   * D'**avis**
   * D'un **fil de discussion**
