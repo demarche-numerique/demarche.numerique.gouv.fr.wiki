@@ -10,7 +10,7 @@
   * Peut instruire des *dossiers*
 
 - **Usager**
-  * Peut remplir à un *formulaire en ligne*, qui sera la *demande* de son *dossier*
+  * Peut remplir un *formulaire en ligne*, qui sera la *demande* de son *dossier*
   * Il peut s'agir :
     - d'une **personne privée**
     - d'une **personne morale** (entreprise, organisme public, association)
