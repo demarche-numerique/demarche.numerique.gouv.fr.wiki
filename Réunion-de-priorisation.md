@@ -1,11 +1,19 @@
 ## Ordre du jour de la prochaine réunion
 
+
+
+## Historique
+
+### 2017-05-02
+
+#### Ordre du jour
+
 - Gestion des retours utilisateurs (sugar track)
   * qui le fait ?
   * confidentialité
   * sujet annexe : gestion d'emails partagés
 - Déterminer pour l'API, les fichiers exportés, et l'interface du site (tableau, détails...) la classification de l'ordre d'affichage des données
-- Tout le monde a vocation à faire du produit PO
+- Tout le monde a vocation à faire du produit
 - Outils payants (de quoi a-t-on besoin ? comment on paye ?)
   * Dev
   * Design
@@ -13,4 +21,15 @@
   * Autres
     - Gestion de emails
 
-## Historique
+#### Décisions
+
+- Proposer un pot avec la DSI de la DJEBVA pour discuter du fait qu’ils veulent nous forker
+- Avoir un process de mise en prod
+- Ordre des modèles : Marine, Grégoire et Ivan font un atelier
+- Réunion de formalisation des process d'acquisition (Ivan, Sebastian) + retravailler les CGU pour se blinder
+- Gestion des retours utilisateurs : pas de problèmes pour le moment, on laisse tel quel, on verra plus tard :
+  * si besoin d'un outil des gestion d'inbox partagée
+  * si besoin de règles pour le tracking des issues / bugs / sugar
+- Outils payants : si on a besoin, une personne s'abonne elle-même et refacture à Octo
+- Mathieu planifie un point sur l'infra (avec API Entreprise)
+- Préparation du Boost Camp : Ivan fait un évènement
