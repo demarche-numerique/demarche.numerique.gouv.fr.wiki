@@ -23,7 +23,7 @@
 
 #### Décisions
 
-- Proposer un pot avec la DSI de la DJEBVA pour discuter du fait qu’ils veulent nous forker
+- Proposer un pot avec la DSI de la DJEBVA pour discuter du fait qu’ils veulent nous forker : Philippe s'en charge
 - Avoir un process de mise en prod
 - Ordre des modèles : Marine, Grégoire et Ivan font un atelier
 - Réunion de formalisation des process d'acquisition (Ivan, Sebastian) + retravailler les CGU pour se blinder
