@@ -6,6 +6,7 @@
 #### Ordre du jour
 
 - Cartographier la concurrence pour améliorer notre produit et l'acquisition ?
+- En septembre il y a des chances de médiatisation autour des startups d'État -> risque de DDOS et intrusions + fort
 
 ## Historique
 
