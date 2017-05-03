@@ -1,6 +1,11 @@
 ## Ordre du jour de la prochaine réunion
 
 
+### 2017-05-08
+
+#### Ordre du jour
+
+- Cartographier la concurrence pour améliorer notre produit et l'acquisition ?
 
 ## Historique
 
