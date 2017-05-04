@@ -1,3 +1,7 @@
+## Nom et typographie du produit
+
+Téléprocédures Simplifiées
+
 ## Roles / profils / comptes
 
 - **Super administrateur**
