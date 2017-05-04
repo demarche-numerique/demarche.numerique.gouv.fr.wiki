@@ -7,6 +7,7 @@
 
 - Cartographier la concurrence pour améliorer notre produit et l'acquisition ?
 - En septembre la médiatisation des startups d'État augmentera -> risque de DDOS et intrusions + fort. Quelles mesures prendre ?
+- Feature de newsletter ?
 
 ## Historique
 
