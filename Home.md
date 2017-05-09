@@ -10,3 +10,7 @@
 # Style guides
 
 - [[Vocabulaire]]
+
+# Connaissances
+
+- [[Solutions similaires]]
