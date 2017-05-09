@@ -43,7 +43,7 @@
   * Autres
     - Gestion de emails
 
-#### Décisions
+#### Actions
 
 - ~~Proposer un pot avec la DSI de la DJEBVA pour discuter du fait qu’ils veulent nous forker : Philippe s'en charge~~
 - ~~Avoir un process de mise en prod~~
