@@ -9,6 +9,15 @@
 - En septembre la médiatisation des startups d'État augmentera -> risque de DDOS et intrusions + fort. Quelles mesures prendre ?
 - Feature de newsletter ?
 
+#### Actions
+- Ecrire page wiki sur le processus de mise en prod / communication 
+- Mettre un timer pour les standups (Tous)
+- Avoir formalisé de acquisition / transformation (Ivan)
+- Point technique à organiser (Greg)
+- Tests UX mercredi 10/05 (Marine)
+- Organiser un point en interne pour présenter TPS (Philippe)
+- 
+
 ## Historique
 
 ### 2017-05-02
