@@ -22,7 +22,7 @@
 - Dire sur notre page que c’est gratuit -> réunion pour savoir si on le fait ou pas (Ivan)
 - Ajouter un label “engagement” aux issues et mettre la date / le détail / la personne auprès de qui on s’engage en commentaire (Mathieu)
 - Phase 2 -> fort trafic potentiel -> faire une réunion avec d’autres de BetaGouv -> en parler au stand-up de l’incubateur (Simon ou Grégoire)
-- Adapter le Github Project pour qu'il reflète la roadmap
+- Adapter le Github Project pour qu'il reflète la roadmap (Mathieu)
 
 ## Historique
 
