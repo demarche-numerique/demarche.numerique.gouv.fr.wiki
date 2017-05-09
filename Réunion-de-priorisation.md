@@ -45,13 +45,13 @@
 
 #### Décisions
 
-- Proposer un pot avec la DSI de la DJEBVA pour discuter du fait qu’ils veulent nous forker : Philippe s'en charge
-- Avoir un process de mise en prod
-- Ordre des modèles : Marine, Grégoire et Ivan font un atelier
-- Réunion de formalisation des process d'acquisition (Ivan, Sebastian) + retravailler les CGU pour se blinder
-- Gestion des retours utilisateurs : pas de problèmes pour le moment, on laisse tel quel, on verra plus tard :
-  * si besoin d'un outil des gestion d'inbox partagée
-  * si besoin de règles pour le tracking des issues / bugs / sugar
-- Outils payants : si on a besoin, une personne s'abonne elle-même et refacture à Octo
-- Mathieu planifie un point sur l'infra (avec API Entreprise)
-- Préparation du Boost Camp : Ivan fait un évènement
+- ~~Proposer un pot avec la DSI de la DJEBVA pour discuter du fait qu’ils veulent nous forker : Philippe s'en charge~~
+- ~~Avoir un process de mise en prod~~
+- ~~Ordre des modèles : Marine, Grégoire et Ivan font un atelier~~
+- ~~Réunion de formalisation des process d'acquisition (Ivan, Sebastian) + retravailler les CGU pour se blinder~~
+- ~~Gestion des retours utilisateurs : pas de problèmes pour le moment, on laisse tel quel, on verra plus tard :~~
+  * ~~si besoin d'un outil des gestion d'inbox partagée~~
+  * ~~si besoin de règles pour le tracking des issues / bugs / sugar~~
+- ~~Outils payants : si on a besoin, une personne s'abonne elle-même et refacture à Octo~~
+- ~~Mathieu planifie un point sur l'infra (avec API Entreprise)~~
+- ~~Préparation du Boost Camp : Ivan fait un évènement~~
