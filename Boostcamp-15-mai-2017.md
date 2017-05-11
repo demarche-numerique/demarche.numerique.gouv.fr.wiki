@@ -11,12 +11,15 @@
 - 9 h 30 - 9 h 45 : Accueil
 - 9 h 45 - 10h15 : point sur le dispositif, nouvelles fonctionnalités, présentation des nouveaux outils d’information et de suivi du projet en ligne qui permettra à chacun de suivre l’avancement du projet.
   * Présentation du produit **(Ivan)**
-  * Statistiques de l'état d'avancement : Page /stats **(Philippe)**
+  * Statistiques de l'état d'avancement **(Philippe)**
+    - 
+    - Page /stats 
   * Nouveautés : Page Releases Github **(Mathieu)**
   * Roadmap
-    - Features et GitHub Project **(Mathieu)**
-    - nouvelle UX progressive **(Marine)**
-  * Vue des issues **(Grégoire)**
+    - Features  **(Mathieu)**
+    - GitHub Project **(Mathieu)**
+    - Vue des issues **(Mathieu)**
+    - Nouvelle UX, mise en place progressivement **(Marine)**
 - 10 h 15 - 10 h 30 **(Utilisateurs)** : Retour sur les premiers déploiements (témoignages)
 - 10 h 30 à 12 h 30 : Travail en atelier.
 Il est proposé d’organiser quatre ateliers, selon les attentes et les besoins des participants, autour des thèmes suivants :
