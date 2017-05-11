@@ -16,9 +16,7 @@
   * Roadmap
     - Features et GitHub Project **(Mathieu)**
     - nouvelle UX progressive **(Marine)**
-  * Transparence **(Grégoire)**
-    - vue des issues GitHub
-    - page releases
+  * Vue des issues **(Grégoire)**
 - 10 h 15 - 10 h 30 **(Utilisateurs)** : Retour sur les premiers déploiements (témoignages)
 - 10 h 30 à 12 h 30 : Travail en atelier.
 Il est proposé d’organiser quatre ateliers, selon les attentes et les besoins des participants, autour des thèmes suivants :
