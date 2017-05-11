@@ -4,7 +4,7 @@ Salle : 207R
 
 Préparation :
 - Acheter du café **(Ivan)**
-- Coller des flèches dans les couloirs pour guider les visiteurs perdus **(Ivan)**
+- Coller des flèches dans les couloirs pour guider les visiteurs perdus **(Mathieu)**
 
 L’ordre du jour est le suivant :
  
