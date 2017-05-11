@@ -2,6 +2,10 @@ Date : 15 mai 2017
 Heure : 9h30 - 13h
 Salle : 207R 
 
+Préparation :
+- Acheter du café **(Ivan)**
+- Coller des flèches dans les couloirs pour guider les visiteurs perdus **(Ivan)**
+
 L’ordre du jour est le suivant :
  
 9h30 à 9h45 : Accueil
