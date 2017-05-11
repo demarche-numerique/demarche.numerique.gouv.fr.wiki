@@ -12,9 +12,11 @@
 - 9 h 45 - 10h15 : point sur le dispositif, nouvelles fonctionnalités, présentation des nouveaux outils d’information et de suivi du projet en ligne qui permettra à chacun de suivre l’avancement du projet.
   * Présentation du produit **(Ivan)**
   * Statistiques de l'état d'avancement **(Philippe)**
-    - 
+    - Chiffres
     - Page /stats 
-  * Nouveautés : Page Releases Github **(Mathieu)**
+  * Nouveautés **(Mathieu)**
+    - Présentation dernières nouveautés importantes
+    - Page Releases Github
   * Roadmap
     - Features  **(Mathieu)**
     - GitHub Project **(Mathieu)**
