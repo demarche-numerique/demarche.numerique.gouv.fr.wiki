@@ -7,7 +7,6 @@ L’ordre du jour est le suivant :
 9h30 à 9h45 : Accueil
 
 9h45 à 10h15 : point sur le dispositif, nouvelles fonctionnalités, présentation des nouveaux outils d’information et de suivi du projet en ligne qui permettra à chacun de suivre l’avancement du projet.
-=> Créer un google slide :
 - Présentation du produit **(Ivan)**
 - Statistiques de l'état d'avancement : Page /stats **(Philippe)**
 - Nouveautés : Page Releases Github **(Mathieu)**
