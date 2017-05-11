@@ -16,7 +16,7 @@
     - Page /stats 
   * Nouveautés **(Mathieu)**
     - Présentation dernières nouveautés importantes
-    - Page Releases Github
+    - Page Releases GitHub
   * Roadmap
     - Features  **(Mathieu)**
     - GitHub Project **(Mathieu)**
