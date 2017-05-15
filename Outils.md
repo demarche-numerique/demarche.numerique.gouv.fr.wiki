@@ -1,0 +1,29 @@
+## Communication
+
+- Slack 
+  * [Général](https://startups-detat.slack.com/messages/C2PKU73CN)
+  * [Tech](https://startups-detat.slack.com/messages/G4RDGH2RF)
+  * [UX](https://startups-detat.slack.com/messages/C4DGXD5GF/)
+  * [Internal](https://startups-detat.slack.com/messages/G3V2M5Z53/)
+
+## Développement
+
+- [GitHub](https://github.com/sgmap/tps)
+- [Sentry](https://sentry.apientreprise.fr/)
+- [CircleCI](https://circleci.com/)
+- [NewRelic](https://rpm.newrelic.com/)
+
+## Vente
+
+- [Trello Prospects](https://trello.com/b/KnTahhvd/tps-prospects)
+
+## Design
+
+- [InVision](https://projects.invisionapp.com/share/EDAVZVNS7#/screens)
+- [Zeplin](https://app.zeplin.io/project.html#pid=58d91c6f824616263cb8b508)
+
+## Organisation
+
+- [Wiki API Entreprise](https://wiki.apientreprise.fr/)
+- Dossier Google Drive (demander l'accès à quelqu'un de l'équipe)
+- Dossier Dropbox, contenant le base de mot de passes Keypass (demander l'accès à quelqu'un de l'équipe)
