@@ -14,3 +14,9 @@
 # Connaissances
 
 - [[Solutions similaires]]
+
+# Autres ressources
+
+- Dossier Google Drive (demander l'accès à quelqu'un de l'équipe)
+- Dossier Dropbox, contenant le base de mot de passes Keypass (demander l'accès à quelqu'un de l'équipe)
+
