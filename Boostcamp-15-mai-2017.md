@@ -1,6 +1,6 @@
 - Date : 15 mai 2017
 - Heure : 9 h 30 à 13 h
-- Salle : 207R 
+- Salle : 307R (Sully)
 
 # Préparation
 - [ ] Acheter du café **(Ivan)**
