@@ -10,7 +10,7 @@
 
 - [GitHub](https://github.com/sgmap/tps)
 - [Sentry](https://sentry.apientreprise.fr/)
-- [CircleCI](https://circleci.com/)
+- [CircleCI](https://circleci.com/gh/sgmap/tps)
 - [NewRelic](https://rpm.newrelic.com/)
 
 ## Vente
