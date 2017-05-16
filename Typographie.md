@@ -30,7 +30,7 @@
 - Pour la date, on ne met pas de majuscule ni aux jours ni aux mois
   > mardi 16 mai 2017
 
-- Pour l'heure, on utilise l'abréviation `h`, entourée d'espaces insécables :
+- Pour l'heure, on utilise l'abréviation `h`, entourée d'espaces insécables
   > 12 h 36
 
 # Divers
