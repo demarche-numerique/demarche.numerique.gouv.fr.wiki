@@ -9,11 +9,11 @@
 
 # Règles de développement
 
-- [[Workflow Git]]
+# Style guides et règles
 
-# Style guides
-
+- [[Rédaction des issues]]
 - [[Vocabulaire]]
+- [[Workflow Git]]
 
 # Connaissances
 
