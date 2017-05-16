@@ -11,7 +11,7 @@
 
 - [[Rédaction des issues]]
 - [[Vocabulaire]]
-- [[Workflow Git]]
+- [[Git]]
 
 # Connaissances
 
