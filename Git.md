@@ -1,3 +1,9 @@
+# Branches
+
+- `develop`, branche de travail
+- `staging`, branche qui contient le code du site tel qu'il est [en intégration](https://tps-dev.apientreprise.fr/)
+- `master`, branche qui contient le code du site tel qu'il est [en production](https://tps-dev.apientreprise.fr/)
+
 # Workflow
 
 - Pour chaque ensemble de modifications, créer une branche associée
@@ -6,3 +12,10 @@
   * rebaser la branche par rapport à `develop`
   * push-forcer la branche sur `origin`
   * merger la PR
+
+# Bonnes pratiques
+
+- Donner un nom descriptif à ses branches
+- Dans le cas où un commit corrige un bug ou implémente une feature, commencer le message de commit par `[Fix #XX]` ou `[Ref #XX]`
+- Faire les commits les plus unitaires possible
+- Séparer les modifications relatives à du nettoyage dans un commit séparé, voire une PR séparée
