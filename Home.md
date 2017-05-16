@@ -7,9 +7,7 @@
 
 - [[Outils]]
 
-# Règles de développement
-
-# Style guides et règles
+# Styleguides et règles
 
 - [[Rédaction des issues]]
 - [[Vocabulaire]]
