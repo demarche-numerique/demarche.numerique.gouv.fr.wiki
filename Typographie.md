@@ -1,0 +1,39 @@
+# Ponctuation
+
+- Signes de ponctuations précédés par une espace insécable et suivis par une espace simple : `:`, `;`, `?`, `!`
+- Signes de ponctuations suivis par une espace : `,`, `.`, `…`
+- Points de suspension : utiliser `…` et pas `...`
+- Utiliser des guillemets français (`«»`) et pas des guillemets anglais (`“”`) ou des guillemets droits (`""`)
+  * le guillemet ouvrant est suivi par une espace insécable, tandis que le guillemet fermant est précédé par une espace insécable
+    > « Comment est votre blanquette ? »
+
+# Abréviations
+
+- Monsieur : `M.`
+  > M. Coty
+- Madame : `Mme`
+  > Mme Coty
+- Numéro : `Nº`, suivi d'une espace insécable (` `)
+  > Dossier nº 12
+
+# Nombres
+
+- Le séparateur des milliers est une espace insécable : ` `
+  > 100 000
+- Le séparateur décimal est une virgule : `,`
+  > 12,45
+- Les unités sont précédées par une espace insécable : ` `
+  > 89,99 €
+
+# Date et heure
+
+- Pour la date, on ne met pas de majuscule ni aux jours ni aux mois
+  > mardi 16 mai 2017
+
+- Pour l'heure, on utilise l'abréviation `h`, entourée d'espaces insécables :
+  > 12 h 36
+
+# Divers
+
+- Format téléphonique : groupes de 2 chiffres séparés par des espaces insécables
+  > 08 36 65 65 65
