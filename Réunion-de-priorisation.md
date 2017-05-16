@@ -2,6 +2,8 @@
 
 ### 2017-05-16
 
+#### Ordre du jour
+
 - Simon trouve que l'on ne dépile pas assez vite les PR
 
 ## Historique
