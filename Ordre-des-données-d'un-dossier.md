@@ -16,7 +16,6 @@
 - Demande
   * identité
   * formulaire
-
 - Instruction
   * annotations privées
   * avis
