@@ -25,4 +25,4 @@
 ## Organisation
 
 - [Wiki API Entreprise](https://wiki.apientreprise.fr/)
-- [Dossier Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE) (documents, Keepass...)
+- [Dossier Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
