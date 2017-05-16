@@ -11,6 +11,7 @@
 
 - [[Rédaction des issues]]
 - [[Vocabulaire]]
+- [[Typographie]]
 - [[Git]]
 
 # Connaissances
