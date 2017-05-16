@@ -1,10 +1,8 @@
 # Workflow
 
-## Nouvelle feature
-
-- Pour chaque nouvelle feature créer une branche `feature-x` associée
+- Pour chaque ensemble de modifications, créer une branche associée
 - Une fois les modifications faites, créer une pull request sur GitHub
-- Quand la feature est prête à être mergée dans `develop` :
-  * rebase `develop` sur la branche `feature-x`
-  * push-force la branche `feature-x`
-  * puis merger `feature-x` dans `develop`
+- Quand la pull request a été validée :
+  * rebaser la branche par rapport à `develop`
+  * push-forcer la branche sur `origin`
+  * merger la PR
