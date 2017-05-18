@@ -43,7 +43,7 @@ Objectif : passage en production.
 
 Propositions : 
 - matin obligatoire
-- après-midi : ateliers création de procédure (1-to-1)
+- après-midi facultatif
 
 ## Présentation introductive
 
@@ -62,28 +62,30 @@ Propositions :
 
 ## Quels ateliers ?
 
+### Matin
+
 - Découverte de TPS : Ivan très satisfait, pense qu’il faut reprendre le format :
   * nouveau tour de table
   * présentation de l’outil
   * debrief : est-ce que ça répond à vos besoins ? si oui, de quoi avec-vous besoin pour continuer
-  * 1 atelier pour nouveaux + 1 atelier intermédiaires
+  * **1 atelier pour nouveaux + 1 atelier intermédiaires**
 
 - Retours utilisateurs : formaliser en disant en début de présentation :
   * chacun va dire une feature qu’il veut, on fait un tour de table
   * à chaque feature, on en parle en détail
   * on note bien quelles sont les administrations qui demandent cette feature
   * on passe la personne suivante
-  * pour experimentés
+  * **experimentés**
 
-## Après
+### Après-midi
 
 - Nouvelles fonctionnalités :
   * Philippe a eu beaucoup de feature requests
   * Il n’a pas pu montrer les nouvelles fonctionnalités
-  * Expérimentés
+  * **expérimentés**
 
-- Atelier passage en prod
-  * Débutants, intermédiaires
+- Atelier passage en prod (1-to-1)
+  * **débutants + intermédiaires**
 
 ## Divers
 
