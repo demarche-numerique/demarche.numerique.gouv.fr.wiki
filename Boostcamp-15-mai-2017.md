@@ -32,3 +32,65 @@ Il est proposé d’organiser quatre ateliers, selon les attentes et les besoins
   * Atelier 4 **(Marine)** : Tester en petit groupe avec Marine la nouvelle ergonomie en préparation (plusieurs groupes pourront tester en deux heures). Vous pouvez en voir un premier aperçu sur la [page d'accueil de TPS](https://tps.apientreprise.fr/)
  
 - 12 h 30 à 13 h **(Philippe, utilisateurs)** : Synthèse des travaux et planification des prochaines étapes.
+
+# Retour
+
+## Format
+
+1/2 journée trop court : pas le temps de discuter avec tout le monde, ont aurait pu prendre l’après-midi pour aider les gens à créer leur procédure.
+
+Objectif : passage en production.
+
+Propositions : 
+- matin obligatoire
+- après-midi : ateliers création de procédure (1-to-1)
+
+## Présentation introductive
+
+Présentation introductive trop longue, on partait sur 30 mn.
+
+On bouge les témoignages dans l’introduction de l’atelier “Découvert de TPS”.
+Faire une vidéo retour d’expérience à diffuser à ce moment là.
+Ou avoir les salles à proximité pour que la personne qui vient parler ne soit pas loin.
+
+L’articulation de la présentation initiale ne convient pas. Problème de coordination. 
+
+Propositions :
+
+- Une seule personne qui présente
+- Que des slides (on passe pas sur un navigateur pour ceci ou cela)
+
+## Quels ateliers ?
+
+- Découverte de TPS : Ivan très satisfait, pense qu’il faut reprendre le format :
+  * nouveau tour de table
+  * présentation de l’outil
+  * debrief : est-ce que ça répond à vos besoins ? si oui, de quoi avec-vous besoin pour continuer
+  * 1 atelier pour nouveaux + 1 atelier intermédiaires
+
+- Retours utilisateurs : formaliser en disant en début de présentation :
+  * chacun va dire une feature qu’il veut, on fait un tour de table
+  * à chaque feature, on en parle en détail
+  * on note bien quelles sont les administrations qui demandent cette feature
+  * on passe la personne suivante
+  * pour experimentés
+
+## Après
+
+- Nouvelles fonctionnalités :
+  * Philippe a eu beaucoup de feature requests
+  * Il n’a pas pu montrer les nouvelles fonctionnalités
+  * Expérimentés
+
+- Atelier passage en prod
+  * Débutants, intermédiaires
+
+## Divers
+
+- On arrête de faire des retours d’UI en boost camp, ce n’est pas le moment adapté
+
+- Il nous faut un vidéo projecteur par atelier
+
+- Il nous faut des adaptateurs VGA / HDMI
+
+- Venir avec son materiel informatique
