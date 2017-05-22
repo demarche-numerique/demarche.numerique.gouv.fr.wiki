@@ -1,6 +1,7 @@
 # Réunions
 
 - [[Réunion de priorisation]], tous les lundis à 10 h 15
+- Réunion commerciale, le lundi toutes les 3 semaines, après la réunion de priorisation
 - [[Stand-ups]], du mardi au jeudi à 10 h 15
 
 # Outils
