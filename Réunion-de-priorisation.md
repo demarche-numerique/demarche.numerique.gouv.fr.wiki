@@ -1,11 +1,43 @@
 ## Ordre du jour de la prochaine réunion
 
-### 2017-05-16
-
-#### Ordre du jour
-
 
 ## Historique
+
+### 2017-05-22
+
+#### Keep
+
+- Objectifs commerciaux chiffrés déterminés par Ivan
+- Ivan pense prendre une semaine de vacances début juin
+- On garde Benjamin car il est bien
+- Simon est satisfait qu’on ait fait une réunion pour parler du ship
+- Marine rappelle qu’elle sera en vacances du jeudi 25 au 7 juin
+- Marine aimerait qu’on parle avec elle du nouveau design étant donné qu’elle ne sera pas là lors du début de l’implémentation -> on fait un point cet après-midi
+
+#### Drop
+
+- Issue critique remontée par Philippe, qui aurait du être mieux remontée
+
+#### Start
+
+- Marine note qu’elle n’était pas présente aux retours du Boost camp -> page wiki + on fait un mini point après la prio
+- Programmer des portes ouvertes pour aider les utilisateurs à créer leur procédure
+- tps.gouv.fr ? -> Benjamin regarde comment faire
+- Procédure purement déclaratoires ?  -> on en rediscutera
+- Interviews design : pas adaptées au Boost Camp
+- Page pour recueillir procédure papiers qui frustrent les usagers, permet d’identifier les organismes à aller voir
+
+#### Actions
+
+- Ivan crée une page wiki pour nos objectifs commerciaux
+- Toutes les 3 semaines, après la réunion de prio, a lieu une réunion commerciale 
+  * Grégoire met à jour le wiki pour refléter cet évènement
+  * Ivan crée un événement récurrent et invite les participants 
+- Issue critique
+  * Grégoire met à jour le wiki avec la marche à suivre en cas d’issue critique
+  * Les devs s’astreignent à regarder au moins une fois par jour les nouveaux bugs
+- Mathieu met dans la newsletter hebdomadaire “Portes-ouvertes tous les mardis de 14 h à 18 h où on vous aide à créer votre procédure, demander quelqu’un de TPS à l’accueil”
+- Ivan va voir Sylvain pour discuter de la diffusion “page procédure papiers”
 
 ### 2017-05-08
 
@@ -18,16 +50,16 @@
 #### Actions
 
 - Ecrire page wiki sur le processus de mise en prod / communication 
-- Mettre un timer pour les standups (Tous)
+- ~~Mettre un timer pour les standups (Tous)~~
 - Avoir formalisé de acquisition / transformation (Ivan)
-- Point technique à organiser (Greg)
-- Tests UX mercredi 10/05 (Marine)
+- ~~Point technique à organiser (Greg)~~
+- ~~Tests UX mercredi 10/05 (Marine)~~
 - Organiser un point en interne pour présenter TPS (Philippe)
 - ~~Faire une issue “Ajouter l’inscription à la newsletter dans le footer” (Mathieu)~~
 - ~~Créer une page “Inspirations, [[solutions similaires]]” (Grégoire)~~
 - Dire sur notre page que c’est gratuit -> réunion pour savoir si on le fait ou pas (Ivan)
 - ~~Ajouter un label “engagement” aux issues et mettre la date / le détail / la personne auprès de qui on s’engage en commentaire (Mathieu)~~
-- Phase 2 -> fort trafic potentiel -> faire une réunion avec d’autres de BetaGouv -> en parler au stand-up de l’incubateur (Simon ou Grégoire)
+- ~~Phase 2 -> fort trafic potentiel -> faire une réunion avec d’autres de BetaGouv -> en parler au stand-up de l’incubateur (Simon ou Grégoire)~~
 - ~~Adapter le Github Project pour qu'il reflète la roadmap (Mathieu)~~
 
 ### 2017-05-02
