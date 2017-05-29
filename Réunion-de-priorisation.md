@@ -1,5 +1,8 @@
 ## Ordre du jour de la prochaine réunion
 
+### 2017-05-30
+
+- Discuter de l'opportunité d'ouvrir / adapter TPS aux procédures déclaratives
 
 ## Historique
 
