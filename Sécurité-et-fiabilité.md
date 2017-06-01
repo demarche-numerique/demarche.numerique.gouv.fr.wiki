@@ -19,3 +19,7 @@
 - équipe dédiée avec 3 développeurs, 1 responsable relations utilisateurs et 1 chef de produit à 100 % sur TPS (+ 3 développeurs et 1 chef de produit sur API entreprise)
 - hotline et réponse immédiate pour les problèmes en production (< 4h de 8h à 20h les jours ouvrés)
 - possibilité d’intégrer les demandes utilisateurs en fonction des disponibilités de développement
+
+## Contact 
+- email : contact@tps.apientreprise.fr
+- téléphone : 01 40 15 68 49
