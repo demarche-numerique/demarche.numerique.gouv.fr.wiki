@@ -1,11 +1,30 @@
 ## Ordre du jour de la prochaine réunion
 
+## Historique
+
 ### 2017-05-30
 
 - Discuter de l'opportunité d'ouvrir / adapter TPS aux procédures déclaratives
-- On considère tps-dev comme une recette *interne* ?
+- On considère tps-dev comme une recette *interne* ? -> prématuré, attendons fin juillet, et on pensera bien à prévenir Philippe
 
-## Historique
+#### Start
+
+- Programmer des portes ouvertes pour aider les utilisateurs à créer leur procédure
+  * à Sully
+  * le lundi après-midi
+  * en parler dans la prochaine newsletter
+- tps.gouv.fr (suite) -> il nous un nom plus clair -> Procédures
+  * L'adresse devient procedures.gouv.fr
+  * Si c'est validé, le nom du produit devient procedures.gouv.fr
+- On reparle des procédures déclaratoires : on le fait maintenant ou plus tard ? -> repoussé à après le nouveau design
+- Marine fait une v0 de la nouvelle ergo coté accompagnateur le plus rapidement possible
+- Page pour recueillir procédure papiers qui frustrent les usagers, permet d’identifier les organismes à aller voir -> on laisse tomber pour l'instant
+
+- Pour la DRIEA, leur remonter une liste des numéros des dossiers (avec liens) toujours ouverts auxquels des utilisateurs ont répondu et sur lesquels une action de leur part est nécessaire -> Grégoire le fait
+- Bug sur les formulaires trop longs : impossible de remplir le formulaire / d'acceder au dossier -> reporté à après la prio
+- 2 correctifs pour FranceAgrimer : repriorisation de #372 et #376, fin de semaine prochaine
+- Benjamin remonte le fait que certaines personnes aimeraient une fonctionnalité de pagination
+- Création des issues pour les retours d'Ivan sur la fonctionnalité Avis -> #389, #388
 
 ### 2017-05-22
 
@@ -25,23 +44,21 @@
 #### Start
 
 - Marine note qu’elle n’était pas présente aux retours du Boost camp -> page wiki + on fait un mini point après la prio
-- Programmer des portes ouvertes pour aider les utilisateurs à créer leur procédure
-- tps.gouv.fr ? -> Benjamin regarde comment faire
-- Procédure purement déclaratoires ?  -> on en rediscutera
+- ~~tps.gouv.fr ? -> Benjamin regarde comment faire~~ -> il nous un nom plus clair
+- ~~Procédure purement déclaratoires ?  -> on en rediscutera~~
 - Interviews design : pas adaptées au Boost Camp
-- Page pour recueillir procédure papiers qui frustrent les usagers, permet d’identifier les organismes à aller voir
 
 #### Actions
 
 - Ivan crée une page wiki pour nos objectifs commerciaux
 - Toutes les 3 semaines, après la réunion de prio, a lieu une réunion commerciale 
   * Grégoire met à jour le wiki pour refléter cet évènement
-  * Ivan crée un événement récurrent et invite les participants 
+  * ~~Ivan crée un événement récurrent et invite les participants ~~
 - Issue critique
   * Grégoire met à jour le wiki avec la marche à suivre en cas d’issue critique
   * Les devs s’astreignent à regarder au moins une fois par jour les nouveaux bugs
 - Mathieu met dans la newsletter hebdomadaire “Portes-ouvertes tous les mardis de 14 h à 18 h où on vous aide à créer votre procédure, demander quelqu’un de TPS à l’accueil”
-- Ivan va voir Sylvain pour discuter de la diffusion “page procédure papiers”
+- ~~Ivan va voir Sylvain pour discuter de la diffusion “page procédure papiers”~~ -> si vous avez pas de thunes ça va etre chaud
 
 ### 2017-05-08
 
