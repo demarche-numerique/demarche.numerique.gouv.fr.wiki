@@ -22,9 +22,9 @@
 
 - Pour la DRIEA, leur remonter une liste des numéros des dossiers (avec liens) toujours ouverts auxquels des utilisateurs ont répondu et sur lesquels une action de leur part est nécessaire -> Grégoire le fait
 - Bug sur les formulaires trop longs : impossible de remplir le formulaire / d'acceder au dossier -> reporté à après la prio
-- 2 correctifs pour FranceAgrimer : repriorisation de #372 et #376, fin de semaine prochaine
+- ~~2 correctifs pour FranceAgrimer : repriorisation de #372 et #376, fin de semaine prochaine~~
 - Benjamin remonte le fait que certaines personnes aimeraient une fonctionnalité de pagination
-- Création des issues pour les retours d'Ivan sur la fonctionnalité Avis -> #389, #388
+- ~~Création des issues pour les retours d'Ivan sur la fonctionnalité Avis~~ -> #389, #388
 
 ### 2017-05-22
 
