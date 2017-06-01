@@ -2,7 +2,7 @@
 
 - Application développée en interne au sein de la DINSIC
 - 3 serveurs dédiés mis à disposition par OVH, leader européen de l'hébergement, compatible RGS (toutes les données sont hébergées en France) et garantissant une disponibilité du service de 99,99 %
-- 2 serveurs de production, 1 serveur de backup qui communiquent à travers des lignes dédiées (offre OVH VRACK, qui ne passe pas par internet)
+- 2 serveurs de production, 1 serveur de backup qui communiquent à travers des lignes dédiées (offre OVH vRack, qui ne passe pas par internet)
 - Communication sur TPS en HTTPS (sécurisé)
 - Homologation RGS de la plateforme et homologation RGS logiciel en cours
 
