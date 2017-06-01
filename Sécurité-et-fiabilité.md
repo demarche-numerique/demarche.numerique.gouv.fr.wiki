@@ -16,7 +16,7 @@
 
 - 99,7 % de disponibilité constatée par période glissante de 30 jours au cours des 2 dernières années (sur la plateforme utilisée pour gérer TPS, MPS et API Entreprise)
 - Monitoring continu de la disponibilité avec des sondes évaluant les serveurs, le stockage, les logiciels, les droits utilisateurs, la connexion internet et les connexions serveurs
-- Transparence https://dashboard.apientreprise.fr/
+- Transparence : https://dashboard.apientreprise.fr/
 
 ## Support client
 
