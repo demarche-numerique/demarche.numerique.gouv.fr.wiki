@@ -11,11 +11,11 @@
 
 #### Keep
 
-- Objectifs commerciaux chiffrés déterminés par Ivan
-- Ivan pense prendre une semaine de vacances début juin
-- On garde Benjamin car il est bien
-- Simon est satisfait qu’on ait fait une réunion pour parler du ship
-- Marine rappelle qu’elle sera en vacances du jeudi 25 au 7 juin
+- ~~Objectifs commerciaux chiffrés déterminés par Ivan~~ -> [Suivi](https://github.com/sgmap/tps/wiki/Bizdev#suivi)
+- ~~Ivan pense prendre une semaine de vacances début juin~~
+- ~~On garde Benjamin car il est bien~~
+- ~~Simon est satisfait qu’on ait fait une réunion pour parler du ship~~
+- ~~Marine rappelle qu’elle sera en vacances du jeudi 25 au 7 juin~~
 - Marine aimerait qu’on parle avec elle du nouveau design étant donné qu’elle ne sera pas là lors du début de l’implémentation -> on fait un point cet après-midi
 
 #### Drop
