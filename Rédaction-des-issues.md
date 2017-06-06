@@ -8,6 +8,6 @@
   * le résultat qui était attendu
   * une ou plusieurs captures d’écran qui illustrent le problème
 
-- Dans la cas d’une nouvelle feature, préciser le rationale si besoin
+- Dans la cas d’une nouvelle feature, préciser le raisonnement si besoin
 
 - Ne pas faire d’issues “fourre-tout” qui contiennent plusieurs problèmes : faire une issue par problème
