@@ -2,7 +2,7 @@
 
 ### Actions
 
-- enlever des stats le mois en cours (sauf pour les authentifiés)
+- enlever des stats le mois en cours (sauf pour les authentifiés) #440
 - ajouter dans les stats une carte sur le pipe commercial
 - récupérer pour la prochaine fois les chiffres nb dossiers / type d'acteurs, ainsi que les différentes typologies de prospects
 - organiser une réunion pour définir le plan d'action pour dématérialiser à 100% une région.
