@@ -1,4 +1,4 @@
-## Atelier du 15-06-2017
+## Compte rendu atelier du 15-06-2017
 
 ### Actions
 
