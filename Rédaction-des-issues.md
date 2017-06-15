@@ -11,3 +11,5 @@
 - Dans la cas d’une nouvelle feature, préciser le raisonnement si besoin
 
 - Ne pas faire d’issues “fourre-tout” qui contiennent plusieurs problèmes : faire une issue par problème
+
+- Quand on note les personnes / organisations à notifier, ne pas écrire de données de contact publiques ou des infos trop précises précises qui permettraient d'identifier l'interlocuteur. Noter simplement le nom de l'organisme et éventuellement les initiales de la personne à contacter.
