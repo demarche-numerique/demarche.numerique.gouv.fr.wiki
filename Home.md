@@ -2,6 +2,7 @@
 
 - [[Réunion de priorisation]], tous les lundis à 10 h 15
 - Réunion commerciale, le lundi toutes les 3 semaines, après la réunion de priorisation
+- [[Atelier coaching]], le mercredi toutes les 2 semaines, à 11 h 30
 - [[Stand-ups]], du mardi au jeudi à 10 h 15
 
 # Outils
