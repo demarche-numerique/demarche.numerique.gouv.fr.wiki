@@ -2,6 +2,18 @@
 
 ## Historique
 
+### 2017-06-19
+
+- Problème de communauté
+- Surveiller les MEP de procédures en septembre
+- Le produit possède les fonctionnalités essentielles que l'on attendait depuis longtemps
+- Marine quitte le projet en juillet
+
+#### Start
+
+- Nouvelle stratégie Biz Dev (point à faire) (Ivan)
+- Comment on fait pour se passer de marine dans 15 jours
+
 ### 2017-05-30
 
 - Discuter de l'opportunité d'ouvrir / adapter TPS aux procédures déclaratives
