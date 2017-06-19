@@ -20,7 +20,7 @@
 - Marine fait une v0 de la nouvelle ergo coté accompagnateur le plus rapidement possible
 - Page pour recueillir procédure papiers qui frustrent les usagers, permet d’identifier les organismes à aller voir -> on laisse tomber pour l'instant
 
-- Pour la DRIEA, leur remonter une liste des numéros des dossiers (avec liens) toujours ouverts auxquels des utilisateurs ont répondu et sur lesquels une action de leur part est nécessaire -> Grégoire le fait
+- ~~Pour la DRIEA, leur remonter une liste des numéros des dossiers (avec liens) toujours ouverts auxquels des utilisateurs ont répondu et sur lesquels une action de leur part est nécessaire -> Simon le fait~~
 - Bug sur les formulaires trop longs : impossible de remplir le formulaire / d'acceder au dossier -> reporté à après la prio
 - ~~2 correctifs pour FranceAgrimer : repriorisation de #372 et #376, fin de semaine prochaine~~
 - Benjamin remonte le fait que certaines personnes aimeraient une fonctionnalité de pagination
