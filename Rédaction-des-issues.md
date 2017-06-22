@@ -12,6 +12,10 @@
 
 - Ne pas faire d’issues “fourre-tout” qui contiennent plusieurs problèmes : faire une issue par problème
 
+- Renseigner les labels qui s'appliquent à l'issue
+
+- Noter, si besoin, les personnes à notifier
+
 - Quand on note les personnes / organisations à notifier, ne pas écrire de données de contact publiques ou des infos trop précises précises qui permettraient d'identifier l'interlocuteur. Noter simplement le nom de l'organisme et éventuellement les initiales de la personne à contacter.
 
 - En cas de fermeture d'une issue non résolue, préciser en commentaire la raison de la fermeture.
