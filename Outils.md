@@ -1,10 +1,10 @@
 ## Communication
 
 - Slack 
-  * [Général](https://startups-detat.slack.com/messages/C2PKU73CN)
+  * [Info](https://startups-detat.slack.com/messages/C2PKU73CN)
+  * [Général](https://startups-detat.slack.com/messages/G3V2M5Z53/)
   * [Tech](https://startups-detat.slack.com/messages/G4RDGH2RF)
   * [UX](https://startups-detat.slack.com/messages/C4DGXD5GF/)
-  * [Internal](https://startups-detat.slack.com/messages/G3V2M5Z53/)
 
 ## Développement
 
