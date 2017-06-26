@@ -23,10 +23,10 @@
   * `feature` : nouvelle fonctionnalité
   * `idea`
   * `legal`
-  * `nouvelle`-ui
+  * `nouvelle-ui`
   * `ops`
   * `quick`-win
-  * `retour`-utilisateur
+  * `retour-utilisateur`
   * `sugar`
   * `tech` : modification technique / interne
   * `test-manquant`
