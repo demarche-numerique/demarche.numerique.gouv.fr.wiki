@@ -25,7 +25,7 @@
   * `legal`
   * `nouvelle-ui`
   * `ops`
-  * `quick`-win
+  * `quick-win`
   * `retour-utilisateur`
   * `sugar`
   * `tech` : modification technique / interne
