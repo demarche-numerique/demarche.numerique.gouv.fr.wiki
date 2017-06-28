@@ -7,4 +7,6 @@
 - récupérer pour la prochaine fois les chiffres nb dossiers / type d'acteurs, ainsi que les différentes typologies de prospects
 - organiser une réunion pour définir le plan d'action pour dématérialiser à 100% une région.
 
-![strategie](https://user-images.githubusercontent.com/907405/27598779-d3c341ae-5b66-11e7-92b6-47a542bb62cc.jpg)
+
+![tableau](https://user-images.githubusercontent.com/847942/27631093-b013fa78-5bf7-11e7-96c8-c99e4a7c09a4.jpg)
+
