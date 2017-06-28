@@ -1,5 +1,12 @@
 ## Ordre du jour de la prochaine réunion
 
+- Infra
+- Procédures déclaratoires
+- Notion de dossier suivi
+- RGA
+- Dashboard de suivi des dossiers en souffrance pour les administrateurs
+
+
 ## Historique
 
 ### 2017-06-19
