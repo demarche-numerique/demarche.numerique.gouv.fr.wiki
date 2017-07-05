@@ -1,3 +1,5 @@
+## Création d'une nouvelle issue
+
 - Écrire un titre clair qui permette d’identifier rapidement le problème
 
 - Écrire une description la plus détaillée possible, qui donne le contexte et décrit bien le problème. Dans l’idéal, il faudrait renseigner (quand c’est pertinent) :
@@ -35,4 +37,8 @@
 
 - Quand on note les personnes / organisations à notifier, ne pas écrire de données de contact publiques ou des infos trop précises précises qui permettraient d'identifier l'interlocuteur. Noter simplement le nom de l'organisme et éventuellement les initiales de la personne à contacter.
 
+## Gestion
+
 - En cas de fermeture d'une issue non résolue, préciser en commentaire la raison de la fermeture.
+
+- Une fois qu'une issue avec le label `a-communiquer` a été mise en prod, elle se trouve généralement dans la colonne "À communiquer" du project, et il faut alors prévenir les personnes concernées. Une fois les personnes concernées prévenues, il faut enlever le tag `a-communiquer` de l'issue et l'enlever de la colonne "À communiquer` du project (flèche en haut à droite de la carte, puis "Remove from project")
