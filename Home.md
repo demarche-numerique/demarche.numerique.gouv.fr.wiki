@@ -11,7 +11,7 @@
 
 # Styleguides et règles
 
-- [[Rédaction des issues]]
+- [[Issues]]
 - [[Vocabulaire]]
 - [[Ordre des données d'un dossier]]
 - [[Typographie]]
