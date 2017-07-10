@@ -2,6 +2,11 @@
 
 ## Historique
 
+### 2017-07-10
+
+- Benjamin, va préparer un PPT pour présenter TPS aux gens qui le contacte par Crisp
+- Retours de failles de sécu à traiter
+
 ### 2017-07-03
 
 - Infra
