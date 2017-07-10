@@ -1,13 +1,58 @@
 ## Ordre du jour de la prochaine réunion
 
-- Infra
-- Procédures déclaratoires
-- Notion de dossier suivi
-- RGA
-- Dashboard de suivi des dossiers en souffrance pour les administrateurs
-
-
 ## Historique
+
+### 2017-07-03
+
+- Infra
+  * Devs pas confiance en l’infra
+  * On aimerait bosser dessus cet été pendant que les gens sont en vacances
+  * Plusieurs solutions :
+    - on s’occupe du moins de choses possible et on délègue à Clever Cloud ou Scalingo (pas possible dit Philippe car RGS)
+    - le sujet est gestion de l’infra, à poser au niveau de l’incubateur (mutualisation)
+    - voir ce que OVH propose ? -> bof, on peut pas etre sur du mutualisé (contrainte RGS)
+    - on en parle en séminaire incubateur ?
+
+- Encart decision
+  * Retours : Ne prend Pas assez de place, des évolutions sont-elles prévues ?
+  * Pas encore en prod
+  * Va changer avec le redesign
+
+- Procédures déclaratoires
+  * On a des gens qui nous demandent quand ça arrive. On a répondu d’ici la fin de l’année. CAF, Pas-de-Calais, ANSM, Santé Publique France
+  * Prioriser ?
+  * On en parle en réunion Roadmap -> Simon fait un Doodle pour déterminer la date
+
+- Dossier suivi
+  * Notion de dossier suivi : fonctionnement trop complexe, les gens ne comprennent pas.
+  * Benjamin pense qu’il faut garder la feature mais de l’expliquer plus
+  * Consensus : on garde la notion, on fixe le comportement et on explique mieux
+  * Créer une une issue sur le sujet -> Grégoire s’en charge
+
+- RGA
+  * Benjamin relance
+  * On a quelqu’un qui peut nous faire un audit, on lui en reparle une fois la nouvelle ergo en prod
+
+- Nom de domaine
+  * Philippe en parle au service com du SGMAP
+  * Si ça marche pas, en parler à Come
+
+- Dashboard admin : on en parle en réunion Roadmap
+
+- Feature de création
+  * Depot de Plusieurs dossiers sur une meme procédure
+  * On fait une issue (Grégoire), on le traite avec la nouvelle ergo (bien tagger l’issue)
+  * Issue annexe : créer un nouveau dossier à partir d’un dossier déjà déposé
+
+- GeoJSON : on traite en réunion Roadmap
+
+- Fiche récap
+  * Possibilité pour un usager d’imprimer une fiche récapitulative d’un dossier
+  * Faire une CSS d’impression ferait l’affaire
+  * Grégoire fait une issue
+  * On traite en réunion Roadmap
+
+- Sécurité : on en est où sur RGS ? On a créé des issues
 
 ### 2017-06-19
 
