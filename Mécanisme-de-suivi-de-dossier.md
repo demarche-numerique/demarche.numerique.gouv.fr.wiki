@@ -1,10 +1,11 @@
 # Comportement actuel
-un dossier est suivi si :
+
+Un dossier est suivi si :
 * l'accompagnateur émet un commentaire sur le dossier (CommentairesController:create)
 * l'accompagnateur clique sur le bouton suivre d'un dossier
 
 Légende urbaine qui s'avère être fausse :
-Instruire un dossier ne provoque pas le 'suivi' de ce dossier.
+* instruire un dossier ne provoque pas le 'suivi' de ce dossier.
 
 # Comportement cible
 
@@ -18,5 +19,6 @@ Un dossier n'est plus suivi si :
 * le dossier est supprimé (par le biais de la procédure)
 
 # Conséquences cibles du suivi dossier
-* l'accompagnateur reçoit une notification lorsque le dossier en construction est modifié par l'utilisateur
+
+* l'accompagnateur reçoit une notification lorsque le dossier, quel que soit son état, est modifié par par quiconque
 * l'accompagnateur reçoit par mail la liste des dossiers suivis en construction
