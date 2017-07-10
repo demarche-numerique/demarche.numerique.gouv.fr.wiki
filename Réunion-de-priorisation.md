@@ -27,7 +27,7 @@
   * Notion de dossier suivi : fonctionnement trop complexe, les gens ne comprennent pas.
   * Benjamin pense qu’il faut garder la feature mais de l’expliquer plus
   * Consensus : on garde la notion, on fixe le comportement et on explique mieux
-  * Créer une une issue sur le sujet -> Grégoire s’en charge
+  * Créer une une issue sur le sujet -> Grégoire s’en charge -> #565, #566
 
 - RGA
   * Benjamin relance
@@ -41,15 +41,15 @@
 
 - Feature de création
   * Depot de Plusieurs dossiers sur une meme procédure
-  * On fait une issue (Grégoire), on le traite avec la nouvelle ergo (bien tagger l’issue)
-  * Issue annexe : créer un nouveau dossier à partir d’un dossier déjà déposé
+  * On fait une issue (Grégoire), on le traite avec la nouvelle ergo (bien tagger l’issue) -> #530
+  * Issue annexe : créer un nouveau dossier à partir d’un dossier déjà déposé -> #564
 
 - GeoJSON : on traite en réunion Roadmap
 
 - Fiche récap
   * Possibilité pour un usager d’imprimer une fiche récapitulative d’un dossier
   * Faire une CSS d’impression ferait l’affaire
-  * Grégoire fait une issue
+  * Grégoire fait une issue -> #563
   * On traite en réunion Roadmap
 
 - Sécurité : on en est où sur RGS ? On a créé des issues
