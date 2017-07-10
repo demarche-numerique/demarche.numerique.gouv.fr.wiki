@@ -21,4 +21,4 @@ Un dossier n'est plus suivi si :
 # Conséquences cibles du suivi dossier
 
 * l'accompagnateur reçoit une notification lorsque le dossier, quel que soit son état, est modifié par par quiconque
-* l'accompagnateur reçoit par mail la liste des dossiers suivis en construction
+* l'accompagnateur reçoit par mail la liste des dossiers suivis en construction et en instruction
