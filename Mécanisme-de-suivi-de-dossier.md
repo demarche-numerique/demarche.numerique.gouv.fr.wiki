@@ -7,12 +7,15 @@ Légende urbaine qui s'avère être fausse :
 Instruire un dossier ne provoque pas le 'suivi' de ce dossier.
 
 # Comportement cible
-un dossier est suivi si :
+
+Un dossier est suivi si :
 * l'accompagnateur clique sur le bouton suivre
 * l'accompagnateur émet un commentaire sur le dossier
 * l'accompagnateur passe le dossier en instruction
 
-un dossier n'est plus suivi si le dossier est archivé ou supprimé (par le biais de la procédure).
+Un dossier n'est plus suivi si :
+* le dossier est archivé
+* le dossier est supprimé (par le biais de la procédure)
 
 # Conséquences cibles du suivi dossier
 * l'accompagnateur reçoit une notification lorsque le dossier en construction est modifié par l'utilisateur
