@@ -3,7 +3,7 @@
 - Gratuit jusqu'au 18 juillet : test généralisé
 
 # Avantages : 
-- Mails intégrés (On peut directement savoir quels sont les mails échangés avec la personne)
+- Mails intégrés (on peut directement savoir quels sont les mails échangés avec la personne)
 - Statistiques intégrées
 - Organisation plus claire des contacts (notamment dans le cas où l'on travaille avec plusieurs services d'une même administration (ex : ARS)) 
 
