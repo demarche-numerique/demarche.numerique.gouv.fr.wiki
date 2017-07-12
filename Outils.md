@@ -15,6 +15,7 @@
 
 ## Vente
 
+- [Pipedrive](https://github.com/sgmap/tps/wiki/Pipedrive)
 - [Trello Prospects](https://trello.com/b/KnTahhvd/tps-prospects)
 - Pour les démos :
      - [appear.in](https://appear.in/), service de visio souvent bloqué dans les administrations
