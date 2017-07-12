@@ -10,3 +10,9 @@
 # Inconvénients : 
 - Payant  : 29€ HT par utilisateur (24€ HT si abonnement annuel) 
 - Intégration des mails perfectibles, en particulier pour l'envoi des mails depuis Pipedrive qui n'est pas, par défaut, enregistré dans notre boîte mail perso. Solution à chercher
+
+# Prise en main du logiciel : 
+- Important : lorsque l'on arrive sur Pipedrive, il faut sélectionner "Tous les utilisateurs" en haut à droite pour avoir accès à l'ensemble des offres
+- Les nombres en € représentent les nombres de dossiers estimés pour une procédure
+- Les panneaux "Attention" signifient qu'aucune activité n'a été programmé 
+- Les panneaux rouges signifient qu'il y a du retard dans la réalisation d'une activité
