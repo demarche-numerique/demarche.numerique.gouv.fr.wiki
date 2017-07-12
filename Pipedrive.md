@@ -1,5 +1,5 @@
 - Nouvel outil de CRM (Customer Relationship Management) destiné à remplacer le Trello 
-- La plupart de nos usagers ont déjà été transférés sur cette plateforme 
+- La plupart de nos utilisateurs ont déjà été transférés sur cette plateforme 
 - Gratuit jusqu'au 18 juillet : test généralisé
 
 # Avantages : 
