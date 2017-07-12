@@ -11,7 +11,7 @@
 
 ## Suivi
 
-[Processus de conversion](https://github.com/sgmap/tps/wiki/Processus-de-conversion)
+> [Processus de conversion](https://github.com/sgmap/tps/wiki/Processus-de-conversion)
 
 - Fixation d'objectifs pour cycle de trois semaines
 - Objectifs (par cycle et ETP)
