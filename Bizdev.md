@@ -10,6 +10,9 @@
      - [screenleap.com](https://www.screenleap.com/), service de partage d'écran limité à 30 mns en version gratuite
 
 ## Suivi
+
+[Processus de conversion](https://github.com/sgmap/tps/wiki/Processus-de-conversion)
+
 - Fixation d'objectifs pour cycle de trois semaines
 - Objectifs (par cycle et ETP)
      - Nouveaux prospects : 50 prises de contact, 10 qualifications, 2 conversions
