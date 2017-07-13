@@ -26,7 +26,7 @@
 # Programmé 
 ## Fait: 
 - Passage en production garanti/programmé
-- Noter la date sur Pipedrive dans "Date de conclusion prévue"
+- Noter la date de mise en prod prévue sur Pipedrive dans "Date de conclusion prévue"
 ## A faire : 
 - Attente d'une validation quelconque 
 - Derniers tests/ formations avant la mise en prod
