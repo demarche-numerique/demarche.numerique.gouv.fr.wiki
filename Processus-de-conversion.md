@@ -18,6 +18,7 @@
 # Phase de test
 ## Fait
 - Cas d'usage identifié
+- Nombre de dossiers à traiter estimé
 - Identifiants en prod envoyés
 ## A faire : 
 - Accompagnement maximal
@@ -25,6 +26,7 @@
 # Programmé 
 ## Fait: 
 - Passage en production garanti/programmé
+- Noter la date sur Pipedrive dans "Date de conclusion prévue"
 ## A faire : 
 - Attente d'une validation quelconque 
 - Derniers tests/ formations avant la mise en prod
