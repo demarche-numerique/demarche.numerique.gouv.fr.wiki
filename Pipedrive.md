@@ -3,9 +3,8 @@
 - Gratuit jusqu'au 18 juillet : test généralisé
 
 # Prise en main du logiciel : 
-**- Important : lorsque l'on arrive sur Pipedrive, il faut sélectionner "Tous les utilisateurs" en haut à droite pour avoir accès à l'ensemble des offres**
-
-**- Configuration à faire : "Intégration e-mail" dans Paramètres**
+- Important : lorsque l'on arrive sur Pipedrive, il faut sélectionner "Tous les utilisateurs" en haut à droite pour avoir accès à l'ensemble des offres
+- Configuration à faire : "Intégration e-mail" dans Paramètres
 - Les nombres en € représentent les nombres de dossiers estimés pour une procédure
 - Les panneaux "Attention" signifient qu'aucune activité n'a été programmée 
 - Les panneaux rouges signifient qu'il y a du retard dans la réalisation d'une activité
