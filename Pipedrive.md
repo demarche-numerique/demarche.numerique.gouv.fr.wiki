@@ -2,7 +2,8 @@
 - La plupart de nos utilisateurs ont déjà été transférés sur cette plateforme 
 - Gratuit jusqu'au 18 juillet : test généralisé
 
-# Prise en main du logiciel : 
+# Prise en main du logiciel
+
 - Important : lorsque l'on arrive sur Pipedrive, il faut sélectionner "Tous les utilisateurs" en haut à droite pour avoir accès à l'ensemble des offres
 - Configuration à faire : "Intégration e-mail" dans Paramètres
 - Les nombres en € représentent les nombres de dossiers estimés par an pour une procédure
