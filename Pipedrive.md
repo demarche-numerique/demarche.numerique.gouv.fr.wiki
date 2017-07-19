@@ -9,13 +9,13 @@
 - Les panneaux "Attention" signifient qu'aucune activité n'a été programmée 
 - Les panneaux rouges signifient qu'il y a du retard dans la réalisation d'une activité
 
-# Avantages : 
+# Avantages
+
 - Mails intégrés (on peut directement savoir quels sont les mails échangés avec la personne)
 - Statistiques intégrées
 - Organisation plus claire des contacts (notamment dans le cas où l'on travaille avec plusieurs services d'une même administration (ex : ARS)) 
 
-# Inconvénients : 
-- Payant  : 29€ HT par utilisateur (24€ HT si abonnement annuel) 
+# Inconvénients
+
+- Payant  : 29 € HT par utilisateur (24 € HT si abonnement annuel) 
 - Intégration des mails perfectibles, en particulier pour l'envoi des mails depuis Pipedrive qui n'est pas, par défaut, enregistré dans notre boîte mail perso. Solution à chercher
-
-
