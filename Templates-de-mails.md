@@ -1,4 +1,4 @@
-# Envoi d'identifiant : 
+# Envoi d'identifiants : 
 
 Bonjour, 
 
