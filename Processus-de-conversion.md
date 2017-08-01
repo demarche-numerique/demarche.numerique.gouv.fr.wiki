@@ -1,37 +1,41 @@
-# Besoin
-## Fait :  
-- Identification de besoins 
-## A faire : 
-- Envoie de la documentation TPS
-- Démonstration 
-- Commencer à identifier un cas d'usage
+# Stock :
+- Tout ceux qui sont sortis du Pipe mais qui vont éventuellement utiliser TPS (à relancer régulièrement donc)
+- Tout ceux qui attendent une feature de notre part
 
-# Démonstration 
-## Fait : 
-- Ont saisi le fonctionnement et les possibilités offertes par TPS
-## A faire : 
-- Charte d'utilisation de TPS à faire signer
-- Envoie d'identification en prod
-- Cas d'usage à identifier
-- Noter le nombre de dossiers concernés (et à reporter sur Pipedrive)
+# Contact :
+- Envoyer une présentation 
+- Envoyer le lien vers le portail des procédures actives. 
+- Lancement d'un recensement de tous les cas d'usage possibles
+- Convenir d'une nouvelle date de rendez-vous
 
-# Phase de test
-## Fait
-- Cas d'usage identifié
-- Nombre de dossiers à traiter estimé
-- Identifiants en prod envoyés
-## A faire : 
-- Accompagnement maximal
+# Autonome : 
+- Organismes (DSI notamment) qui préfèrent travailler en autonomie, car savent ce qu'ils font 
 
-# Programmé 
-## Fait: 
-- Passage en production garanti/programmé
-- Noter la date de mise en prod prévue sur Pipedrive dans "Date de conclusion prévue"
-## A faire : 
-- Attente d'une validation quelconque 
-- Derniers tests/ formations avant la mise en prod
+# Pré-validation
+ ## Si cas d'usage trouvé
+- Connaître alors précisément le cas d'usage, puis se laisser qqs jours de travail
+- Ensuite trois solutions : 
+    * Soit on valide : dans ce cas là on le transpose sur TPS en vue de la validation
+    * Soit on ne peut valider que sous conditions : feature nécessaires, remettre dans le stock le temps que les features sortent
+    * Soit on rejette : TPS ne peut pas dématérialiser cette procédure, il faut trouver un autre cas d'usage.
+## Si pas de cas d'usage : 
+- TPS n'est pas adapté => clore le deal
+- On ne s'adresse pas à la bonne personne => trouver la bonne personne
+- features nécessaires => mettre dans le stock en attendant
+- pas le temps => prévoir une réunion physique
 
-# Actif
-- Utilisation de TPS
+# Création du formulaire 
+- On présente notre façon de dématérialiser la procédure avec TPS
 
+# Décision
+- On attend l'accord des différents services (DSI, hiérarchie) 
+- Soit cela leur convient => on passe à l'étape d'après
+- Soit cela leur convient => on tente d'ajuster ou on clôt l'offre
 
+# Test : 
+- Tests internes
+- Formation des agents (dont on peut s'occuper)
+- Tests externes => avec les nouveaux organismes
+
+# Programmés
+- Une date a été prévue pour la mise en production
