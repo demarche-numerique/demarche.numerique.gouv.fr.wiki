@@ -1,5 +1,5 @@
 # Stock :
-- Tout ceux qui sont sortis du Pipe mais qui vont éventuellement utiliser TPS (à relancer régulièrement donc)
+- Tout ceux qui sont sortis du Pipe mais qui vont éventuellement utiliser TPS 
 - Tout ceux qui attendent une feature de notre part
 
 # Autonome : 
