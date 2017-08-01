@@ -1,10 +1,10 @@
-_**A faire lorsque l'on est contacté : **_
+**A faire lorsque l'on est contacté :**
 - Envoyer une présentation 
 - Envoyer le lien vers le portail des procédures actives. 
 - Lancement d'un recensement de tous les cas d'usage possibles
 - Convenir d'une nouvelle date de rendez-vous
 
-_**Différentes étapes du Pipedrive : **_
+**Différentes étapes du Pipedrive : **
 
 
 # Stock :
