@@ -25,7 +25,7 @@
 - pas le temps => prévoir une réunion 
 
 # Création du formulaire 
-- On présente notre façon de dématérialiser la procédure avec TPS
+- On présente notre façon de dématérialiser le cas d'usage avec TPS
 
 # Décision
 - On attend l'accord des différents services (DSI, hiérarchie) 
