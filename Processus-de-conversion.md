@@ -1,15 +1,18 @@
+_**A faire lorsque l'on est contacté : **_
+- Envoyer une présentation 
+- Envoyer le lien vers le portail des procédures actives. 
+- Lancement d'un recensement de tous les cas d'usage possibles
+- Convenir d'une nouvelle date de rendez-vous
+
+_**Différentes étapes du Pipedrive : **_
+
+
 # Stock :
 - Tout ceux qui sont sortis du Pipe mais qui vont éventuellement utiliser TPS 
 - Tout ceux qui attendent une feature de notre part
 
 # Autonome : 
 - Organismes (DSI notamment) qui préfèrent travailler en autonomie, car ils  savent ce qu'ils veulent faire et comment le faire 
-
-# Contact :
-- Envoyer une présentation 
-- Envoyer le lien vers le portail des procédures actives. 
-- Lancement d'un recensement de tous les cas d'usage possibles
-- Convenir d'une nouvelle date de rendez-vous
 
 # Pré-validation
  ## Si cas d'usage trouvé :
