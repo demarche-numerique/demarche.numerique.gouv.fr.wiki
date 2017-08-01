@@ -30,12 +30,12 @@
 # Décision
 - On attend l'accord des différents services (DSI, hiérarchie) 
 - Soit cela leur convient => on passe à l'étape d'après
-- Soit cela leur convient => on tente d'ajuster ou on clôt l'offre
+- Soit cela ne leur convient pas => on tente d'ajuster ou on clôt l'offre
 
-# Test : 
-- Tests internes
+# Tests : 
+- Tests internes (vérifient que cela fonctionnent) 
 - Formation des agents (dont on peut s'occuper)
-- Tests externes => avec les nouveaux organismes
+- Tests externes (avec les organismes partenaires)
 
 # Programmés
 - Une date a été prévue pour la mise en production
