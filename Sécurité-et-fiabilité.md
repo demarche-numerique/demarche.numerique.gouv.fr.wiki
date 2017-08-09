@@ -5,6 +5,8 @@
 - 2 serveurs de production, 1 serveur de backup qui communiquent à travers des lignes dédiées (offre OVH vRack, qui ne passe pas par internet)
 - Communication sur TPS en HTTPS (sécurisé)
 - Homologation RGS de la plateforme et homologation RGS logiciel en cours
+- Authentification via un identifiant et un mot de passe : [Avis de la CNIL à ce sujet](https://www.legifrance.gouv.fr/affichCnil.do?oldAction=rechExpCnil&id=CNILTEXT000033929210&fastReqId=1726469546&fastPos=3)
+
 
 ## Pérennité
 
