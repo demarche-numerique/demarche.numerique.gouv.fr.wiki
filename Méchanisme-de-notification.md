@@ -20,8 +20,15 @@ La mise à jour de cet état se fait uniquement dans la méthode `next_step!` du
 ![state](https://user-images.githubusercontent.com/907405/29820333-6e9fe2a2-8cc4-11e7-997c-c03b943844ec.jpg)
 
 # Comportement cible
-
 _brouillon_
+
+on veut être notifié lorsque
+* des champs publiques, privée ont été modifiés
+* des pièces jointes ont été ajoutés
+* des avis ont été ajoutés
+* ...
+
+## Implémentation
 
 on propose d'ajouter une méthode à dossier
 ```
