@@ -2,6 +2,11 @@
 
 ## Historique
 
+### 2017-09-05
+
+- Futur bizdev en cours de recrutement, objectif : fin septembre
+- Changement nom de domaine : propositions à la com + modification de la home pour parler à la fois aux administrations et aux usagers
+
 ### 2017-07-10
 
 - Benjamin, va préparer un PPT pour présenter TPS aux gens qui le contacte par Crisp
