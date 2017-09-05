@@ -9,3 +9,8 @@
 ### Confidentialité
 * l'accompagnateur voit l'ensemble des avis demandés et rendus sur le dossier
 * une personne sollicitée voit les réponses à ses demandes ainsi que les demandes d'avis sous-jacentes (arbre descendant).
+
+### Question Ergos
+* Comment représenter l'arbre d'avis ?
+* Un avis est-il modifiable ? Si non, prévoir un mécanisme pour envoyer un nouvel avis ou une correction.
+* Peut-on demander plusieurs avis à une même personne ? Comment le représenter ?
