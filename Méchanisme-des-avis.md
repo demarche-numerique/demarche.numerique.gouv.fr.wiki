@@ -7,7 +7,9 @@
 * une personne sollicitée peut à son tour demander des avis à d'autres personnes
 
 ### Confidentialité
-* l'ensemble des avis sont visibles à tous les invités
+* ajout d'un champs publique
+* si publique l'ensemble des avis sont visibles à tous les invités
+* si privée seulement le demandeur et l'accompagnateur voit l'avis
 
 ### Question Ergos
 * Comment représenter l'arbre d'avis ?
