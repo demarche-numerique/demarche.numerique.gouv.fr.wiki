@@ -19,7 +19,7 @@ Un dossier n'est plus suivi si :
 * le dossier est supprimé (par le biais de la procédure) (OK)
 
 On peut suivre un dossier si (conditions d'affichage du bouton) :
-* le dossier est en instruction ou en construction, et il n'est pas archivé
+* le dossier est en instruction ou en construction, et il n'est pas archivé (OK)
 
 # Conséquences cibles du suivi dossier
 
