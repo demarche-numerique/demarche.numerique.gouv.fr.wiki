@@ -1,4 +1,4 @@
-# Comportement actuel
+# Ancien Comportement
 
 Un dossier est suivi si :
 * l'accompagnateur émet un commentaire sur le dossier (CommentairesController:create)
@@ -10,13 +10,13 @@ Légende urbaine qui s'avère être fausse :
 # Comportement cible
 
 Un dossier est suivi si :
-* l'accompagnateur clique sur le bouton suivre
-* l'accompagnateur émet un commentaire sur le dossier
-* l'accompagnateur passe le dossier en instruction
+* l'accompagnateur clique sur le bouton suivre (OK)
+* l'accompagnateur émet un commentaire sur le dossier (OK nouvelle UI)
+* l'accompagnateur passe le dossier en instruction (OK)
 
 Un dossier n'est plus suivi si :
-* le dossier est archivé
-* le dossier est supprimé (par le biais de la procédure)
+* le dossier est archivé (OK nouvelle UI)
+* le dossier est supprimé (par le biais de la procédure) (OK)
 
 On peut suivre un dossier si (conditions d'affichage du bouton) :
 * le dossier est en instruction ou en construction, et il n'est pas archivé
