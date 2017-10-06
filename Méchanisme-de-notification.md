@@ -1,5 +1,5 @@
 # But
-La notification permet au gestionnaire de savoir si un dossier a subit des modifications par l'usager.
+La notification permet au gestionnaire de savoir si un dossier a subit des modifications par l'usager, si de nouveaux avis ont été rendus ou si des annotations privées ont changées.
 
 # Comportement actuel
 Une notification est ajoutée lors de la sauvegarde `after_save :internal_notification` de 
