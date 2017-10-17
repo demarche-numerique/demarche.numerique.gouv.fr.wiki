@@ -1,6 +1,7 @@
-## Support client
+## Organisation
 
-- [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
+- [Wiki API Entreprise](https://wiki.apientreprise.fr/)
+- [Dossier Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
 
 ## Communication
 
@@ -9,6 +10,10 @@
   * [Général](https://startups-detat.slack.com/messages/G3V2M5Z53/)
   * [Tech](https://startups-detat.slack.com/messages/G4RDGH2RF)
   * [UX](https://startups-detat.slack.com/messages/C4DGXD5GF/)
+
+## Support client
+
+- [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
 
 ## Développement
 
@@ -33,8 +38,3 @@
   * [TPS Gestionnaire](https://invis.io/32C2G4UJU)
   * [TPS Usager](https://invis.io/YZCBK5PFG)
 - [Zeplin](https://app.zeplin.io/project.html#pid=58d91c6f824616263cb8b508)
-
-## Organisation
-
-- [Wiki API Entreprise](https://wiki.apientreprise.fr/)
-- [Dossier Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
