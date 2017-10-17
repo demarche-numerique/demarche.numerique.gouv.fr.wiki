@@ -1,5 +1,6 @@
 ## Organisation
 
+- [Wiki GitHub](https://github.com/sgmap/tps/wiki)
 - [Wiki API Entreprise](https://wiki.apientreprise.fr/)
 - [Dossier Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
 
@@ -18,6 +19,9 @@
 ## Développement
 
 - [GitHub](https://github.com/sgmap/tps)
+  * [Issues](https://github.com/sgmap/tps/issues)
+  * [Project](https://github.com/sgmap/tps/projects/1)
+  * [Releases](https://github.com/sgmap/tps/releases)
 - [Sentry](https://sentry.apientreprise.fr/)
 - [CircleCI](https://circleci.com/gh/sgmap/tps)
 - [NewRelic](https://rpm.newrelic.com/)
@@ -28,7 +32,7 @@
 - [Trello Prospects](https://trello.com/b/KnTahhvd/tps-prospects)
 - Pour les démos :
      - [appear.in](https://appear.in/), service de visio souvent bloqué dans les administrations
-     - [screenleap.com](https://www.screenleap.com/), service de partage d'écran limité à 30 mns en version gratuite
+     - [screenleap.com](https://www.screenleap.com/), service de partage d'écran limité à 30 mn en version gratuite
 
 ## Design
 
