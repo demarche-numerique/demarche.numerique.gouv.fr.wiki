@@ -1,5 +1,29 @@
 ## Ordre du jour de la prochaine réunion
 
+### 2017-10-17
+
+- Ralentissement de la prospection car on se fait déborder dans le suivi : 
+  - [ ] et de la Métropole de Lille (remontée bugs)
+  - [ ] concentration des équipes sur le suivi du département du Pas de Calais (notamment création des procédures)
+- Recrutement Bizdev : 
+  - [ ] entretien en cours.
+- Palier à l'absence de Benjamin et Ivan : 
+  - [ ] désactivation de Crisp car cela demande trop de temps -> remplacé par l'ancien email à contact@tps.apientreprise.fr.
+  - [ ] tout le monde assure les réponses à contact@tps.apientreprise.fr en mettant contact@tps.apientreprise.fr en copie.
+  - [x] rediriger le numéro de tel -> Greg
+- Procédure déclaratoire CAF du Pas de Calais
+  - [ ] à recontacter pour savoir où ça en est
+- RGS
+  - [ ] renvoyer les actions correctives et le planning
+- Email de MEP
+  - [ ] parler de l'Open Lab
+- Suite recensement DRJSCS Hauts de France
+  - [ ] débriefer sur les actions prochaines, Sim / Mat
+  - Habilitation publique, pour l’aide alimentaire
+    - [ ] créer la procédure et la présenter pour itérer
+  - ESUS
+    - [ ] assurer la syncro entre le national et le local
+
 ## Historique
 
 ### 2017-09-05
