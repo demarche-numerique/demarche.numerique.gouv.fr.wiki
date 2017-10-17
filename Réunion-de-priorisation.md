@@ -2,27 +2,35 @@
 
 ### 2017-10-17
 
-- Ralentissement de la prospection car on se fait déborder dans le suivi : 
+- Ralentir la prospection pour privilégier le suivi : 
   - [ ] de la Métropole de Lille (remontée bugs)
   - [ ] du département du Pas de Calais (notamment création des procédures à revoir)
-- Recrutement Bizdev : 
+- Recruter un Bizdev : 
   - [ ] entretien en cours.
 - Palier à l'absence de Benjamin et Ivan : 
-  - [ ] désactivation de Crisp car cela demande trop de temps -> remplacé par l'ancien email à contact@tps.apientreprise.fr.
-  - [ ] tout le monde assure les réponses à contact@tps.apientreprise.fr en mettant contact@tps.apientreprise.fr en copie.
+  - [ ] désactivation de Crisp car cela demande trop de temps -> remplacé par l'ancien email à contact@tps.apientreprise.fr
+  - [ ] passer sur HelpScout pour fluidifier le suivi
   - [x] rediriger le numéro de tel -> Greg
-- Procédure déclaratoire CAF du Pas de Calais
+- Assurer le suivi du POC procédure déclaratoire CAF du Pas de Calais
   - [ ] à recontacter pour savoir où ça en est
-- RGS
+- Homologuer RGS
   - [ ] renvoyer les actions correctives et le planning
-- Email de MEP
+- Envoyer l'email de MEP
   - [ ] parler de l'Open Lab
-- Suite recensement DRJSCS Hauts de France
+- Continuer le recensement DRJSCS Hauts de France
   - [ ] débriefer sur les actions prochaines, Sim / Mat
   - Habilitation publique, pour l’aide alimentaire
     - [ ] créer la procédure et la présenter pour itérer
   - ESUS
     - [ ] assurer la syncro entre le national et le local
+  - Questions juridiques :
+    - [ ] Le SVA démarre à partir de quel email automatique ?
+    - [ ] Est ce qu'une case à cocher à une valeur de signature électronique / attestation sur honneur
+    - [ ] Est ce qu'un dossier TPS a la même valeur comptable qu'un CERFA ?
+- Assurer le suivi de la procédure homologation de bateaux
+  - [ ] résoudre les bugs sur l'attestation
+- Changer le nom de domaine
+  - [ ] s'entendre sur un nom à acheter
 
 ## Historique
 
