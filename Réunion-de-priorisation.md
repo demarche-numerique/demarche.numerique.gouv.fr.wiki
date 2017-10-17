@@ -4,33 +4,49 @@
 
 - Ralentir la prospection pour privilégier le suivi : 
   - [ ] de la Métropole de Lille (remontée bugs)
+    - [ ] Philippe les appelle et passe les voir la semaine prochaine pour éviter des erreurs dans la phase d'instruction
+    - [ ] Regarder si les dossiers ont été passés en instruction automatiquement
   - [ ] du département du Pas de Calais (notamment création des procédures à revoir)
+    - [ ] réouvrir les dossiers de la procédure X qui ont été fermés par erreur (Greg)
+    - [ ] Philippe passe les voir en novembre pour les aider avant la phase d'instruction
+
 - Recruter un Bizdev : 
-  - [ ] entretien en cours.
+  - [x] entretien en cours
+
 - Palier à l'absence de Benjamin et Ivan : 
-  - [ ] désactivation de Crisp car cela demande trop de temps -> remplacé par l'ancien email à contact@tps.apientreprise.fr
-  - [ ] passer sur HelpScout pour fluidifier le suivi
+  - [x] désactivation de Crisp car cela demande trop de temps -> remplacé par l'ancien email à contact@tps.apientreprise.fr
+  - [ ] passer sur HelpScout pour fluidifier le suivi (Greg)
   - [x] rediriger le numéro de tel -> Greg
+
 - Assurer le suivi du POC procédure déclaratoire CAF du Pas de Calais
-  - [ ] à recontacter pour savoir où ça en est
+  - [ ] à recontacter pour savoir où ça en est (Mathieu)
+
 - Homologuer RGS
-  - [ ] renvoyer les actions correctives et le planning
+  - [ ] renvoyer les actions correctives et le planning (devs puis reboucle avec Philippe)
+
 - Envoyer l'email de MEP
   - [ ] parler de l'Open Lab
+
+- Préparer l'OpenLab
+  - Atelier interface gestionnaire
+    - Prendre des rendez-vous pour visiter des services instructeurs
+
 - Continuer le recensement DRJSCS Hauts de France
   - [ ] débriefer sur les actions prochaines, Sim / Mat
   - Habilitation publique, pour l’aide alimentaire
-    - [ ] créer la procédure et la présenter pour itérer
+    - [ ] créer la procédure et la présenter pour itérer (Mathieu)
   - ESUS
-    - [ ] assurer la syncro entre le national et le local
+    - [ ] assurer la syncro entre le national et le local (Sim)
   - Questions juridiques :
-    - [ ] Le SVA démarre à partir de quel email automatique ?
-    - [ ] Est ce qu'une case à cocher à une valeur de signature électronique / attestation sur honneur
-    - [ ] Est ce qu'un dossier TPS a la même valeur comptable qu'un CERFA ?
-- Assurer le suivi de la procédure homologation de bateaux
-  - [ ] résoudre les bugs sur l'attestation
+    - [ ] Le SVA démarre à partir de quel email automatique ? (Philippe créé une issue pour clarifier les mails automatiques, dépôt / réception / ... )
+    - [x] Est ce qu'une case à cocher à une valeur de signature électronique / attestation sur honneur => signature elec => Non , attestation sur honneur => OUI, 
+    - [x] Est ce qu'un dossier TPS a la même valeur comptable qu'un CERFA => même valeur.
+
+- Assurer le suivi de la procédure d'homologation de bateaux
+  - [x] résoudre les bugs sur l'attestation (Sim)
+
 - Changer le nom de domaine
-  - [ ] s'entendre sur un nom à acheter
+  - [ ] s'entendre sur un nom à acheter (Simon)
 
 ## Historique
 
