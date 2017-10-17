@@ -12,6 +12,8 @@
 
 - Dans la cas d’une nouvelle feature, préciser le raisonnement si besoin
 
+- Si la remontée vient d'un utilisateur, préciser qui il est (organisme + initiales, numéro de ticket HelpScout...)
+
 - Ne pas faire d’issues “fourre-tout” qui contiennent plusieurs problèmes : faire une issue par problème
 
 - Renseigner les labels qui s'appliquent à l'issue
