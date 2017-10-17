@@ -3,8 +3,8 @@
 ### 2017-10-17
 
 - Ralentissement de la prospection car on se fait déborder dans le suivi : 
-  - [ ] et de la Métropole de Lille (remontée bugs)
-  - [ ] concentration des équipes sur le suivi du département du Pas de Calais (notamment création des procédures)
+  - [ ] de la Métropole de Lille (remontée bugs)
+  - [ ] du département du Pas de Calais (notamment création des procédures, pas optimisée)
 - Recrutement Bizdev : 
   - [ ] entretien en cours.
 - Palier à l'absence de Benjamin et Ivan : 
