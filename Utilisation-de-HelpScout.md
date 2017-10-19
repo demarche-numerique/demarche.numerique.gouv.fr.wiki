@@ -1,5 +1,7 @@
 # Configuration
 
+- Cliquer sur l'icone "Profil" (en haut à gauche) puis sur "Your Profile", et choisir "(GMT+02:00) Central European Time" pour la "Timezone", puis cliquer sur "Save Profile" en bas de page
+
 - Pour éviter la redirection vers le message suivant après chaque action (assignation, note, changement de statut, réponse…), cliquer sur [“Change default redirect” dans le menu de “Send Reply”](http://docs.helpscout.net/article/228-redirect-options#location)
 
 # Utilisation
