@@ -12,10 +12,12 @@
 # Styleguides et règles
 
 - [[Utilisation des issues]]
-- [[Utilisation de HelpScout]]
-- [[Utilisation de Pipedrive]]
 - [[Vocabulaire]]
 - [[Typographie]]
+
+## Support client
+
+- [[Utilisation de HelpScout]]
 
 ## Développement
 
@@ -23,6 +25,10 @@
 - [[Git]]
 - [[Mise en production]]
 - [[Ordre des données d'un dossier]]
+
+## Vente
+
+- [[Utilisation de Pipedrive]]
 
 # Métier
 
