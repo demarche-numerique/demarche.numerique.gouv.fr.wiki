@@ -15,11 +15,30 @@
 - [[Utilisation de HelpScout]]
 - [[Utilisation de Pipedrive]]
 - [[Vocabulaire]]
-- [[Ordre des données d'un dossier]]
 - [[Typographie]]
+
+## Développement
+
 - [[Assets]]
 - [[Git]]
 - [[Mise en production]]
+- [[Ordre des données d'un dossier]]
+
+# Métier
+
+## Comportement de l'application
+
+- [[Mécanisme de suivi de dossier]]
+- [[Méchanisme de notification]]
+- [[Méchanisme des avis]]
+- [[Méchanisme pour voir les messages en attente]]
+- [[Ordre des données d'un dossier]]
+
+## Meta
+
+- [[Sécurité et fiabilité]]
+- [[Données à caractère personnel]]
+- [[FAQ Juridique]]
 
 # Connaissances
 
@@ -28,4 +47,3 @@
 # Archive
 
 - [[Boostcamp 15 mai 2017]]
-
