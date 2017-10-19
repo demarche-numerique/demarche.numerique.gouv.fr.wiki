@@ -6,7 +6,7 @@
 
 ## Communication
 
-- Slack 
+- [Slack](https://startups-detat.slack.com/)
   * [Info](https://startups-detat.slack.com/messages/C2PKU73CN)
   * [Général](https://startups-detat.slack.com/messages/G3V2M5Z53/)
   * [Tech](https://startups-detat.slack.com/messages/G4RDGH2RF)
@@ -38,7 +38,7 @@
 
 ## Design
 
-- InVision
+- [InVision](https://projects.invisionapp.com/)
   * [TPS Old](https://invis.io/UABFYL8RJ)
   * [TPS Admin](https://invis.io/89C5I0YZG)
   * [TPS Gestionnaire](https://invis.io/32C2G4UJU)
