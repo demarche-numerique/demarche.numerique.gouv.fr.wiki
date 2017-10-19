@@ -15,6 +15,7 @@
 ## Support client
 
 - [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
+  * [[Utilisation de HelpScout]]
 
 ## Développement
 
@@ -28,7 +29,8 @@
 
 ## Vente
 
-- [Pipedrive](https://github.com/sgmap/tps/wiki/Pipedrive)
+- [Pipedrive](https://app.pipedrive.com/)
+  * [[Utilisation de Pipedrive]]
 - [Trello Prospects](https://trello.com/b/KnTahhvd/tps-prospects)
 - Pour les démos :
      - [appear.in](https://appear.in/), service de visio souvent bloqué dans les administrations
