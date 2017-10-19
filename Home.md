@@ -11,7 +11,9 @@
 
 # Styleguides et règles
 
-- [[Issues]]
+- [[Utilisation des issues]]
+- [[Utilisation de HelpScout]]
+- [[Utilisation de Pipedrive]]
 - [[Vocabulaire]]
 - [[Ordre des données d'un dossier]]
 - [[Typographie]]
