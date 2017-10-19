@@ -4,6 +4,7 @@
   * choisir "(GMT+02:00) Central European Time" pour la "Timezone"
   * choisir "24-hour clock" pour le "Time Format"
   * cliquer sur "Save Profile" en bas de page
+  * Aller dans la partie "Notifications" (navigation de gauche) pour affiner ses paramètres de notificaiton
 
 - Pour éviter la redirection vers le message suivant après chaque action (assignation, note, changement de statut, réponse…), cliquer sur [“Change default redirect” dans le menu de “Send Reply”](http://docs.helpscout.net/article/228-redirect-options#location)
 
