@@ -15,17 +15,17 @@
 
 - Palier à l'absence de Benjamin et Ivan : 
   - [x] désactivation de Crisp car cela demande trop de temps -> remplacé par l'ancien email à contact@tps.apientreprise.fr
-  - [ ] passer sur HelpScout pour fluidifier le suivi (Greg)
+  - [x] passer sur HelpScout pour fluidifier le suivi (Greg)
   - [x] rediriger le numéro de tel -> Greg
 
 - Assurer le suivi du POC procédure déclaratoire CAF du Pas de Calais
-  - [ ] à recontacter pour savoir où ça en est (Mathieu)
+  - [x] à recontacter pour savoir où ça en est (Mathieu)
 
 - Homologuer RGS
   - [ ] renvoyer les actions correctives et le planning (devs puis reboucle avec Philippe)
 
 - Envoyer l'email de MEP
-  - [ ] parler de l'Open Lab
+  - [x] parler de l'Open Lab
 
 - Préparer l'OpenLab
   - Atelier interface gestionnaire
@@ -46,7 +46,7 @@
   - [x] résoudre les bugs sur l'attestation (Sim)
 
 - Changer le nom de domaine
-  - [ ] s'entendre sur un nom à acheter (Simon)
+  - [x] s'entendre sur un nom à acheter (Simon)
 
 ## Historique
 
