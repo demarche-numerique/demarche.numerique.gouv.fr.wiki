@@ -23,3 +23,7 @@
 - Il est possible de créer et utiliser des réponses enregistrées, plus d'infos sur [le site d’aide](http://docs.helpscout.net/article/18-saved-replies)
 
 - On ne répond aux mails "Demande de démo Téléprocédures Simplifiées" que si l'expediteur a une adresse administrative (sinon on ferme)
+
+- Lorsqu'un problème revient plusieurs fois :
+  * documenter le problème et ses solutions dans les [Docs](https://secure.helpscout.net/docs/59eda64b0428630253621180/)
+  * créer une réponse enregistrée si c'est pertinent
