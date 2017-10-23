@@ -3,6 +3,7 @@
 ## Pour les administrations
 
 - [Publik](https://publik.entrouvert.com/)
+- [6tzen](http://www.6tzen.fr/)
 
 ## Générique
 
