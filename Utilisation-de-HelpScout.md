@@ -18,7 +18,8 @@
 
 - Lorsque l’on met une conversation en `closed` mais que la fin du traitement ne s’est pas faite par email (par exemple au téléphone), mettre une note qui indique la manière dont s’est terminé l’échange
 
-
 - Utiliser les notes pour donner du contexte ou demander de l’aide à quelqu’un sur un échange
 
-- Il est possible de créer et utiliser des réponses enregistrées, plus dinfos sur [le site d’aide](http://docs.helpscout.net/article/18-saved-replies)
+- Il est possible de créer et utiliser des réponses enregistrées, plus d'infos sur [le site d’aide](http://docs.helpscout.net/article/18-saved-replies)
+
+- On ne répond aux mails "Demande de démo Téléprocédures Simplifiées" que si l'expediteur a une adresse administrative (sinon on ferme)
