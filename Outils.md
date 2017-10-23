@@ -14,8 +14,9 @@
 
 ## Support client
 
-- [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
+- [HelpScout (Mailbox)](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
   * [[Utilisation de HelpScout]]
+- [HelpScout (Docs : Problèmes connus)](https://secure.helpscout.net/docs/59eda64b0428630253621180/)
 
 ## Développement
 
