@@ -1,13 +1,32 @@
 ## Ordre du jour de la prochaine réunion
 
+### 2017-10-26
+
+- [ ] Réaliser des planifications mensuels au lieu des planifications trimestrielles
+- [ ] Relancer les réunions de prio mardi/mercredi/jeudi
+- [ ] Refaire la home pour le nouveau nom 'demarches-publiques' pour le 20 novembre
+- [ ] Faire le bilan des actions RGS pour le 31/10 (Sim) 
+- [ ] Contacter des journalistes pour achat-public (?) pour le 20 novembre (Camille)
+- [ ] Réaliser un inventaire des processus mis en place par les grosses administrations utilisant TPS pour y déceler des améliorations à coder / à proposer
+
+#### en dev
+- [ ] export GeoJSON
+- [ ] fix données france agrimer
+- [ ] affichage des dossiers modifiés en premier
+- [ ] export de champs textes sans balise dans l’excel
+- [ ] amélioration de l’affichage des mails
+
+
+## Historique
+
 ### 2017-10-17
 
 - Ralentir la prospection pour privilégier le suivi : 
-  - [ ] de la Métropole de Lille (remontée bugs)
-    - [ ] Philippe les appelle et passe les voir la semaine prochaine pour éviter des erreurs dans la phase d'instruction
+  - [X] de la Métropole de Lille (remontée bugs)
+    - [X] Philippe les appelle et passe les voir la semaine prochaine pour éviter des erreurs dans la phase d'instruction
     - [ ] Regarder si les dossiers ont été passés en instruction automatiquement
   - [ ] du département du Pas de Calais (notamment création des procédures à revoir)
-    - [ ] réouvrir les dossiers de la procédure X qui ont été fermés par erreur (Greg)
+    - [X] réouvrir les dossiers de la procédure X qui ont été fermés par erreur (Greg)
     - [ ] Philippe passe les voir en novembre pour les aider avant la phase d'instruction
 
 - Recruter un Bizdev : 
@@ -48,7 +67,6 @@
 - Changer le nom de domaine
   - [x] s'entendre sur un nom à acheter (Simon)
 
-## Historique
 
 ### 2017-09-05
 
