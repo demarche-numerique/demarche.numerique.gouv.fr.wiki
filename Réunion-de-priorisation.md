@@ -3,7 +3,7 @@
 ### 2017-10-26
 
 - [ ] Réaliser des planifications mensuels au lieu des planifications trimestrielles
-- [ ] Relancer les réunions de prio mardi/mercredi/jeudi
+- [x] Relancer les réunions de prio mardi/mercredi/jeudi
 - [ ] Refaire la home pour le nouveau nom 'demarches-publiques' pour le 20 novembre
 - [ ] Faire le bilan des actions RGS pour le 31/10 (Sim) 
 - [ ] Contacter des journalistes pour achat-public (?) pour le 20 novembre (Camille)
