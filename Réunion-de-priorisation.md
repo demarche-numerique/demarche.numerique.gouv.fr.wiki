@@ -5,6 +5,7 @@
 - [ ] Contacter acteurs-publics (Camille)
 - [ ] Camille commence à travailler sur le site de doc
 - [ ] Remettre en place le canal téléphonique pour les accompagnateurs et administrateurs (voir avec Greg pour l'UX)
+- [ ] Recrutement dev ?
 
 ### 2017-10-26
 
