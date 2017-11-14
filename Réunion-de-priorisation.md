@@ -1,12 +1,18 @@
 ## Ordre du jour de la prochaine réunion
 
+### 2017-11-14
+- [ ] Discuter de la refonte de la home, multi profils et changements de nom (Tous)
+- [ ] Contacter acteurs-publics (Camille)
+- [ ] Camille commence à travailler sur le site de doc
+- [ ] Remettre en place le canal téléphonique pour les accompagnateurs et administrateurs (voir avec Greg pour l'UX)
+
 ### 2017-10-26
 
 - [ ] Réaliser des planifications mensuels au lieu des planifications trimestrielles
 - [x] Relancer les réunions de prio mardi/mercredi/jeudi
 - [ ] Refaire la home pour le nouveau nom 'demarches-publiques' pour le 20 novembre
 - [ ] Faire le bilan des actions RGS pour le 31/10 (Sim) 
-- [ ] Contacter des journalistes pour achat-public (?) pour le 20 novembre (Camille)
+- [ ] Contacter des journalistes pour acteurs-publics (?) pour le 20 novembre (Camille)
 - [ ] Réaliser un inventaire des processus mis en place par les grosses administrations utilisant TPS pour y déceler des améliorations à coder / à proposer
 
 #### en dev
