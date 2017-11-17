@@ -18,6 +18,10 @@
   * [[Utilisation de HelpScout]]
 - [HelpScout (Docs : Problèmes connus)](https://secure.helpscout.net/docs/59eda64b0428630253621180/)
 
+## Documentation
+
+- [GitBook](https://www.gitbook.com/book/tps/tps-documentation/)
+
 ## Développement
 
 - [GitHub](https://github.com/sgmap/tps)
