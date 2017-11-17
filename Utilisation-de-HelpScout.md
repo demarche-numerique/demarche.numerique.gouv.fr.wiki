@@ -27,3 +27,8 @@
 - Lorsqu'un problème revient plusieurs fois :
   * documenter le problème et ses solutions dans les [Docs](https://secure.helpscout.net/docs/59eda64b0428630253621180/)
   * créer une réponse enregistrée si c'est pertinent
+
+- Il faut consulter régulièrement la boite Spam, qui n'est qu'une boite qui filtre les messages et contient parfois des messages non-spam :
+  * si le message n'est pas un spam -> on le traite
+  * si c'est un vrai spam -> on le supprime
+  * si c'est une erreur (Demande de demo TPS mais mail vide...) -> on le ferme
