@@ -25,6 +25,7 @@
 - [[Git]]
 - [[Mise en production]]
 - [[Ordre des données d'un dossier]]
+- [[Utilisation des issues]]
 
 ## Vente
 
