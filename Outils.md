@@ -33,6 +33,7 @@
   * [Issues](https://github.com/sgmap/tps/issues)
   * [Project](https://github.com/sgmap/tps/projects/1)
   * [Releases](https://github.com/sgmap/tps/releases)
+- [Kibana](https://kibana.apientreprise.fr/)
 - [Sentry](https://sentry.apientreprise.fr/)
 - [CircleCI](https://circleci.com/gh/sgmap/tps)
 - [NewRelic](https://rpm.newrelic.com/)
