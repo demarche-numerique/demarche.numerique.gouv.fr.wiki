@@ -30,6 +30,10 @@
 
 - [[Utilisation de Pipedrive]]
 
+## Documentation
+
+- [[Utilisation de GitBook]]
+
 # Métier
 
 ## Comportement de l'application
