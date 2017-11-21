@@ -31,6 +31,7 @@
 
 - [GitHub](https://github.com/sgmap/tps)
   * [Issues](https://github.com/sgmap/tps/issues)
+    - [[Utilisation des issues]]
   * [Project](https://github.com/sgmap/tps/projects/1)
   * [Releases](https://github.com/sgmap/tps/releases)
 - [Kibana](https://kibana.apientreprise.fr/)
