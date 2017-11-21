@@ -1,10 +1,19 @@
 ## Ordre du jour de la prochaine réunion
 
+### 2017-11-21
+- [ ] Discuter de la refonte de la home, multi profils et changements de nom (Tous)
+- [ ] RGS, en attente du retour de Philippe
+- [ ] Pour faciliter la prise de décision malgré les absences, après chaque réunion on poste sur le slack le compte rendu des réunions, les décisions qui y sont prises sont opposables sous 3 jours.
+- [ ] Discuter de la possibilité d'ajouter des PJ visibles uniquement par les accompagnateurs
+- [ ] Réalisation d'un kit presse / vente interne
+- [ ] Refaire une plaquette
+- [ ] Simon commence à dépiler des quick win pour diminuer le nombre d'issues
+
 ### 2017-11-14
 - [ ] Discuter de la refonte de la home, multi profils et changements de nom (Tous)
 - [ ] Contacter acteurs-publics (Camille)
-- [ ] Camille commence à travailler sur le site de doc
-- [ ] Remettre en place le canal téléphonique pour les accompagnateurs et administrateurs (voir avec Greg pour l'UX)
+- [x] Camille commence à travailler sur le site de doc
+- [x] Remettre en place le canal téléphonique pour les accompagnateurs et administrateurs (voir avec Greg pour l'UX)
 - [ ] Recrutement dev ?
 
 ### 2017-10-26
