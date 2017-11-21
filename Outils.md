@@ -25,6 +25,7 @@
 ## Documentation
 
 - [GitBook](https://www.gitbook.com/book/tps/tps-documentation/)
+  * [[Utilisation de GitBook]]
 
 ## Développement
 
