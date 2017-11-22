@@ -13,7 +13,7 @@
      - Conversion : 10 cibles, 4 conversions
 - Au début de chaque cycle : 
      - faire le point sur le résultat du cycle précédent
-     - cibler les listes de prospects à qualifier et les prospects qualifiés à convertis et les mettre dans le wiki et indiquer qui est responsable de quoi sur le Trello
+     - cibler les listes de prospects à qualifier et les prospects qualifiés à convertis et les mettre dans le wiki et indiquer qui est responsable de quoi
 - Réunion hebdomadaire le lundi matin après la réunion de priorisation pour faire un point sur l'atteinte des objectifs
 
 ## Cycle 1
