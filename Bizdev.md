@@ -3,12 +3,6 @@
 - Présentation de TPS ([document général](https://docs.google.com/presentation/d/1meAFPKULIdQAIUnrut0JSPH3zsuiHy3FgZNqPk0EDKA/edit?usp=sharing) et [synopsis pour les démos](https://docs.google.com/document/d/1kVMax4le0t2Z6mrwPYm5lnrr_nYG85hItk_okUQ_8RQ/edit?usp=sharing))
 - Terminer sur les prochaines étapes (refus, attente, calendrier pour passer en production)
 
-## Outils
-- [Trello Prospects](https://trello.com/b/KnTahhvd/tps-prospects)
-- Pour les démos :
-     - [appear.in](https://appear.in/), service de visio souvent bloqué dans les administrations
-     - [screenleap.com](https://www.screenleap.com/), service de partage d'écran limité à 30 mns en version gratuite
-
 ## Suivi
 
 > [Processus de conversion](https://github.com/sgmap/tps/wiki/Processus-de-conversion)
