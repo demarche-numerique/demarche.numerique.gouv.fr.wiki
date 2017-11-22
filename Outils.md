@@ -45,7 +45,6 @@
 
 - [Pipedrive](https://app.pipedrive.com/)
   * [[Utilisation de Pipedrive]]
-- [Trello Prospects](https://trello.com/b/KnTahhvd/tps-prospects)
 - Pour les démos :
      - [appear.in](https://appear.in/), service de visio souvent bloqué dans les administrations
      - [screenleap.com](https://www.screenleap.com/), service de partage d'écran limité à 30 mn en version gratuite
