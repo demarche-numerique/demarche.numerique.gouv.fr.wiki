@@ -41,13 +41,19 @@ Conversion
      - Contenu: 
           - Brève présentation de TPS
           - Envoi de documentation générale et du lien vers le gitbook : https://tps.gitbooks.io/tps-documentation/content/  
-* Demande de recensement de cas d'usages
-* Annonce d'un retour sous 15 jours pour faire le point sur les cas d'usages identifiés
-* Se tenir à leur disposition pour toute explication
+          - Demande de recensement de cas d'usages
+          - Annonce d'un retour sous 15 jours pour faire le point sur les cas d'usages identifiés
+          - Se tenir à leur disposition pour toute explication
 
-2 . Retour après phase de recensement sous deux semaines : 
-Moyen : 
-Appel téléphonique puis template de mail xx
-Contenu : 
-- Dans le cas d'un organisme autonome dans l'utilisation de TPS : 
-Validation des cas d'usages
+- Retour après phase de recensement sous deux semaines : 
+     - Moyens : Appel téléphonique puis template de mail xx
+     - Contenu : 
+          - Validation des cas d'usages 
+          - Dans le cas d'un organisme autonome dans l'utilisation de TPS : 
+               - Annonce d'un retour sous 3 semaines pour faire le point sur les tests
+               - Template de mail xxx avec création de compte administrateur
+          - Dans le cas d'un organisme pas autonome pour une procédure existante sur TPS:
+               - Fixer une réunion pour faire une démo d’utilisation de TPS avec la procédure existante 
+               - Template de mail xxxx avec création de compte administrateur et mise en contact avec l'administration à l'origine du formulaire demandé
+               - Annonce d'un retour sous 15 jours pour faire le point sur les tests
+          - Dans le cas d'un organisme pas autonome pour une procédure nouvelle:
