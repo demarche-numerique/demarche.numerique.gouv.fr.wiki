@@ -36,15 +36,14 @@ Conversion
 
 ## Processus de conversion client
 
-1 . Premier contact:
-Moyens:
-Template de mail x ou appel téléphonique
-Contenu: 
-Brève présentation de TPS
-Envoi de documentation générale et du lien vers le gitbook : https://tps.gitbooks.io/tps-documentation/content/  
-Demande de recensement de cas d'usages
-Annonce d'un retour sous 15 jours pour faire le point sur les cas d'usages identifiés
-Se tenir à leur disposition pour toute explication
+- Premier contact:
+     - Moyens:Template de mail x ou appel téléphonique
+     - Contenu: 
+* Brève présentation de TPS
+* Envoi de documentation générale et du lien vers le gitbook : https://tps.gitbooks.io/tps-documentation/content/  
+* Demande de recensement de cas d'usages
+* Annonce d'un retour sous 15 jours pour faire le point sur les cas d'usages identifiés
+* Se tenir à leur disposition pour toute explication
 
 2 . Retour après phase de recensement sous deux semaines : 
 Moyen : 
