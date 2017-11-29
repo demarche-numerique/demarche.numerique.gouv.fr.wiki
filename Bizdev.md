@@ -24,3 +24,31 @@ Acquisition : exploitation de la liste des formulaires CERFA non dématérialis�
 Conversion
 - Benjamin : ARS idf, SGAR IDF, CNAC, OFII, INDF, CAF Pas-de-Calais, URSAFF Idf, Banque de France, Département Aude, Hauts-de-Seine, Département Calvados, Département Seine Saint-Denis, Département Pas-de-Calais (12)
 - Ivan : INAO, OISE, DGALN/DHUP, DGAC, ENS, DIRECCTE Haut-de-France (7)
+
+## Pipedrive
+
+- Stock : premier contact établi avec un organisme public intéressé par TPS
+- Recensement : l'organisme public est en phase de recensement auprès des services métiers afin d'identifier des procédures susceptibles d’être dématérialisés avec TPS 
+- Accompagnement : l'organisme n'est pas autonome dans la prise en main de TPS : aide à la création de formulaires et démo avec partage d'écran
+- Tests : l'organisme teste TPS avant de passer en production
+- Actifs : Procédure passée en production
+- Échoués : l'organisme est arrivé à la conclusion que TPS n'est pas la solution adaptée     
+
+## Processus de conversion client
+
+1 . Premier contact:
+Moyens:
+Template de mail x ou appel téléphonique
+Contenu: 
+Brève présentation de TPS
+Envoi de documentation générale et du lien vers le gitbook : https://tps.gitbooks.io/tps-documentation/content/  
+Demande de recensement de cas d'usages
+Annonce d'un retour sous 15 jours pour faire le point sur les cas d'usages identifiés
+Se tenir à leur disposition pour toute explication
+
+2 . Retour après phase de recensement sous deux semaines : 
+Moyen : 
+Appel téléphonique puis template de mail xx
+Contenu : 
+- Dans le cas d'un organisme autonome dans l'utilisation de TPS : 
+Validation des cas d'usages
