@@ -24,6 +24,20 @@ Au final, si ces paramètres sont présents, un bouton supplémentaire 'retour �
 Au moment de visualisation de la liste, on stocke coté client, la liste des dossiers id.
 Au moment de l'affichage d'un dossier, si la liste existe, on calcule coté client le bouton next et suivant
 
+lorsqu'on clique sur un dossier de la liste triée
+1. la page renvoyée stocke en [session storage](https://developer.mozilla.org/fr/docs/Web/API/Window/sessionStorage) (pour que ce contexte ne soit pas partagé entre les onglets)
+* la recherche effectuée
+* la liste des dossiers précédents
+* la liste des dossiers suivants
+
+`sessionStorage.setItem('context', JSON.stringify({ search: '...', next_ids: [], previous_ids: []));`
+
+2. Lorsqu'un dossier est affiché, si la clé contexte existe en sessionStorage, les boutons `dossier précédent` et `dossier suivant` sont ajoutés dynamiquement dans la page. Le lien du bouton suivant sera
+
+`/procedures/x/dossiers/y/next?search=...&next_ids=[]`
+
+3. Le controller effectue la recherche et retourne le dossier avec l'id `(next_ids & search_ids)[0]` (le premier des dossiers de la liste initiale qui est encore dans la recherche) mais également next_ids et previous. puis go 1.
+
 ### Avantages
 * C'est plutôt simple à faire
 
