@@ -1,6 +1,6 @@
 # ETQ Accompagnateur, il est pénible actuellement de devoir retourner sur la liste des dossiers, trouver la bonne page de la liste et cliquer sur le dossier, et recommencer à chaque fois.
 
-Exemple à trouver
+Exemples à trouver
 
 # Solution envisagée
 
