@@ -40,7 +40,7 @@ lorsqu'on clique sur un dossier de la liste triée
 current_id = 12
 searched_ids = procedure.dossiers.where(...).order(...) # [1, 2, 4, 15, 26]
 ordered_ids = procedure.dossiers.order(...) # [1, 3, 12, 13, 15, 26]
-bigger_than_current_ids = ordered_ids.slice(ordered_ids.index(current_id)..-1) # [13, 15, 26]
+bigger_than_current_ids = ordered_ids.slice((ordered_ids.index(current_id) + 1)..-1) # [13, 15, 26]
 next = (bigger & search_ids)[0] # [15, 26][0] TODO: next == nil
 ```
 ### Avantages
