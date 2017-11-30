@@ -27,17 +27,22 @@ Au moment de l'affichage d'un dossier, si la liste existe, on calcule coté clie
 lorsqu'on clique sur un dossier de la liste triée
 1. la page renvoyée stocke en [session storage](https://developer.mozilla.org/fr/docs/Web/API/Window/sessionStorage) (pour que ce contexte ne soit pas partagé entre les onglets)
 * la recherche effectuée
-* la liste des dossiers précédents
-* la liste des dossiers suivants
+* l'id courant du dossier
 
-`sessionStorage.setItem('context', JSON.stringify({ search: '...', next_ids: [], previous_ids: []));`
+`sessionStorage.setItem('context', JSON.stringify({ search: '...', current_id: 12));`
 
 2. Lorsqu'un dossier est affiché, si la clé contexte existe en sessionStorage, les boutons `dossier précédent` et `dossier suivant` sont ajoutés dynamiquement dans la page. Le lien du bouton suivant sera
 
-`/procedures/x/dossiers/y/next?search=...&next_ids=[]`
+`/procedures/x/dossiers/y/next?search=...&current_id=12`
 
-3. Le controller effectue la recherche et retourne le dossier avec l'id `(next_ids & search_ids)[0]` (le premier des dossiers de la liste initiale qui est encore dans la recherche) mais également next_ids et previous. puis go 1.
-
+3. coté controller, pour le next
+```
+current_id = 12
+searched_ids = procedure.dossiers.where(...).order(...) # [1, 2, 4, 15, 26]
+ordered_ids = procedure.dossiers.order(...) # [1, 3, 12, 13, 15, 26]
+bigger_than_current_ids = ordered_ids.slice(ordered_ids.index(current_id)..-1) # [13, 15, 26]
+next = (bigger & search_ids)[0] # [15, 26][0] TODO: next == nil
+```
 ### Avantages
 * C'est plutôt simple à faire
 
