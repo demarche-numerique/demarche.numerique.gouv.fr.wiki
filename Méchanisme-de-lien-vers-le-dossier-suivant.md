@@ -21,30 +21,34 @@ Au final, si ces paramètres sont présents, un bouton supplémentaire 'retour �
 * L'accompagnateur doit repasser par la liste pour aller au dossier suivant, mais il peut le faire quand meme si on veut, donc ça va
 
 ## Meilleure solution (selon SLE)
-Au moment de visualisation de la liste, on stocke coté client, la liste des dossiers id.
-Au moment de l'affichage d'un dossier, si la liste existe, on calcule coté client le bouton next et suivant
 
-lorsqu'on clique sur un dossier de la liste triée
-1. la page renvoyée stocke en [session storage](https://developer.mozilla.org/fr/docs/Web/API/Window/sessionStorage) (pour que ce contexte ne soit pas partagé entre les onglets)
-* la recherche effectuée
-* l'id courant du dossier
+1. Les liens de la liste triée filtrée des dossiers, sont de la forme 
+`procedures/x/dossiers/12[/messagerie|/annotations-privees|...]?search={ filter: [{ table: t, column: c, value: v }], order:{ table: t, column: c, order: o }}`
 
-`sessionStorage.setItem('context', JSON.stringify({ search: '...', current_id: 12));`
+2. Le serveur serialize cette recherche dans la page html pour stockage en [session storage](https://developer.mozilla.org/fr/docs/Web/API/Window/sessionStorage) (pour que ce contexte ne soit pas partagé entre les onglets)
 
-2. Lorsqu'un dossier est affiché, si la clé contexte existe en sessionStorage, les boutons `dossier précédent` et `dossier suivant` sont ajoutés dynamiquement dans la page. Le lien du bouton suivant sera
+`sessionStorage.setItem('search_context', JSON.stringify({ search: { filter: [...], order: {...} }, current_id: 12));`
 
-`/procedures/x/dossiers/y/next?search=...&current_id=12`
+3. coté client, si la clé `search_context` existe en sessionStorage, les boutons `dossier précédent` et `dossier suivant` sont ajoutés dynamiquement dans la page ainsi que le contexte de recherche. Le lien du bouton suivant sera
 
-3. coté controller, pour le next
+`/procedures/x/dossiers/12/next?search={ filter: [...], order: {...} }`
+
+4. coté controller, pseudo code pour trouver le dossier suivant
 ```
 current_id = 12
 searched_ids = procedure.dossiers.where(...).order(...) # [1, 2, 4, 15, 26]
 ordered_ids = procedure.dossiers.order(...) # [1, 3, 12, 13, 15, 26]
 bigger_than_current_ids = ordered_ids.slice((ordered_ids.index(current_id) + 1)..-1) # [13, 15, 26]
-next = (bigger & search_ids)[0] # [15, 26][0] TODO: next == nil
+next_id = (bigger & search_ids)[0] # [15, 26][0] TODO: next == nil
 ```
+
+le serveur retourne le dossier `next_id` et sérialise dans la page le nouveau contexte de recherche.
+
+
 ### Avantages
-* C'est plutôt simple à faire
+* Possibilité d'aller directement au dossier suivant/précédent depuis le dossier en cours
+* L'ordre des dossiers suivants et précédents est calculé selon l'ordre de la recherche
+* Les dossiers affichés appartiennent toujours au résultat de la recherche
 
 ### Inconvénients
-* possibilité de comportement magique, mais qui n'aime pas la magie ?
+* problème au niveau
