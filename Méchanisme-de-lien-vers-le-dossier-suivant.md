@@ -49,6 +49,7 @@ le serveur retourne le dossier `next_id` et sérialise dans la page le nouveau c
 * Possibilité d'aller directement au dossier suivant/précédent depuis le dossier en cours
 * L'ordre des dossiers suivants et précédents est calculé selon l'ordre de la recherche
 * Les dossiers affichés appartiennent toujours au résultat de la recherche
+* Le contexte de recherche est uniquement sauvegardé dans l'onglet en cours, ce qui permet d'avoir plusieurs contextes de recherche différents dans différents onglets
 
 ### Inconvénients
-* problème au niveau
+* problème potentiel au niveau de la taille des urls transmettant le contexte de recherche ... possibilité de transmettre uniquement un id de contexte qui aura été préalablement sauvegardé en base mais qui rend l'url moins compréhensible
