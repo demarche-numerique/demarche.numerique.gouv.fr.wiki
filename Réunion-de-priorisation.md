@@ -1,5 +1,9 @@
 ## Ordre du jour de la prochaine réunion
 
+### 2017-11-30 Priorisation mensuelle
+![img_4019](https://user-images.githubusercontent.com/847942/33495742-e6d5b4b6-d6c7-11e7-9515-bc45aed1eebe.JPG)
+
+
 ### 2017-11-21
 - [ ] Discuter de la refonte de la home, multi profils et changements de nom (Tous)
 - [ ] RGS, en attente du retour de Philippe
