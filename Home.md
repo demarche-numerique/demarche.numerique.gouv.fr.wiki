@@ -44,6 +44,10 @@
 - [[Mécanisme pour voir les messages en attente]]
 - [[Ordre des données d'un dossier]]
 
+# Technique
+
+- [[Mécanisme de lien vers le dossier suivant]]
+
 # Connaissances
 
 - [[Solutions similaires]]
