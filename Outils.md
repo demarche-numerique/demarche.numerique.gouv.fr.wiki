@@ -37,7 +37,6 @@
 - [Kibana](https://kibana.apientreprise.fr/)
 - [Sentry](https://sentry.apientreprise.fr/)
 - [CircleCI](https://circleci.com/gh/sgmap/tps)
-- [NewRelic](https://rpm.newrelic.com/)
 - [Skylight](https://www.skylight.io/app/applications/zAvWTaqO0mu1/)
 - [Mailjet](https://app.mailjet.com/dashboard)
 
