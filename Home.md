@@ -48,6 +48,10 @@
 
 - [[Mécanisme de lien vers le dossier suivant]]
 
+# Bizdev
+
+- [[Atelier de formation]]
+
 # Connaissances
 
 - [[Solutions similaires]]
