@@ -24,6 +24,8 @@
 
 - On ne répond aux mails "Demande de démo Téléprocédures Simplifiées" que si l'expediteur a une adresse administrative (sinon on ferme)
 
+- Lorsqu'une demande entraine la création d'une issue ou correspond à une issue déjà existante, noter dans l'issue la référence en ticket pour pouvoir la confirmer une fois l'issue fermée. Cf. [[Utilisation des issues]].
+
 - Lorsqu'un problème revient plusieurs fois :
   * documenter le problème et ses solutions dans les [Docs](https://secure.helpscout.net/docs/59eda64b0428630253621180/)
   * créer une réponse enregistrée si c'est pertinent
