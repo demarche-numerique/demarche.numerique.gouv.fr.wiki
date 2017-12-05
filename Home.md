@@ -45,12 +45,6 @@
 - [[Méchanisme pour voir les messages en attente]]
 - [[Ordre des données d'un dossier]]
 
-## Meta
-
-- [[Sécurité et fiabilité]]
-- [[Données à caractère personnel]]
-- [[FAQ Juridique]]
-
 # Connaissances
 
 - [[Solutions similaires]]
