@@ -4,6 +4,8 @@
 
 # Mise en page
 
-- Pas de gras, italique possible pour faire ressortir les éléments clés
-- Titres en haut de page en Heading 3
+- Commencer chaque page par le titre de la page, en Heading 3
 - Sous-titres en Heading 4
+- Utiliser le gras si besoin pour structurer les listes
+- Utiliser l'italique pour le vocabulaire de TPS
+- Ne pas utiliser la mise en forme particulière pour les organismes, ni pour TPS
