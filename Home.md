@@ -17,6 +17,7 @@
 ## Support client
 
 - [[Utilisation de HelpScout]]
+- [[Utilisation des issues]]
 
 ## Développement
 
