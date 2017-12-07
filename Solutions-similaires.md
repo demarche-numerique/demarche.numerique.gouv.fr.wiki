@@ -4,6 +4,7 @@
 
 - [Publik](https://publik.entrouvert.com/)
 - [6tzen](http://www.6tzen.fr/)
+- [Eolas](https://cms.eolas.fr/500-des-formulaires-sur-mesure-.htm)
 
 ## Générique
 
