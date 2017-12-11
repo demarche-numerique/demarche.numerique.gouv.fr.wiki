@@ -1,7 +1,6 @@
 # Branches
 
-- `develop`, branche de travail
-- `staging`, branche qui contient le code du site tel qu'il est [en intégration](https://tps-dev.apientreprise.fr/)
+- `dev`, branche qui contient le code du site tel qu'il est [en intégration](https://tps-dev.apientreprise.fr/)
 - `master`, branche qui contient le code du site tel qu'il est [en production](https://tps-dev.apientreprise.fr/)
 
 # Workflow
