@@ -9,3 +9,7 @@
 - Utiliser le gras si besoin pour structurer les listes
 - Utiliser l'italique pour le vocabulaire de TPS
 - Ne pas utiliser la mise en forme particulière pour les organismes, ni pour TPS
+
+# Typographie
+
+- Voir [[Typographie]]
