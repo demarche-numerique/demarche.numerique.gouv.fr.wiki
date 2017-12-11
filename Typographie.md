@@ -15,6 +15,12 @@
   > Mme Coty
 - Numéro : `Nº`, suivi d'une espace insécable (` `)
   > Dossier nº 12
+- Ordinaux
+  * Premier : `1er`
+  * Première : `1re`
+  * Second : `2nd`
+  * Seconde : `2de`
+  * Deuxième, troisième, etc. : `2e`, `3e`
 
 # Nombres
 
@@ -37,3 +43,5 @@
 
 - Format téléphonique : groupes de 2 chiffres séparés par des espaces insécables
   > 08 36 65 65 65
+
+- Devises : ne pas écrire `EUR`, utiliser le signe `€`
