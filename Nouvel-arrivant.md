@@ -9,6 +9,7 @@
 - [ ] Rejoindre nos [canaux Slack](https://github.com/sgmap/tps/wiki/Outils#communication-interne)
 - [ ] Donner l’accès au [Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
 - [ ] Donner le mot de passe du Keepass
+- [ ] Se créer un compte [GitHub](https://github.com/)
 - [ ] Se créer un compte [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
 
 ### Développeur
