@@ -2,6 +2,7 @@
 
 - [ ] Lire [le wiki de beta.gouv.fr](https://github.com/sgmap/beta.gouv.fr/wiki)
 - [ ] Lire [le wiki de TPS](https://github.com/sgmap/tps/wiki)
+- [ ] Lire [la documentation de TPS](https://tps.gitbooks.io/tps-documentation/content/)
 
 ## À l’arrivée
 
