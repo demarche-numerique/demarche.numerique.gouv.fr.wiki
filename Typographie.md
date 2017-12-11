@@ -1,6 +1,6 @@
 # Ponctuation
 
-- Signes de ponctuations précédés par une espace insécable et suivis par une espace simple : `:`, `;`, `?`, `!`
+- Signes de ponctuations précédés par une espace insécable et suivis par une espace simple : `:`, `;`, `?`, `!`
 - Signes de ponctuations suivis par une espace : `,`, `.`, `…`
 - Points de suspension : utiliser `…` et pas `...`
 - Utiliser des guillemets français (`«»`) et pas des guillemets anglais (`“”`) ou des guillemets droits (`""`)
