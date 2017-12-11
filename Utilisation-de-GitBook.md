@@ -1,6 +1,8 @@
 # Règles d’écriture
 
 - Ecriture descriptive, non commerciale
+- Ne pas utiliser [la formulation "cliquez ici" pour les liens](https://www.smashingmagazine.com/2012/06/links-should-never-say-click-here/)
+- Limiter l'utilisation des points d'exclamation
 
 # Mise en page
 
