@@ -20,12 +20,12 @@
 
 - [HelpScout (Mailbox)](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
   * [[Utilisation de HelpScout]]
-- [HelpScout (Docs : Problèmes connus)](https://secure.helpscout.net/docs/59eda64b0428630253621180/)
 
-## Documentation
+## Documentation et FAQ
 
 - [GitBook](https://www.gitbook.com/book/tps/tps-documentation/)
   * [[Utilisation de GitBook]]
+- [HelpScout (Docs : FAQ TPS)](https://secure.helpscout.net/docs/59eda64b0428630253621180/)
 
 ## Développement
 
