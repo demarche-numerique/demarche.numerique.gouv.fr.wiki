@@ -7,9 +7,9 @@
 
 - [ ] Effectuer [l’onboarding de beta.gouv.fr](https://github.com/sgmap/beta.gouv.fr/wiki/Bienvenue)
 - [ ] Rejoindre nos [canaux Slack](https://github.com/sgmap/tps/wiki/Outils#communication-interne)
-- [ ] Donner l’accès au Google Drive
+- [ ] Donner l’accès au [Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
 - [ ] Donner le mot de passe du Keepass
-- [ ] Se créer un compte HelpScout
+- [ ] Se créer un compte [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
 
 ### Développeur
 
@@ -19,7 +19,7 @@
 - [ ] Se créer un compte [InVision](https://projects.invisionapp.com)
 - [ ] Se créer un compte [Zeplin](https://app.zeplin.io/project.html#pid=58d91c6f824616263cb8b508)
 - [ ] Ajouter la clé SSH aux serveurs
-- [ ] Lire le wiki API Entreprise
+- [ ] Lire [le wiki API Entreprise](https://wiki.apientreprise.fr/)
 - [ ] Cloner le projet, faire tourner les tests
 
 ### Business developer
