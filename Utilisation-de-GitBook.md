@@ -1,3 +1,8 @@
+# Raccourcis
+
+- Pour faire un saut à la ligne : <kbd>Shift</kbd> + <kbd>Entrée</kbd>
+- Pour faire un lien sur du texte surligné : <kbd>CTRL</kbd>/<kbd>command</kbd> + <kbd>K</kbd>
+
 # Règles d’écriture
 
 - Ecriture descriptive, non commerciale
