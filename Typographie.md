@@ -39,6 +39,14 @@
 - Pour l'heure, on utilise l'abréviation `h`, entourée d'espaces insécables
   > 12 h 36
 
+# Noms
+
+- On écrit d'abord le prénom, puis le nom de famille
+  > Henry Duflot
+
+- On écrit uniquement la première lettre du nom de famille en capitale
+  > M. Duflot
+
 # Divers
 
 - Format téléphonique : groupes de 2 chiffres séparés par des espaces insécables
