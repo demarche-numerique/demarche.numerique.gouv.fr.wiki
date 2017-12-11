@@ -48,6 +48,10 @@
 - On écrit uniquement la première lettre du nom de famille en capitale
   > M. Duflot
 
+# Accents
+
+- Les lettres avec un accent ne doivent pas perdre leur accent lors du passage en capitale : `À`, `É`, `È`, `Ê`, etc.
+
 # Divers
 
 - Format téléphonique : groupes de 2 chiffres séparés par des espaces insécables
