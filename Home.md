@@ -10,6 +10,7 @@
 
 # Styleguides et règles
 
+- [[Nouvel arrivant]]
 - [[Utilisation des issues]]
 - [[Vocabulaire]]
 - [[Typographie]]
