@@ -1,16 +1,16 @@
 # Phase 1
 
-- [ ] Rediriger le nouveau domaine vers nos serveurs
-- [ ] Rediriger les variantes du nouveau domaine vers le nouveau domaine
+- [ ] Rediriger le nouveau domaine vers nos serveurs @mmagn
+- [ ] Rediriger les variantes du nouveau domaine vers le nouveau domaine @mmagn
 - [ ] Acheter et configurer le certificat SSL du nouveau domaine
-- [ ] Configurer les mailing-lists sur le nouveau domaine
-- [ ] Configurer Mailjet pour le nouveau domaine
-- [ ] Configurer HelpScout pour la nouvelle adresse de contact
-- [ ] Envoyer un email préventif aux administrateurs, appel à remarques et observations (whitelisting des mails)
-- [ ] Mettre un bandeau sur le site qui annonce le futur changement de nom
+- [ ] Configurer les mailing-lists sur le nouveau domaine @gregoirenovel
+- [ ] Configurer Mailjet pour le nouveau domaine @gregoirenovel
+- [ ] Configurer HelpScout pour la nouvelle adresse de contact @gregoirenovel
+- [ ] Envoyer un email préventif aux administrateurs, appel à remarques et observations (whitelisting des mails) @mmagn
 
 # Phase 2
 
+- [ ] Mettre un bandeau sur le site qui annonce le futur changement de nom @gregoirenovel
 - [ ] Envoyer un mail à tout le monde qui informe du futur changement de nom avec une date précise
 
 # Phase 3
