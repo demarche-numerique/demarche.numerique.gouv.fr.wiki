@@ -5,7 +5,7 @@
 - Écrire une description la plus détaillée possible, qui donne le contexte et décrit bien le problème. Dans l’idéal, il faudrait renseigner (quand c’est pertinent) :
   * le nom et la version du navigateur utilisé
   * l’intention initiale
-  * ce que vous avait fait (les étapes permettant de reproduire le problème)
+  * ce que vous avez fait (les étapes permettant de reproduire le problème)
   * le résultat obtenu
   * le résultat qui était attendu
   * une ou plusieurs captures d’écran qui illustrent le problème
