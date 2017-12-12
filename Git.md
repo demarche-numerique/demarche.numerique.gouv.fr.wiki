@@ -16,6 +16,7 @@
 
 - Donner un nom descriptif à ses branches
 - Dans le cas où un commit corrige un bug ou implémente une feature, commencer le message de commit par `[Fix #XX]` ou `[Ref #XX]`
+- Les messages de commit sont écrits en anglais
 - Faire une branche par "sujet", ne pas faire de branches trop lourdes
 - Faire les commits les plus unitaires possible
 - Séparer les modifications relatives à du nettoyage dans un commit séparé, voire une PR séparée
