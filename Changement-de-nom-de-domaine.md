@@ -24,6 +24,7 @@
 - [ ] Rediriger anciens mails vers nouveau mails
 - [ ] Mettre en prod le site avec le nouveau wording
 - [ ] Changer le nom du channel Slack
+- [ ] Changer le repo Github et les liens associés
 
 # Questions ?
 
