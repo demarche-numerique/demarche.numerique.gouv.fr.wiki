@@ -12,6 +12,7 @@
 - [ ] Donner le mot de passe du Keepass
 - [ ] Se créer un compte [GitHub](https://github.com/)
 - [ ] Se créer un compte [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
+- [ ] Ajouter l'adresse email aux mailing-lists internes
 
 ### Développeur
 
