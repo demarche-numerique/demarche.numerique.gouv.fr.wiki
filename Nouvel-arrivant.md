@@ -15,6 +15,7 @@
 
 ### Développeur
 
+- [ ] Encrypter son disque dur
 - [ ] Se créer un compte [CircleCI](https://circleci.com/gh/sgmap/tps)
 - [ ] Se créer un compte [Sentry](https://sentry.apientreprise.fr)
 - [ ] Se créer un compte [Skylight](https://circleci.com/gh/sgmap/tps)
