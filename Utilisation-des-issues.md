@@ -54,3 +54,4 @@
 - Faire une passe régulière sur [les issues fermées avec le tag `sentry`](https://github.com/sgmap/tps/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+tag%3Asentry) :
   * marquer l'issue de Sentry correspondante comme résolue
   * enlever le tag `sentry` de l'issue
+  * contacter les personnes touchées par le problème (cf. la partie "User" sur Sentry) pour les informer de sa résolution
