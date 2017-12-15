@@ -3,9 +3,9 @@
 ### 2017-11-30 Priorisation mensuelle
 
 Listes fonctionnalités manquantes sur la nouvelle UI :
-- https://github.com/sgmap/tps/issues/1016
-- https://github.com/sgmap/tps/issues/1015
-- https://github.com/sgmap/tps/issues/963
+- [x] https://github.com/sgmap/tps/issues/1016
+- [x] https://github.com/sgmap/tps/issues/1015
+- [x] https://github.com/sgmap/tps/issues/963
 
 ![img_4019](https://user-images.githubusercontent.com/847942/33495742-e6d5b4b6-d6c7-11e7-9515-bc45aed1eebe.JPG)
 
