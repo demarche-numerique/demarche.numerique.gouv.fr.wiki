@@ -19,4 +19,5 @@
 - Les messages de commit sont écrits en anglais
 - Faire une branche par "sujet", ne pas faire de branches trop lourdes
 - Faire les commits les plus unitaires possible
+- Les commits correctifs sont à fixuper dans les commits qu'ils corrigent
 - Séparer les modifications relatives à du nettoyage dans un commit séparé, voire une PR séparée
