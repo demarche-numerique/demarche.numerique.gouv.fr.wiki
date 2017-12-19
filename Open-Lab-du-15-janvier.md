@@ -47,3 +47,5 @@
 - Captage vidéo
 - Répétition
 - Faire venir les ministères pour leur faire le show et convertir
+- Booker henri
+- Segmenter invitations
