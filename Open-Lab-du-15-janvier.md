@@ -5,9 +5,9 @@
 
 # Programme
 
-- 10 h 00 : accueil
+- 09 h 30 : accueil
 
-- 10 h 15 : présentation
+- 10 h 00 : présentation
   * Introduction : Henri
   * Passé (histoire) : Phillippe
   * Present (nouvelles features) :
@@ -20,9 +20,9 @@
   * Futur (roadmap) :
      - nouvelle interface usager
 
-- 11 h 15 : pause café
+- 11 h 30 : pause café
 
-- 11 h 45 : témoignages
+- 12 h 00 : témoignages
   * diffusion : écologie
   * diffusion : SIDSIC du Rhone
   * interconnexion : France Agrimer
@@ -32,7 +32,7 @@
   * cas simples : ANSM
   * cas simples : DETR
 
-- 12 h 30 : buffet
+- 12 h 45 : buffet
 
 - 14 h 00 : ateliers
   * Organiser un service avec TPS (chefs de service) : Philippe
