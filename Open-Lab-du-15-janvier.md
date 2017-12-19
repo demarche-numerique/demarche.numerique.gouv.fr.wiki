@@ -1,6 +1,6 @@
 # Date
 
-- 29
+- Lundi 29 janvier
 
 
 # Programme
@@ -49,3 +49,4 @@
 - Faire venir les ministères pour leur faire le show et convertir
 - Booker henri
 - Segmenter invitations
+- Café
