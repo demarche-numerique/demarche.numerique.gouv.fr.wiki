@@ -1,8 +1,3 @@
-# Date
-
-- Lundi 29 janvier
-
-
 # Programme
 
 - 09 h 30 : accueil
