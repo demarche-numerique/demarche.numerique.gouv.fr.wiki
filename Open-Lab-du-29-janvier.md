@@ -36,13 +36,26 @@
   * Retours d’utilisation (2 devs)
   * Atelier tech (2 devs)
 
-# Vrac
+# Todo
 
-- Journalistes
-- Captage vidéo
-- Répétition
-- Faire venir les ministères pour leur faire le show et convertir
-- Booker henri
-- Segmenter invitations
-- Café
-- Traiteur
+## Invitations
+
+- [ ] Faire venir les ministères pour leur faire le show et convertir
+- [ ] Envoyer des invitations, segmentées par type d'invité
+
+## Communication
+
+- [ ] Inviter des journalistes
+- [ ] Organiser la captation vidéo
+
+## Présentations
+
+- [ ] Booker Henri
+- [ ] Faire les slides
+- [ ] Répéter
+
+## Logistique
+
+- [ ] Café
+- [ ] Traiteur
+
