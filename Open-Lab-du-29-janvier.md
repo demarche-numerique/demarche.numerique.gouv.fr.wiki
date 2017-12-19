@@ -5,27 +5,27 @@
 - 10 h 00 : présentation
   * Introduction : Henri
   * Passé (histoire) : Phillippe
-  * Present (nouvelles features) :
+  * Présent (nouvelles features) : ?
      - nouvelle interface administrateur
      - notifications avancées
      - impression
      - documentation
      - RGS
      - changement de nom
-  * Futur (roadmap) :
+  * Futur (roadmap) : ?
      - nouvelle interface usager
 
 - 11 h 30 : pause café
 
-- 12 h 00 : témoignages
-  * diffusion : écologie
-  * diffusion : SIDSIC du Rhone
-  * interconnexion : France Agrimer
-  * interconnexion : Finamatic
-  * instruction collaborative : Politique de la Ville (Pas-de-Calais)
-  * instruction collaborative : INDS
-  * cas simples : ANSM
-  * cas simples : DETR
+- 12 h 00 : témoignages :
+  * Diffusion : Écologie
+  * Diffusion : SIDSIC du Rhone
+  * Interconnexion : France Agrimer
+  * Interconnexion : Finamatic
+  * Instruction collaborative : Politique de la Ville (Pas-de-Calais)
+  * Instruction collaborative : INDS
+  * Cas simples : ANSM
+  * Cas simples : DETR
 
 - 12 h 45 : buffet
 
