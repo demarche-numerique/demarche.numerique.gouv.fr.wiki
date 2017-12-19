@@ -50,3 +50,4 @@
 - Booker henri
 - Segmenter invitations
 - Café
+- Traiteur
