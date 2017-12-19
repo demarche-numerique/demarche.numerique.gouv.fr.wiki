@@ -1,10 +1,24 @@
+# Date
+
+- 29
+
+
+# Programme
+
 - 10 h 00 : accueil
 
 - 10 h 15 : présentation
   * Introduction : Henri
   * Passé (histoire) : Phillippe
   * Present (nouvelles features) :
+     - nouvelle interface administrateur
+     - notifications avancées
+     - impression
+     - documentation
+     - RGS
+     - changement de nom
   * Futur (roadmap) :
+     - nouvelle interface usager
 
 - 11 h 15 : pause café
 
@@ -21,3 +35,10 @@
 - 12 h 30 : buffet
 
 - 14 h 00 : ateliers
+
+# Vrac
+
+- Journalistes
+- Captage vidéo
+- Répétition
+- Faire venir les ministères pour leur faire le show et convertir
