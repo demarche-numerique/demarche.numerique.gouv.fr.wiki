@@ -20,7 +20,7 @@
 - 12 h 00 : témoignages :
   * Diffusion : Écologie
   * Diffusion : SIDSIC du Rhone
-  * Interconnexion : France Agrimer
+  * Interconnexion : CGDD
   * Interconnexion : Finamatic
   * Instruction collaborative : Politique de la Ville (Pas-de-Calais)
   * Instruction collaborative : INDS
