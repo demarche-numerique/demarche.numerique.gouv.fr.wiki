@@ -1,3 +1,5 @@
+# Nouvel arrivant
+
 ## Avant l’arrivée
 
 - [ ] Lire [le wiki de beta.gouv.fr](https://github.com/sgmap/beta.gouv.fr/wiki)
@@ -30,3 +32,7 @@
 
 - [ ] Se créer un compte [Pipedrive](https://app.pipedrive.com)
 - [ ] Se créer un compte [GitBook](https://beta.gitbook.com/login/tps)
+
+# Équipe
+
+- [ ] Prévenir Matthias si l'arrivant sera géré par Octo
