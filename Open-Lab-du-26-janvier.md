@@ -65,21 +65,24 @@
   * [ ] ANSM @Camille
   * [ ] DETR @Camille
 - [ ] Compiler les emails
-  * [ ] administrateurs en production + administrateurs dans le pipe (pre-prod)
-  * [ ] administrateurs à convertir
-  * [ ] SIDSIC et les contacts préfecture
-  * [ ] contacts tech
-  * [ ] contacts liste complémentaire organismes publics
+  * [ ] administrateurs en production + administrateurs dans le pipe (pre-prod) @Gregoire
+  * [ ] administrateurs à convertir @Camille
+  * [ ] SIDSIC et les contacts préfecture @Camille (demander à Alexis / Jean-Yves la liste des SIDSIC ?)
+  * [ ] CORMOD @Ivan
+  * [ ] contacts tech @Gregoire
+  * [ ] contacts liste complémentaire organismes publics @Ivan
 - [ ] Rédiger les mails d’invitation
   * [ ] administrateurs en production + administrateurs dans le pipe (pre-prod)
   * [ ] administrateurs à convertir
   * [ ] SIDSIC et les contacts préfecture
+  * [ ] CORMOD 
   * [ ] contacts tech
   * [ ] contacts liste complémentaire organismes publics
 - [ ] Envoyer les invitations générales
   * [ ] administrateurs en production + administrateurs dans le pipe (pre-prod)
   * [ ] administrateurs à convertir
   * [ ] SIDSIC et les contacts préfecture
+  * [ ] CORMOD 
   * [ ] contacts tech
   * [ ] contacts liste complémentaire organismes publics
 - [ ] Envoyer mail de rappel à ceux qui ne se sont pas inscrits
