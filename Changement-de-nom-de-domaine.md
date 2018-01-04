@@ -2,7 +2,7 @@
 
 - [ ] Rediriger le nouveau domaine vers nos serveurs @mmagn
 - [ ] Rediriger les variantes du nouveau domaine vers le nouveau domaine @mmagn
-- [ ] Acheter et configurer le certificat SSL du nouveau domaine
+- [ ] Acheter et configurer le certificat SSL du nouveau domaine @lesim
 - [ ] Configurer les mailing-lists sur le nouveau domaine @gregoirenovel
 - [ ] Configurer Mailjet pour le nouveau domaine @gregoirenovel
 - [ ] Configurer HelpScout pour la nouvelle adresse de contact @gregoirenovel
