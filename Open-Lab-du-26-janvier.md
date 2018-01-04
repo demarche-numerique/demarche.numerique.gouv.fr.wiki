@@ -98,6 +98,7 @@
 
 ## Logistique
 
+- [ ] Prévoir des adaptateurs VGA / HDMI
 - [ ] Café
 - [ ] Traiteur
 
