@@ -6,7 +6,7 @@
 - [ ] Configurer les mailing-lists sur le nouveau domaine @gregoirenovel
 - [ ] Configurer Mailjet pour le nouveau domaine @gregoirenovel
 - [ ] Configurer HelpScout pour la nouvelle adresse de contact @gregoirenovel
-- [ ] Envoyer un email préventif aux administrateurs, appel à remarques et observations (whitelisting des mails) @mmagn
+- [x] Envoyer un email préventif aux administrateurs, appel à remarques et observations (whitelisting des mails) @gregoirenovel
 
 # Phase 2
 
