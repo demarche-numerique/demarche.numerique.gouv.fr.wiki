@@ -35,7 +35,7 @@
 - 14 h 00 : ateliers
   * Organiser un service avec TPS (chefs de service) : Philippe
   * Créer sa première procédure sur TPS : Camille
-  * Atelier expression de besoins (Cor mods) : Ivan
+  * Atelier expression de besoins (CORMOD) : Ivan
   * Retours d’utilisation (2 devs)
   * Atelier tech (2 devs)
 
