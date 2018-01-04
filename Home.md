@@ -54,10 +54,11 @@
 
 - [[Atelier de formation]]
 
+# Événements
+
+- [[Open Lab du 26 janvier]]
+- [[Boostcamp 15 mai 2017]]
+
 # Connaissances
 
 - [[Solutions similaires]]
-
-# Archive
-
-- [[Boostcamp 15 mai 2017]]
