@@ -42,6 +42,30 @@
 
 - [ ] Faire venir les ministères pour leur faire le show et convertir
 - [ ] Envoyer des invitations, segmentées par type d'invité
+- [ ] Créer évènement Eventbrite
+- [ ] Inviter + demander à nos utilisateurs s’ils veulent bien témoigner
+  * [ ] Écologie @Philippe
+  * [ ] SIDSIC du Rhone @Ivan
+  * [ ] CGDD @Ivan
+  * [ ] Finamatic @Philippe
+  * [ ] Politique de la Ville (Pas-de-Calais) @Camille
+  * [ ] INDS @Camille
+  * [ ] ANSM @Camille
+  * [ ] DETR @Camille
+- [ ] Déterminer la date de répétition
+- [ ] Compiler les emails
+- [ ] Rédiger les mails d’invitation
+  * [ ] administrateurs en production + administrateurs dans le pipe (pre-prod)
+  * [ ] administrateurs à convertir
+  * [ ] SIDSIC et les contacts préfecture
+  * [ ] contacts tech
+  * [ ] contacts liste complémentaire organismes publics
+- [ ] Envoyer les invitations générales
+  * [ ] administrateurs en production + administrateurs dans le pipe (pre-prod)
+  * [ ] administrateurs à convertir
+  * [ ] SIDSIC et les contacts préfecture
+  * [ ] contacts tech
+  * [ ] contacts liste complémentaire organismes publics
 
 ## Communication
 
