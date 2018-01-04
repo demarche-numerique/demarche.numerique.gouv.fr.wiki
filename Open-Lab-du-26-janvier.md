@@ -71,6 +71,7 @@
   * [ ] CORMOD @Ivan
   * [ ] contacts tech @Gregoire
   * [ ] contacts liste complémentaire organismes publics @Ivan
+  * [ ] contacts Philippe @Philippe
 - [ ] Rédiger les mails d’invitation
   * [ ] administrateurs en production + administrateurs dans le pipe (pre-prod)
   * [ ] administrateurs à convertir
