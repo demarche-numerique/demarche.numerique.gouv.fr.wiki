@@ -4,16 +4,19 @@
 
 - 10 h 00 : présentation
   * Introduction : Henri
-  * Passé (histoire) : Phillippe
+  * Passé (histoire) : Philippe
   * Présent (nouvelles features) : ?
      - nouvelle interface administrateur
-     - notifications avancées
-     - impression
+       * plus claire et ergonomique
+       * personnalisation du tableau de dossiers et filtres
+       * notifications avancées
+       * fonctionnalité d'avis externes améliorée : avis anonymes + invitations recursives
      - documentation
-     - RGS
      - changement de nom
   * Futur (roadmap) : ?
      - nouvelle interface usager
+     - certification RGS
+     - grosses pièces jointes
 
 - 11 h 30 : pause café
 
@@ -38,11 +41,11 @@
 
 # Invitations
 
-- Le changement de nom et les grands jalons de l’année écoulée (reprendre les éléments de langage dans le mail pour les administrateurs)
-- Un descriptif de la journée : Programme avec détail des ateliers
+- Le changement de nom et les grands jalons de l’année écoulée
+- Un descriptif de la journée : programme avec détail des ateliers
 - Des informations pratiques
   * Lieu : 20 Avenue de Ségur, Auditorium Marceau Long, rez-de-chaussée
-  * prévoir une pièce d’identité, admission à partir de 9h.
+  * Prévoir une pièce d’identité, admission à partir de 9 h
 
 # Todo
 
