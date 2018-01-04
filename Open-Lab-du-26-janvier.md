@@ -36,6 +36,14 @@
   * Retours d’utilisation (2 devs)
   * Atelier tech (2 devs)
 
+# Invitations
+
+- Le changement de nom et les grands jalons de l’année écoulée (reprendre les éléments de langage dans le mail pour les administrateurs)
+- Un descriptif de la journée : Programme avec détail des ateliers
+- Des informations pratiques
+  * Lieu : 20 Avenue de Ségur, Auditorium Marceau Long, rez-de-chaussée
+  * prévoir une pièce d’identité, admission à partir de 9h.
+
 # Todo
 
 ## Invitations
@@ -52,8 +60,12 @@
   * [ ] INDS @Camille
   * [ ] ANSM @Camille
   * [ ] DETR @Camille
-- [ ] Déterminer la date de répétition
 - [ ] Compiler les emails
+  * [ ] administrateurs en production + administrateurs dans le pipe (pre-prod)
+  * [ ] administrateurs à convertir
+  * [ ] SIDSIC et les contacts préfecture
+  * [ ] contacts tech
+  * [ ] contacts liste complémentaire organismes publics
 - [ ] Rédiger les mails d’invitation
   * [ ] administrateurs en production + administrateurs dans le pipe (pre-prod)
   * [ ] administrateurs à convertir
@@ -66,6 +78,7 @@
   * [ ] SIDSIC et les contacts préfecture
   * [ ] contacts tech
   * [ ] contacts liste complémentaire organismes publics
+- [ ] Envoyer mail de rappel à ceux qui ne se sont pas inscrits
 
 ## Communication
 
@@ -74,8 +87,9 @@
 
 ## Présentations
 
-- [ ] Booker Henri
+- [x] Booker Henri
 - [ ] Faire les slides
+- [ ] Déterminer la date de répétition
 - [ ] Répéter
 
 ## Logistique
