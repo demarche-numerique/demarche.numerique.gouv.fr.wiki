@@ -46,6 +46,7 @@
 - Des informations pratiques
   * Lieu : 20 Avenue de Ségur, Auditorium Marceau Long, rez-de-chaussée
   * Prévoir une pièce d’identité, admission à partir de 9 h
+- Préciser selon les ateliers s'il faut venir avec son matériel informatique
 
 # Todo
 
