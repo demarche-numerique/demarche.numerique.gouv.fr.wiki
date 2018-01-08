@@ -4,7 +4,7 @@
 
 - 10 h 00 : présentation
   * Introduction : Henri
-  * Passé (histoire) : Philippe
+  * Passé (histoire) + enjeux politiques : Philippe
   * Présent (nouvelles features) : ?
      - nouvelle interface administrateur
        * plus claire et ergonomique
