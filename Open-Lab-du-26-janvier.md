@@ -14,7 +14,7 @@
      - documentation
      - changement de nom
   * Futur (roadmap) : ?
-     - nouvelle interface usager
+     - nouvelle interface usager en avril
      - certification RGS
      - grosses pièces jointes
   * Point juridique : Ivan
