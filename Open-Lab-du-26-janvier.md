@@ -72,8 +72,8 @@
   * [x] SIDSIC et les contacts préfecture @Camille (demander à Alexis / Jean-Yves la liste des SIDSIC ?)
   * [x] CORMOD @Ivan
   * [x] contacts tech @Gregoire
-  * [x] contacts liste complémentaire organismes publics @Ivan
   * [x] contacts Philippe @Philippe
+  * [ ] contacts liste complémentaire organismes publics @Ivan
 - [x] Rédiger le mail d’invitation
 - [x] Envoyer les invitations
 - [ ] Envoyer mail de rappel à ceux qui ne se sont pas inscrits
