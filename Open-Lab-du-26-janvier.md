@@ -6,11 +6,12 @@
   * Introduction : Henri
   * Passé (histoire) + enjeux politiques : Philippe
   * Présent (nouvelles features) : Grégoire
-     - nouvelle interface administrateur
+     - nouvelle interface accompagnateur
        * plus claire et ergonomique
        * personnalisation du tableau de dossiers et filtres
        * notifications avancées
        * fonctionnalité d'avis externes améliorée : avis anonymes + invitations recursives
+     - création de procédure depuis une procédure existante 
      - documentation
      - changement de nom
   * Futur (roadmap) : Sim
