@@ -56,7 +56,7 @@
 
 - [ ] Faire venir les ministères pour leur faire le show et convertir
 - [ ] Envoyer des invitations, segmentées par type d'invité
-- [ ] Créer évènement Eventbrite
+- [x] Créer évènement Eventbrite
 - [ ] Inviter + demander à nos utilisateurs s’ils veulent bien témoigner
   * [ ] Écologie @Philippe
   * [ ] SIDSIC du Rhone @Ivan
@@ -66,28 +66,16 @@
   * [ ] INDS @Camille
   * [ ] ANSM @Camille
   * [ ] DETR @Camille
-- [ ] Compiler les emails
-  * [ ] administrateurs en production + administrateurs dans le pipe (pre-prod) @Gregoire
-  * [ ] administrateurs à convertir @Camille
-  * [ ] SIDSIC et les contacts préfecture @Camille (demander à Alexis / Jean-Yves la liste des SIDSIC ?)
-  * [ ] CORMOD @Ivan
-  * [ ] contacts tech @Gregoire
-  * [ ] contacts liste complémentaire organismes publics @Ivan
-  * [ ] contacts Philippe @Philippe
-- [ ] Rédiger les mails d’invitation
-  * [ ] administrateurs en production + administrateurs dans le pipe (pre-prod)
-  * [ ] administrateurs à convertir
-  * [ ] SIDSIC et les contacts préfecture
-  * [ ] CORMOD 
-  * [ ] contacts tech
-  * [ ] contacts liste complémentaire organismes publics
-- [ ] Envoyer les invitations générales
-  * [ ] administrateurs en production + administrateurs dans le pipe (pre-prod)
-  * [ ] administrateurs à convertir
-  * [ ] SIDSIC et les contacts préfecture
-  * [ ] CORMOD 
-  * [ ] contacts tech
-  * [ ] contacts liste complémentaire organismes publics
+- [x] Compiler les emails
+  * [x] administrateurs en production + administrateurs dans le pipe (pre-prod) @Gregoire
+  * [x] administrateurs à convertir @Camille
+  * [x] SIDSIC et les contacts préfecture @Camille (demander à Alexis / Jean-Yves la liste des SIDSIC ?)
+  * [x] CORMOD @Ivan
+  * [x] contacts tech @Gregoire
+  * [x] contacts liste complémentaire organismes publics @Ivan
+  * [x] contacts Philippe @Philippe
+- [x] Rédiger le mail d’invitation
+- [x] Envoyer les invitations
 - [ ] Envoyer mail de rappel à ceux qui ne se sont pas inscrits
 
 ## Communication
