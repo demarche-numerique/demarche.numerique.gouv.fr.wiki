@@ -5,7 +5,7 @@
 - 10 h 00 : présentation
   * Introduction : Henri
   * Passé (histoire) + enjeux politiques : Philippe
-  * Présent (nouvelles features) : ?
+  * Présent (nouvelles features) : Grégoire
      - nouvelle interface administrateur
        * plus claire et ergonomique
        * personnalisation du tableau de dossiers et filtres
@@ -13,7 +13,7 @@
        * fonctionnalité d'avis externes améliorée : avis anonymes + invitations recursives
      - documentation
      - changement de nom
-  * Futur (roadmap) : Grégoire
+  * Futur (roadmap) : Sim
      - nouvelle interface usager en avril
      - certification RGS
      - grosses pièces jointes
