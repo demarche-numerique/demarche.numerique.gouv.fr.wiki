@@ -73,9 +73,9 @@
   * [x] CORMOD @Ivan
   * [x] contacts tech @Gregoire
   * [x] contacts Philippe @Philippe
-  * [ ] contacts liste complémentaire organismes publics @Ivan
 - [x] Rédiger le mail d’invitation
 - [x] Envoyer les invitations
+- [ ] Contacter contacts liste complémentaire organismes publics @Ivan
 - [ ] Envoyer mail de rappel à ceux qui ne se sont pas inscrits
 
 ## Communication
