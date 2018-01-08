@@ -13,7 +13,7 @@
        * fonctionnalité d'avis externes améliorée : avis anonymes + invitations recursives
      - documentation
      - changement de nom
-  * Futur (roadmap) : ?
+  * Futur (roadmap) : Grégoire
      - nouvelle interface usager en avril
      - certification RGS
      - grosses pièces jointes
