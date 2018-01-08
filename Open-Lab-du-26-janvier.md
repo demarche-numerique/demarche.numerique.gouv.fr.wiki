@@ -21,7 +21,7 @@
 
 - 11 h 30 : pause café
 
-- 12 h 00 : témoignages :
+- 12 h 00 : témoignages (Camille)
   * Diffusion : Écologie
   * Diffusion : SIDSIC du Rhone
   * Interconnexion : CGDD
