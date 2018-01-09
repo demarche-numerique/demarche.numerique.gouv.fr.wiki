@@ -87,7 +87,7 @@
 
 - [x] Booker Henri
 - [ ] Faire les slides
-- [ ] Déterminer la date de répétition
+- [x] Déterminer la date de répétition -> 17/01
 - [ ] Répéter
 
 ## Logistique
