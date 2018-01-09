@@ -76,6 +76,7 @@
 - [x] Rédiger le mail d’invitation
 - [x] Envoyer les invitations
 - [ ] Contacter contacts liste complémentaire organismes publics @Ivan
+- [ ] Envoyer une 2e salve d'invitations (contacts Camille + Philippe)
 - [ ] Envoyer mail de rappel à ceux qui ne se sont pas inscrits
 
 ## Communication
