@@ -1,6 +1,6 @@
 ## Organisation
 
-- [Wiki GitHub](https://github.com/sgmap/tps/wiki)
+- [Wiki GitHub](https://github.com/betagouv/tps/wiki)
 - [Wiki API Entreprise](https://wiki.apientreprise.fr/)
 - [Dossier Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
 
@@ -29,14 +29,14 @@
 
 ## Développement
 
-- [GitHub](https://github.com/sgmap/tps)
-  * [Issues](https://github.com/sgmap/tps/issues)
+- [GitHub](https://github.com/betagouv/tps)
+  * [Issues](https://github.com/betagouv/tps/issues)
     - [[Utilisation des issues]]
-  * [Project](https://github.com/sgmap/tps/projects/1)
-  * [Releases](https://github.com/sgmap/tps/releases)
+  * [Project](https://github.com/betagouv/tps/projects/1)
+  * [Releases](https://github.com/betagouv/tps/releases)
 - [Kibana](https://kibana.apientreprise.fr/)
 - [Sentry](https://sentry.apientreprise.fr/)
-- [CircleCI](https://circleci.com/gh/sgmap/tps)
+- [CircleCI](https://circleci.com/gh/betagouv/tps)
 - [Skylight](https://www.skylight.io/app/applications/zAvWTaqO0mu1/)
 - [Mailjet](https://app.mailjet.com/dashboard)
 

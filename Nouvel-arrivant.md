@@ -2,27 +2,27 @@
 
 ## Avant l’arrivée
 
-- [ ] Lire [le wiki de beta.gouv.fr](https://github.com/sgmap/beta.gouv.fr/wiki)
-- [ ] Lire [le wiki de TPS](https://github.com/sgmap/tps/wiki)
+- [ ] Lire [le wiki de beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr/wiki)
+- [ ] Lire [le wiki de TPS](https://github.com/betagouv/tps/wiki)
 - [ ] Lire [la documentation de TPS](https://tps.gitbooks.io/tps-documentation/content/)
 
 ## À l’arrivée
 
-- [ ] Effectuer [l’onboarding de beta.gouv.fr](https://github.com/sgmap/beta.gouv.fr/wiki/Bienvenue)
-- [ ] Rejoindre nos [canaux Slack](https://github.com/sgmap/tps/wiki/Outils#communication-interne)
+- [ ] Effectuer [l’onboarding de beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue)
+- [ ] Rejoindre nos [canaux Slack](https://github.com/betagouv/tps/wiki/Outils#communication-interne)
 - [ ] Donner l’accès au [Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
 - [ ] Donner le mot de passe du Keepass
 - [ ] Se créer un compte [GitHub](https://github.com/)
-- [ ] S'ajouter à [l'équipe TPS du GitHub SGMAP](https://github.com/orgs/sgmap/teams/tps/members)
+- [ ] S'ajouter à [l'équipe TPS du GitHub SGMAP](https://github.com/orgs/betagouv/teams/tps/members)
 - [ ] Se créer un compte [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
 - [ ] Ajouter l'adresse email aux mailing-lists internes
 
 ### Développeur
 
 - [ ] Encrypter son disque dur
-- [ ] Se créer un compte [CircleCI](https://circleci.com/gh/sgmap/tps)
+- [ ] Se créer un compte [CircleCI](https://circleci.com/gh/betagouv/tps)
 - [ ] Se créer un compte [Sentry](https://sentry.apientreprise.fr)
-- [ ] Se créer un compte [Skylight](https://circleci.com/gh/sgmap/tps)
+- [ ] Se créer un compte [Skylight](https://circleci.com/gh/betagouv/tps)
 - [ ] Se créer un compte [InVision](https://projects.invisionapp.com)
 - [ ] Se créer un compte [Zeplin](https://app.zeplin.io/project.html#pid=58d91c6f824616263cb8b508)
 - [ ] Ajouter la clé SSH aux serveurs

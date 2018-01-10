@@ -3,9 +3,9 @@
 ### 2017-11-30 Priorisation mensuelle
 
 Listes fonctionnalités manquantes sur la nouvelle UI :
-- [x] ~https://github.com/sgmap/tps/issues/1016~
-- [x] ~https://github.com/sgmap/tps/issues/1015~
-- [x] ~https://github.com/sgmap/tps/issues/963~
+- [x] ~https://github.com/betagouv/tps/issues/1016~
+- [x] ~https://github.com/betagouv/tps/issues/1015~
+- [x] ~https://github.com/betagouv/tps/issues/963~
 
 ![img_4019](https://user-images.githubusercontent.com/847942/33495742-e6d5b4b6-d6c7-11e7-9515-bc45aed1eebe.JPG)
 
@@ -200,7 +200,7 @@ Listes fonctionnalités manquantes sur la nouvelle UI :
 
 #### Keep
 
-- ~~Objectifs commerciaux chiffrés déterminés par Ivan~~ -> [Suivi](https://github.com/sgmap/tps/wiki/Bizdev#suivi)
+- ~~Objectifs commerciaux chiffrés déterminés par Ivan~~ -> [Suivi](https://github.com/betagouv/tps/wiki/Bizdev#suivi)
 - ~~Ivan pense prendre une semaine de vacances début juin~~
 - ~~On garde Benjamin car il est bien~~
 - ~~Simon est satisfait qu’on ait fait une réunion pour parler du ship~~

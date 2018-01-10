@@ -46,12 +46,12 @@
 
 - En cas de fermeture d'une issue non résolue, préciser en commentaire la raison de la fermeture.
 
-- Une fois qu'une issue avec le label `a-communiquer` a été mise en prod, elle se trouve généralement dans [la colonne "À communiquer" du project](https://github.com/sgmap/tps/projects/1), et il faut alors :
+- Une fois qu'une issue avec le label `a-communiquer` a été mise en prod, elle se trouve généralement dans [la colonne "À communiquer" du project](https://github.com/betagouv/tps/projects/1), et il faut alors :
   * prévenir les personnes concernées
   * enlever le tag `a-communiquer` de l'issue
   * enlever l'issue de la colonne "À communiquer" du project (flèche en haut à droite de la carte, puis "Remove from project")
 
-- Faire une passe régulière sur [les issues fermées avec le tag `sentry`](https://github.com/sgmap/tps/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+tag%3Asentry) :
+- Faire une passe régulière sur [les issues fermées avec le tag `sentry`](https://github.com/betagouv/tps/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aclosed+tag%3Asentry) :
   * marquer l'issue de Sentry correspondante comme résolue
   * enlever le tag `sentry` de l'issue
   * contacter les personnes touchées par le problème (cf. la partie "User" sur Sentry) pour les informer de sa résolution

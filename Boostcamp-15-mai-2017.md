@@ -16,11 +16,11 @@
     - Page [/stats](https://tps.apientreprise.fr/stats)
   * Nouveautés **(Mathieu)**
     - Présentation dernières nouveautés importantes
-    - Page [Releases GitHub](https://github.com/sgmap/tps/releases/)
+    - Page [Releases GitHub](https://github.com/betagouv/tps/releases/)
   * Roadmap
     - Features  **(Mathieu)**
-    - [GitHub Project](https://github.com/sgmap/tps/projects/1) **(Mathieu)**
-    - [Vue des issues](https://github.com/sgmap/tps/issues) **(Mathieu)**
+    - [GitHub Project](https://github.com/betagouv/tps/projects/1) **(Mathieu)**
+    - [Vue des issues](https://github.com/betagouv/tps/issues) **(Mathieu)**
     - Nouvelle UX, mise en place progressivement **(Marine)**
   * Présentation des ateliers
 - 10 h 15 à 10 h 30 **(Utilisateurs)** : Retour sur les premiers déploiements (témoignages)
