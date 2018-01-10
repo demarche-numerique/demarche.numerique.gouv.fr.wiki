@@ -31,7 +31,7 @@ Listes fonctionnalités manquantes sur la nouvelle UI :
 - [ ] Réaliser des planifications mensuels au lieu des planifications trimestrielles
 - [x] Relancer les réunions de prio mardi/mercredi/jeudi
 - [ ] Refaire la home pour le nouveau nom 'demarches-publiques' pour le 20 novembre
-- [ ] Faire le bilan des actions RGS pour le 31/10 (Sim) 
+- [ ] Faire le bilan des actions RGS pour le 31/10 (Sim)
 - [ ] Contacter des journalistes pour acteurs-publics (?) pour le 20 novembre (Camille)
 - [ ] Réaliser un inventaire des processus mis en place par les grosses administrations utilisant TPS pour y déceler des améliorations à coder / à proposer
 
@@ -47,7 +47,7 @@ Listes fonctionnalités manquantes sur la nouvelle UI :
 
 ### 2017-10-17
 
-- Ralentir la prospection pour privilégier le suivi : 
+- Ralentir la prospection pour privilégier le suivi :
   - [X] de la Métropole de Lille (remontée bugs)
     - [X] Philippe les appelle et passe les voir la semaine prochaine pour éviter des erreurs dans la phase d'instruction
     - [ ] Regarder si les dossiers ont été passés en instruction automatiquement
@@ -55,10 +55,10 @@ Listes fonctionnalités manquantes sur la nouvelle UI :
     - [X] réouvrir les dossiers de la procédure X qui ont été fermés par erreur (Greg)
     - [ ] Philippe passe les voir en novembre pour les aider avant la phase d'instruction
 
-- Recruter un Bizdev : 
+- Recruter un Bizdev :
   - [x] entretien en cours
 
-- Palier à l'absence de Benjamin et Ivan : 
+- Palier à l'absence de Benjamin et Ivan :
   - [x] désactivation de Crisp car cela demande trop de temps -> remplacé par l'ancien email à contact@tps.apientreprise.fr
   - [x] passer sur HelpScout pour fluidifier le suivi (Greg)
   - [x] rediriger le numéro de tel -> Greg
@@ -84,7 +84,7 @@ Listes fonctionnalités manquantes sur la nouvelle UI :
     - [ ] assurer la syncro entre le national et le local (Sim)
   - Questions juridiques :
     - [ ] Le SVA démarre à partir de quel email automatique ? (Philippe créé une issue pour clarifier les mails automatiques, dépôt / réception / ... )
-    - [x] Est ce qu'une case à cocher à une valeur de signature électronique / attestation sur honneur => signature elec => Non , attestation sur honneur => OUI, 
+    - [x] Est ce qu'une case à cocher à une valeur de signature électronique / attestation sur honneur => signature elec => Non , attestation sur honneur => OUI,
     - [x] Est ce qu'un dossier TPS a la même valeur comptable qu'un CERFA => même valeur.
 
 - Assurer le suivi de la procédure d'homologation de bateaux
@@ -221,7 +221,7 @@ Listes fonctionnalités manquantes sur la nouvelle UI :
 #### Actions
 
 - Ivan crée une page wiki pour nos objectifs commerciaux
-- Toutes les 3 semaines, après la réunion de prio, a lieu une réunion commerciale 
+- Toutes les 3 semaines, après la réunion de prio, a lieu une réunion commerciale
   * Grégoire met à jour le wiki pour refléter cet évènement
   * ~~Ivan crée un événement récurrent et invite les participants ~~
 - Issue critique
@@ -240,7 +240,7 @@ Listes fonctionnalités manquantes sur la nouvelle UI :
 
 #### Actions
 
-- Ecrire page wiki sur le processus de mise en prod / communication 
+- Ecrire page wiki sur le processus de mise en prod / communication
 - ~~Mettre un timer pour les standups (Tous)~~
 - Avoir formalisé le process d'acquisition / transformation (Ivan)
 - ~~Point technique à organiser (Greg)~~

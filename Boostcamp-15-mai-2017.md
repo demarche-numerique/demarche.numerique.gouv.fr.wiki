@@ -7,7 +7,7 @@
 - [ ] Coller des flèches dans les couloirs pour guider les visiteurs perdus **(Mathieu)**
 
 # Ordre du jour
- 
+
 - 9 h 30 à 9 h 45 : Accueil
 - 9 h 45 à 10h15 : point sur le dispositif, nouvelles fonctionnalités, présentation des nouveaux outils d’information et de suivi du projet en ligne qui permettra à chacun de suivre l’avancement du projet.
   * Présentation du produit **(Ivan)**
@@ -30,7 +30,7 @@ Il est proposé d’organiser quatre ateliers, selon les attentes et les besoins
   * Atelier 2 **(Philippe, Mathieu)** : Approfondissement : Vous avez testé TPS, et vous souhaitez approfondir des fonctionnalités, vous préparer au passage en production.
   * Atelier 3 **(Grégoire, Simon)** : Perfectionnement : Vous avez déjà une ou plusieurs démarches en production, et vous souhaitez travailler sur les évolutions à apporter au service, creuser des fonctions, travailler sur l’ergonomie…
   * Atelier 4 **(Marine)** : Tester en petit groupe avec Marine la nouvelle ergonomie en préparation (plusieurs groupes pourront tester en deux heures). Vous pouvez en voir un premier aperçu sur la [page d'accueil de TPS](https://tps.apientreprise.fr/)
- 
+
 - 12 h 30 à 13 h **(Philippe, utilisateurs)** : Synthèse des travaux et planification des prochaines étapes.
 
 # Retour
@@ -41,7 +41,7 @@ Il est proposé d’organiser quatre ateliers, selon les attentes et les besoins
 
 Objectif : passage en production.
 
-Propositions : 
+Propositions :
 - matin obligatoire
 - après-midi facultatif
 
@@ -53,7 +53,7 @@ On bouge les témoignages dans l’introduction de l’atelier “Découvert de 
 Faire une vidéo retour d’expérience à diffuser à ce moment là.
 Ou avoir les salles à proximité pour que la personne qui vient parler ne soit pas loin.
 
-L’articulation de la présentation initiale ne convient pas. Problème de coordination. 
+L’articulation de la présentation initiale ne convient pas. Problème de coordination.
 
 Propositions :
 
