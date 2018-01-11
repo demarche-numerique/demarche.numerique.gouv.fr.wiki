@@ -47,7 +47,6 @@
 
 # Technique
 
-- [[Changement de nom de domaine]]
 - [[Mécanisme de lien vers le dossier suivant]]
 
 # Bizdev
