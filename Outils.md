@@ -33,6 +33,7 @@
   * [Issues](https://github.com/betagouv/tps/issues)
     - [[Utilisation des issues]]
   * [Project](https://github.com/betagouv/tps/projects/1)
+  * [Milestones](https://github.com/betagouv/tps/milestones)
   * [Releases](https://github.com/betagouv/tps/releases)
 - [Kibana](https://kibana.apientreprise.fr/)
 - [Sentry](https://sentry.apientreprise.fr/)
