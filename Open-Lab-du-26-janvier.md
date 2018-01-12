@@ -56,7 +56,7 @@
 
 - [ ] Faire venir les ministères pour leur faire le show et convertir
 - [ ] Envoyer des invitations, segmentées par type d'invité
-- [x] Créer évènement Eventbrite
+- [x] Créer un [évènement Eventbrite](https://www.eventbrite.fr/e/billets-open-lab-tps-41821588497)
 - [ ] Inviter + demander à nos utilisateurs s’ils veulent bien témoigner
   * [ ] Écologie @Philippe
   * [ ] SIDSIC du Rhone @Ivan
