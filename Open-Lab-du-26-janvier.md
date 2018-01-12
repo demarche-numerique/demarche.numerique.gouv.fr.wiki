@@ -55,13 +55,10 @@
 - [ ] Envoyer des invitations, segmentées par type d'invité
 - [x] Créer un [évènement Eventbrite](https://www.eventbrite.fr/e/billets-open-lab-tps-41821588497)
 - [ ] Inviter + demander à nos utilisateurs s’ils veulent bien témoigner
-  * [ ] Écologie @Philippe
   * [x] SIDSIC du Rhone @Ivan
   * [ ] CGDD @Ivan
   * [ ] Finamatic @Philippe
   * [ ] Politique de la Ville (Pas-de-Calais) @Camille
-  * [ ] INDS @Camille
-  * [ ] ANSM @Camille
   * [x] DETR @Camille
 - [x] Compiler les emails
   * [x] administrateurs en production + administrateurs dans le pipe (pre-prod) @Gregoire
