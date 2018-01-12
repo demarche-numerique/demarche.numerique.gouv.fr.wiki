@@ -75,9 +75,12 @@
   * [x] contacts Philippe @Philippe
 - [x] Rédiger le mail d’invitation
 - [x] Envoyer les invitations
+- [x] Envoyer une invitation DINSIC (Philippe)
+- [x] Envoyer une 2e salve d'invitations (contacts Camille)
+- [x] Envoyer une 3e salve d'invitations (contacts éditeurs Philippe)
 - [ ] Contacter contacts liste complémentaire organismes publics @Ivan
-- [ ] Envoyer une 2e salve d'invitations (contacts Camille + Philippe)
 - [ ] Envoyer mail de rappel à ceux qui ne se sont pas inscrits
+- [ ] Envoyer un mail demandant de s'inscrire aux ateliers aux non-inscrits
 
 ## Communication
 
