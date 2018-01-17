@@ -74,7 +74,8 @@
 - [x] Envoyer une 2e salve d'invitations (contacts Camille)
 - [x] Envoyer une 3e salve d'invitations (contacts éditeurs Philippe)
 - [ ] Contacter contacts liste complémentaire organismes publics @Ivan
-- [ ] Envoyer mail de rappel à ceux qui ne se sont pas inscrits
+- [x] Envoyer mail de rappel aux prefs
+- [x] Envoyer mail de rappel à ceux qui aux non-refs sont pas inscrits
 - [ ] Envoyer un mail demandant de s'inscrire aux ateliers aux non-inscrits
 
 ## Communication
