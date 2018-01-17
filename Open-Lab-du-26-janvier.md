@@ -24,10 +24,10 @@
 
 - 12 h 00 : témoignages (Camille)
   * Diffusion : SIDSIC du Rhone
-  * Interconnexion : CGDD
   * Interconnexion : Finamatic
   * Instruction collaborative : Politique de la Ville (Pas-de-Calais)
   * Cas simples : DETR
+  * Réorganisation de service : DRIEA
 
 - 12 h 45 : buffet
 
@@ -54,12 +54,13 @@
 - [ ] Faire venir les ministères pour leur faire le show et convertir
 - [ ] Envoyer des invitations, segmentées par type d'invité
 - [x] Créer un [évènement Eventbrite](https://www.eventbrite.fr/e/billets-open-lab-tps-41821588497)
-- [ ] Inviter + demander à nos utilisateurs s’ils veulent bien témoigner
-  * [x] SIDSIC du Rhone @Ivan
-  * [ ] CGDD @Ivan
-  * [ ] Finamatic @Philippe
-  * [ ] Politique de la Ville (Pas-de-Calais) @Camille
-  * [x] DETR @Camille
+- [x] Inviter + demander à nos utilisateurs s’ils veulent bien témoigner
+  * [x] SIDSIC du Rhone @Ivan -> OK dispo
+  * [x] CGDD @Ivan -> pas dispo
+  * [x] Finamatic @Philippe -> OK dispo
+  * [ ] Politique de la Ville (Pas-de-Calais) @Camille -> en attente de réponse
+  * [x] DETR @Camille -> OK dispo
+  * [x] DRIEA @Ivan -> OK Dispo
 - [x] Compiler les emails
   * [x] administrateurs en production + administrateurs dans le pipe (pre-prod) @Gregoire
   * [x] administrateurs à convertir @Camille
