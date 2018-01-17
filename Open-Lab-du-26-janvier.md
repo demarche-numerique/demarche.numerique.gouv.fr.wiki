@@ -92,7 +92,11 @@
 
 ## Logistique
 
-- [ ] Prévoir des adaptateurs VGA / HDMI
+- [ ] Vérification amphi
   * [ ] Aller voir la salle @Philippe
+  * [ ] La salle à un micro ?
+  * [ ] Quels adaptateurs vidéo ?
+  * [ ] Prévoir les adaptateurs vidéo
+- [ ] Est-ce que les salles pour les ateliers ont des projecteurs ? Quelles connectique ?
 - [ ] Café @Ivan
 - [ ] Traiteur @Philippe
