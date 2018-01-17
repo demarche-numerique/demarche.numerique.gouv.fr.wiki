@@ -18,7 +18,6 @@
      - nouvelle interface usager en avril
      - certification RGS
      - grosses pièces jointes
-  * Point juridique : Ivan
 
 - 11 h 30 : pause café
 
