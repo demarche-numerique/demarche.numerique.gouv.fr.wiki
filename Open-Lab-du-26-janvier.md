@@ -5,6 +5,7 @@
 - 10 h 00 : présentation
   * Introduction : Henri
   * Passé (histoire) + enjeux politiques : Philippe
+  * Produit : Camille
   * Présent (nouvelles features) : Grégoire
      - nouvelle interface accompagnateur
        * plus claire et ergonomique
