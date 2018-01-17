@@ -80,8 +80,8 @@
 
 ## Communication
 
-- [ ] Inviter des journalistes
-- [ ] Organiser la captation vidéo
+- [x] Inviter des journalistes -> on ne le fait pas car conflit possible avec annonce politique
+- [ ] Organiser la captation vidéo -> @Philippe s'en charge
 
 ## Présentations
 
@@ -93,6 +93,6 @@
 ## Logistique
 
 - [ ] Prévoir des adaptateurs VGA / HDMI
-- [ ] Café
-- [ ] Traiteur
-
+  * [ ] Aller voir la salle @Philippe
+- [ ] Café @Ivan
+- [ ] Traiteur @Philippe
