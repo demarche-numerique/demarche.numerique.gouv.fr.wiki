@@ -35,7 +35,7 @@
   * Organiser un service avec TPS (chefs de service) : Philippe
   * Créer sa première procédure sur TPS : Camille
   * Atelier expression de besoins (CORMOD) : Ivan
-  * Retours d’utilisation (2 devs)
+  * Retours d’utilisation (2 devs) Simon & Mathieu
   * Atelier tech (2 devs)
 
 # Invitations
