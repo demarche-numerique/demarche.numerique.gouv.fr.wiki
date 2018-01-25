@@ -33,10 +33,11 @@
 
 - 14 h 00 : ateliers
   * Organiser un service avec TPS (chefs de service) : Philippe
-  * Créer sa première procédure sur TPS : Camille
+  * Créer sa première procédure sur TPS : Camille + Frederic
+  * Créer sa première procédure sur TPS : Gregoire
   * Atelier expression de besoins (CORMOD) : Ivan
-  * Retours d’utilisation (2 devs) Simon & Mathieu
-  * Atelier tech (2 devs)
+  * Retours d’utilisation : Mathieu
+  * Atelier tech : Simon
 
 # Invitations
 
