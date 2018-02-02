@@ -21,11 +21,16 @@
 - [HelpScout (Mailbox)](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
   * [[Utilisation de HelpScout]]
 
-## Documentation et FAQ
+## Documentation
 
 - [GitBook](https://www.gitbook.com/book/tps/tps-documentation/)
   * [[Utilisation de GitBook]]
+  * Rendu : https://tps.gitbooks.io/tps-documentation/content/
+
+## FAQ
+
 - [HelpScout (Docs : FAQ TPS)](https://secure.helpscout.net/docs/59eda64b0428630253621180/)
+- Rendu : http://tps.helpscoutdocs.com/
 
 ## Développement
 
