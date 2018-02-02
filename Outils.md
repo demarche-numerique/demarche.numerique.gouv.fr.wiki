@@ -4,6 +4,10 @@
 - [Wiki API Entreprise](https://wiki.apientreprise.fr/)
 - [Dossier Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
 
+## Gestion des mots de passe
+
+- KeePass
+
 ## Communication interne
 
 - [Slack](https://startups-detat.slack.com/)
