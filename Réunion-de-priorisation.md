@@ -7,7 +7,7 @@
 * Décharger Camille du support tel pendant ses congés (devs)
 * Point lundi prochain pour trouver une Salle (Ivan)
 * Paul veut outiller le support 
-* Relancer Laurent Voillot -> Mail avec Philippe en copie (devs)
+* Relancer Laurent V -> Mail avec Philippe en copie (devs)
 * Répondre à Philippe pour l'audit (devs)
 * Dej avec Henri le 20 ou 22 (Ivan)
 
