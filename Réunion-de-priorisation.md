@@ -1,5 +1,16 @@
 ## Ordre du jour de la prochaine réunion
 
+### Rétro 2018-02-13
+
+#### Starts
+* Créer video de démo (camille)
+* Former au changement de numéro sur OVH (devs)
+* Point lundi prochain pour trouver une Salle (ivan)
+* Paul veut outiller le support 
+* Relancer Laurent Voillot -> Mail avec Philippe en copie (devs)
+* Répondre à Philippe pour l'audit (devs)
+* Dej avec Henri le 20 ou 22 (ivan)
+
 ### 2017-11-30 Priorisation mensuelle
 
 Listes fonctionnalités manquantes sur la nouvelle UI :
