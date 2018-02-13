@@ -3,13 +3,13 @@
 ### Rétro 2018-02-13
 
 #### Starts
-* Créer video de démo (camille)
-* Former au changement de numéro sur OVH (devs)
-* Point lundi prochain pour trouver une Salle (ivan)
+* Créer video de démo (Camille)
+* Décharger Camille du support tel pendant ses congés (devs)
+* Point lundi prochain pour trouver une Salle (Ivan)
 * Paul veut outiller le support 
 * Relancer Laurent Voillot -> Mail avec Philippe en copie (devs)
 * Répondre à Philippe pour l'audit (devs)
-* Dej avec Henri le 20 ou 22 (ivan)
+* Dej avec Henri le 20 ou 22 (Ivan)
 
 ### 2017-11-30 Priorisation mensuelle
 
