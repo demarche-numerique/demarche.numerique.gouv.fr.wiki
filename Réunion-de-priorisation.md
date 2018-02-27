@@ -1,5 +1,16 @@
 ## Ordre du jour de la prochaine réunion
 
+### Rétro 2018-02-27
+
+#### Starts
+* Préparation réunion du 6 février (Ivan)
+* Réunion stratégie com (Ivan)
+* Page wiki recrutement (Ivan)
+* Réunion sur les forks (Greg)
+* Réunion sur les procs internes (Greg)
+* Cadrage fonctionnel SVA (Sim)
+  * Philippe doit faire une première version validée par les juristes
+
 ### Rétro 2018-02-13
 
 #### Starts
