@@ -33,4 +33,4 @@
 - Il faut consulter régulièrement la boite Spam, qui n'est qu'une boite qui filtre les messages et contient parfois des messages non-spam :
   * si le message n'est pas un spam -> on le traite
   * si c'est un vrai spam -> on le supprime
-  * si c'est une erreur (Demande de demo TPS mais mail vide...) -> on le ferme
+  * si c'est une erreur (Demande de demo demarches-simplifiees.fr mais mail vide...) -> on le ferme

@@ -9,10 +9,10 @@
 
 ## Détail du pipe
 
-- Stock : premier contact établi avec un organisme public intéressé par TPS
-- Recensement : l'organisme public est en phase de recensement auprès des services métiers afin d'identifier des procédures susceptibles d’être dématérialisées avec TPS
-- Accompagnement : l'organisme n'est pas autonome dans la prise en main de TPS : aide à la création de formulaires et démo avec partage d'écran
-- Tests : l'organisme teste TPS avant de passer en production
+- Stock : premier contact établi avec un organisme public intéressé par demarches-simplifiees.fr
+- Recensement : l'organisme public est en phase de recensement auprès des services métiers afin d'identifier des procédures susceptibles d’être dématérialisées avec demarches-simplifiees.fr
+- Accompagnement : l'organisme n'est pas autonome dans la prise en main de demarches-simplifiees.fr : aide à la création de formulaires et démo avec partage d'écran
+- Tests : l'organisme teste demarches-simplifiees.fr avant de passer en production
 - Actifs : procédure passée en production
-- Échoués : l'organisme est arrivé à la conclusion que TPS n'est pas la solution adaptée ou l'organisme est en attente d'une nouvelle fonctionnalité
+- Échoués : l'organisme est arrivé à la conclusion que demarches-simplifiees.fr n'est pas la solution adaptée ou l'organisme est en attente d'une nouvelle fonctionnalité
 

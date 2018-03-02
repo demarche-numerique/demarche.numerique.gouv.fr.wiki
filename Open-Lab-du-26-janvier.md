@@ -32,9 +32,9 @@
 - 12 h 45 : buffet
 
 - 14 h 00 : ateliers
-  * Organiser un service avec TPS (chefs de service) : Philippe
-  * Créer sa première procédure sur TPS : Camille + Frederic
-  * Créer sa première procédure sur TPS : Gregoire
+  * Organiser un service avec demarches-simplifiees.fr (chefs de service) : Philippe
+  * Créer sa première procédure sur demarches-simplifiees.fr : Camille + Frederic
+  * Créer sa première procédure sur demarches-simplifiees.fr : Gregoire
   * Atelier expression de besoins (CORMOD) : Ivan
   * Retours d’utilisation : Mathieu
   * Atelier tech : Simon

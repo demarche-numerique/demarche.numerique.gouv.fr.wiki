@@ -13,7 +13,7 @@
   * Présentation du produit **(Ivan)**
   * Statistiques de l'état d'avancement **(Philippe)**
     - Chiffres
-    - Page [/stats](https://tps.apientreprise.fr/stats)
+    - Page [/stats](https://www.demarches-simplifiees.fr/stats)
   * Nouveautés **(Mathieu)**
     - Présentation dernières nouveautés importantes
     - Page [Releases GitHub](https://github.com/betagouv/tps/releases/)
@@ -26,10 +26,10 @@
 - 10 h 15 à 10 h 30 **(Utilisateurs)** : Retour sur les premiers déploiements (témoignages)
 - 10 h 30 à 12 h 30 : Travail en atelier.
 Il est proposé d’organiser quatre ateliers, selon les attentes et les besoins des participants, autour des thèmes suivants :
-  * Atelier 1 **(Ivan, Sebastian ?)** : Nouveaux utilisateurs ; Vous découvrez TPS, et souhaitez créer en deux heures une démarche que vous pourrez tester, montrer, ou même mettre en production à la fin de la séance.
-  * Atelier 2 **(Philippe, Mathieu)** : Approfondissement : Vous avez testé TPS, et vous souhaitez approfondir des fonctionnalités, vous préparer au passage en production.
+  * Atelier 1 **(Ivan, Sebastian ?)** : Nouveaux utilisateurs ; Vous découvrez demarches-simplifiees.fr, et souhaitez créer en deux heures une démarche que vous pourrez tester, montrer, ou même mettre en production à la fin de la séance.
+  * Atelier 2 **(Philippe, Mathieu)** : Approfondissement : Vous avez testé demarches-simplifiees.fr, et vous souhaitez approfondir des fonctionnalités, vous préparer au passage en production.
   * Atelier 3 **(Grégoire, Simon)** : Perfectionnement : Vous avez déjà une ou plusieurs démarches en production, et vous souhaitez travailler sur les évolutions à apporter au service, creuser des fonctions, travailler sur l’ergonomie…
-  * Atelier 4 **(Marine)** : Tester en petit groupe avec Marine la nouvelle ergonomie en préparation (plusieurs groupes pourront tester en deux heures). Vous pouvez en voir un premier aperçu sur la [page d'accueil de TPS](https://tps.apientreprise.fr/)
+  * Atelier 4 **(Marine)** : Tester en petit groupe avec Marine la nouvelle ergonomie en préparation (plusieurs groupes pourront tester en deux heures). Vous pouvez en voir un premier aperçu sur la [page d'accueil de demarches-simplifiees.fr](https://www.demarches-simplifiees.fr/)
 
 - 12 h 30 à 13 h **(Philippe, utilisateurs)** : Synthèse des travaux et planification des prochaines étapes.
 
@@ -49,7 +49,7 @@ Propositions :
 
 Présentation introductive trop longue, on partait sur 30 mn.
 
-On bouge les témoignages dans l’introduction de l’atelier “Découvert de TPS”.
+On bouge les témoignages dans l’introduction de l’atelier “Découvert de demarches-simplifiees.fr”.
 Faire une vidéo retour d’expérience à diffuser à ce moment là.
 Ou avoir les salles à proximité pour que la personne qui vient parler ne soit pas loin.
 
@@ -64,7 +64,7 @@ Propositions :
 
 ### Matin
 
-- Découverte de TPS : Ivan très satisfait, pense qu’il faut reprendre le format :
+- Découverte de demarches-simplifiees.fr : Ivan très satisfait, pense qu’il faut reprendre le format :
   * nouveau tour de table
   * présentation de l’outil
   * debrief : est-ce que ça répond à vos besoins ? si oui, de quoi avec-vous besoin pour continuer

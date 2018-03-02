@@ -3,8 +3,8 @@
 ## Avant l’arrivée
 
 - [ ] Lire [le wiki de beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr/wiki)
-- [ ] Lire [le wiki de TPS](https://github.com/betagouv/tps/wiki)
-- [ ] Lire [la documentation de TPS](https://tps.gitbooks.io/tps-documentation/content/)
+- [ ] Lire [le wiki de demarches-simplifiees.fr](https://github.com/betagouv/tps/wiki)
+- [ ] Lire [la documentation de demarches-simplifiees.fr](https://tps.gitbooks.io/tps-documentation/content/)
 
 ## À l’arrivée
 
@@ -13,7 +13,7 @@
 - [ ] Donner l’accès au [Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
 - [ ] Donner le mot de passe du Keepass
 - [ ] Se créer un compte [GitHub](https://github.com/)
-- [ ] S'ajouter à [l'équipe TPS du GitHub SGMAP](https://github.com/orgs/betagouv/teams/tps/members)
+- [ ] S'ajouter à [l'équipe demarches-simplifiees.fr du GitHub SGMAP](https://github.com/orgs/betagouv/teams/tps/members)
 - [ ] Se créer un compte [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
 - [ ] Ajouter l'adresse email aux mailing-lists internes
 
