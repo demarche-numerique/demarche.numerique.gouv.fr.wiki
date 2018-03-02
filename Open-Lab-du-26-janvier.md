@@ -12,7 +12,7 @@
        * personnalisation du tableau de dossiers et filtres
        * notifications avancées
        * fonctionnalité d'avis externes améliorée : avis anonymes + invitations recursives
-     - création de procédure depuis une procédure existante 
+     - création de procédure depuis une procédure existante
      - documentation
      - changement de nom
   * Futur (roadmap) : Sim
