@@ -33,8 +33,8 @@
 
 ## FAQ
 
-- [HelpScout (Docs : FAQ TPS)](https://secure.helpscout.net/docs/59eda64b0428630253621180/)
-- Rendu : http://tps.helpscoutdocs.com/
+- [HelpScout (Docs : FAQ demarches-simplifiees.fr)](https://secure.helpscout.net/docs/59eda64b0428630253621180/)
+- Rendu : https://demarches-simplifiees.helpscoutdocs.com/
 
 ## Développement
 
