@@ -34,7 +34,7 @@
 ## FAQ
 
 - [HelpScout (Docs : FAQ demarches-simplifiees.fr)](https://secure.helpscout.net/docs/59eda64b0428630253621180/)
-- Rendu : https://demarches-simplifiees.helpscoutdocs.com/
+  * Rendu : https://demarches-simplifiees.helpscoutdocs.com/
 
 ## Développement
 
