@@ -1,7 +1,7 @@
 # Branches
 
-- `dev`, branche qui contient le code du site tel qu'il est [en intégration](https://tps-dev.apientreprise.fr/)
-- `master`, branche qui contient le code du site tel qu'il est [en production](https://tps-dev.apientreprise.fr/)
+- `dev`, branche qui contient le code du site tel qu'il est [en intégration](https://dev.demarches-simplifiees.fr/)
+- `master`, branche qui contient le code du site tel qu'il est [en production](https://www.demarches-simplifiees.fr/)
 
 # Workflow
 
