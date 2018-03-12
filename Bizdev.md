@@ -4,7 +4,7 @@
      - Moyens : Template de mail "demande de démo , step 1" ou appel téléphonique
      - Contenu :
           - Brève présentation de demarches-simplifiees.fr
-          - Envoi de documentation générale et du lien vers le gitbook : https://tps.gitbooks.io/tps-documentation/content/
+          - Envoi de documentation générale et du lien vers le GitBook : `https://demarches-simplifiees.gitbooks.io/demarches-simplifiees/content/`
           - Demande de recensement de cas d'usages
           - Annonce d'un retour sous 15 jours pour faire le point sur les cas d'usages identifiés
           - Se tenir à leur disposition pour toute explication

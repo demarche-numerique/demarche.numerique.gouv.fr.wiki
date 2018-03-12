@@ -27,9 +27,9 @@
 
 ## Documentation
 
-- [GitBook](https://www.gitbook.com/book/tps/tps-documentation/)
+- [GitBook](https://www.gitbook.com/book/demarches-simplifiees/demarches-simplifiees/details)
   * [[Utilisation de GitBook]]
-  * Rendu : https://tps.gitbooks.io/tps-documentation/content/
+  * Rendu : https://demarches-simplifiees.gitbooks.io/demarches-simplifiees/content/
 
 ## FAQ
 

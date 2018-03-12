@@ -4,7 +4,7 @@
 
 - [ ] Lire [le wiki de beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr/wiki)
 - [ ] Lire [le wiki de demarches-simplifiees.fr](https://github.com/betagouv/tps/wiki)
-- [ ] Lire [la documentation de demarches-simplifiees.fr](https://tps.gitbooks.io/tps-documentation/content/)
+- [ ] Lire [la documentation de demarches-simplifiees.fr](https://demarches-simplifiees.gitbooks.io/demarches-simplifiees/content/)
 
 ## À l’arrivée
 
@@ -32,7 +32,7 @@
 ### Business developer
 
 - [ ] Se créer un compte [Pipedrive](https://app.pipedrive.com)
-- [ ] Se créer un compte [GitBook](https://beta.gitbook.com/login/tps)
+- [ ] Se créer un compte [GitBook](https://beta.gitbook.com/login/demarches-simplifiees)
 
 # Équipe
 
