@@ -27,9 +27,8 @@
 
 ## Documentation
 
-- [GitBook](https://www.gitbook.com/book/demarches-simplifiees/demarches-simplifiees/details)
+- [GitBook](https://demarches-simplifiees.gitbook.io/demarches-simplifiees/)
   * [[Utilisation de GitBook]]
-  * Rendu : https://demarches-simplifiees.gitbooks.io/demarches-simplifiees/content/
 
 ## FAQ
 
