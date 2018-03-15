@@ -9,7 +9,7 @@
 4. Pour chaque contact dans cette liste, l’ouvrir en cliquant sur son nom, puis, si la demande est valide :
   - créer un compte à l’administrateur dans [Manager](https://www.demarches-simplifiees.fr/manager/administrateurs/new)
   - dans HelpScout, [écrire un nouveau message à cet administrateur](https://secure.helpscout.net/mailbox/53d8d0af004dda87/new-ticket/1653799/) avec la réponse enregistrée “Création compte à un nouveau”
-  - dans Pipedrive, enlever le préfixe `[TODO]` de l’offre et sauvarder
+  - dans Pipedrive, enlever le préfixe `[TODO]` de l’offre et sauvegarder
 
 ## Processus de conversion client
 
