@@ -1,3 +1,16 @@
+## Création de compte administrateur
+
+1. Les personnes qui souhaitent un compte cliquent sur le bouton “Demander un compte” de notre page d’accueil, ce qui les redirige vers notre [formulaire de demande de compte](https://pipedrivewebforms.com/form/c4a5de08b0a1dcc92374e853aa11905a1871869).
+
+2. Une fois la demande remplie, le contact est automatiquement ajouté à Pipedrive.
+
+3. Sur [Pipedrive](https://demarches-simplifiees.pipedrive.com/pipeline/1/user/everyone), cliquer sur “Contacts”, puis “Personnes”, puis cliquer (à droite), sur les filtres, et choisir “Comptes à créer”, ce qui nous fait arriver sur un [tableau filtré](https://demarches-simplifiees.pipedrive.com/persons/list/filter/15).
+
+4. Pour chaque contact dans cette liste, l’ouvrir en cliquant sur son nom, puis, si la demande est valide :
+  - créer un compte à l’administrateur dans [Manager](https://www.demarches-simplifiees.fr/manager/administrateurs/new)
+  - dans HelpScout, [écrire un nouveau message à cet administrateur](https://secure.helpscout.net/mailbox/53d8d0af004dda87/new-ticket/1653799/) avec la réponse enregistrée “Création compte à un nouveau”
+  - dans Pipedrive, enlever le préfixe `[TODO]` de l’offre et sauvarder
+
 ## Processus de conversion client
 
 - Premier contact :
