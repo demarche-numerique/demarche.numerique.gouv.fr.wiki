@@ -1,6 +1,7 @@
 - Demander à tout le monde de recetter
 - S’assurer que la colonne “À recetter” du project est vide
 - Demander aux devs s’ils sont OK pour la MEP
+- Ouvrir la [page de comparaison master / dev](https://github.com/betagouv/tps/compare/master...dev) pour s’aider à écrire la release note dans l’étape suivante
 - En local, s’assurer que `dev` et `master` sont à jour, puis merger `dev` dans `master` et pousser `master` sur `origin`
 - Créer [une nouvelle release sur GitHub](https://github.com/betagouv/tps/releases/new) et y inclure le changelog des modifications
   * Pour le titre, utiliser le format `YYYY-MM-DD-XX` (où `XX` est le numéro de la release du jour en question)
