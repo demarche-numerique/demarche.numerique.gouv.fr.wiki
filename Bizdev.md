@@ -11,6 +11,10 @@
   - dans HelpScout, [écrire un nouveau message à cet administrateur](https://secure.helpscout.net/mailbox/53d8d0af004dda87/new-ticket/1653799/) avec la réponse enregistrée “Création compte à un nouveau”
   - dans Pipedrive, enlever le préfixe `[TODO]` de l’offre et sauvegarder
 
+5. Si la demande est invalide (demande d'une entreprise ou d'un particulier) :
+  - dans HelpScout, [écrire un nouveau message à cette personne](https://secure.helpscout.net/mailbox/53d8d0af004dda87/new-ticket/1653799/) avec la réponse enregistrée "Demande compte admin particulier / entreprise"
+  - dans Pipedrive, changer le titre de l'offre pour `ENTREPRISE OU PARTICULIER -> refus envoyé` et sauvegarder
+
 ## Processus de conversion client
 
 - Premier contact :
