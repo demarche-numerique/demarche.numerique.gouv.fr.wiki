@@ -31,6 +31,7 @@
 
 - [GitBook](https://demarches-simplifiees.gitbook.io/demarches-simplifiees/)
   * [[Utilisation de GitBook]]
+- [Dailymotion](https://www.dailymotion.com/demarches-simplifiees)
 
 ## FAQ
 
