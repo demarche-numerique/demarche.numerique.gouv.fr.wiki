@@ -19,11 +19,13 @@
 ## Communication externe
 
 - [Mailjet](https://app.mailjet.com/dashboard)
+- [Twitter](https://twitter.com/demarches_simpl)
 
 ## Support client
 
 - [HelpScout (Mailbox)](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
   * [[Utilisation de HelpScout]]
+- [Aircall](https://aircall.io/)
 
 ## Documentation
 
