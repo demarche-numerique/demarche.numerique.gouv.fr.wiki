@@ -1,11 +1,11 @@
 - Demander à tout le monde de recetter
 - S’assurer que la colonne “À recetter” du project est vide
 - Demander aux devs s’ils sont OK pour la MEP
-- Ouvrir la [page de comparaison master / dev](https://github.com/betagouv/tps/compare/master...dev) pour s’aider à écrire la release note dans l’étape suivante
+- Pendant que `master` pointe encore sur l’ancienne release, ouvrir la [page de comparaison master / dev](https://github.com/betagouv/tps/compare/master...dev) qui servira à rédiger la release note dans une étape ultérieure
 - En local, s’assurer que `dev` et `master` sont à jour, puis merger `dev` dans `master` et pousser `master` sur `origin`
 - Créer [une nouvelle release sur GitHub](https://github.com/betagouv/tps/releases/new) et y inclure le changelog des modifications
   * Pour le titre, utiliser le format `YYYY-MM-DD-XX` (où `XX` est le numéro de la release du jour en question)
-  * Pour le contenu, utiliser le format suivant :
+  * Pour le contenu, utiliser le format suivant, à alimenter avec la page de comparaison ouverte plus haut ainsi que les issues dans la colonne “Prêt à mettre en prod” du project :
 ```
 # Nouveautés
 
@@ -25,7 +25,6 @@
 
 - Item 4
 ```
-  * Pour le contenu, voir [le diff entre `dev` et `master`](https://github.com/betagouv/tps/compare/master...dev) et les issues dans la colonne “Prêt à mettre en prod” du project
 - Poster un [message de succès](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#--succ%C3%A8s) sur [`#incubateur-annonces`](https://startups-detat.slack.com/messages/incubateur-annonces) une avec le lien vers la release
 - Faire le ménage dans le project :
   * Déplacer dans la colonne “À communiquer” les issues avec le label `a-communiquer`
