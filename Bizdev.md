@@ -15,6 +15,10 @@
   - dans HelpScout, [écrire un nouveau message à cette personne](https://secure.helpscout.net/mailbox/53d8d0af004dda87/new-ticket/1653799/) avec la réponse enregistrée "Demande compte admin particulier / entreprise"
   - dans Pipedrive, changer le titre de l'offre pour `ENTREPRISE OU PARTICULIER -> refus envoyé` et sauvegarder
 
+## Création de compte administrateur: règle
+
+Les personnes qui ont le droit à un compte administrateur sont les organismes publics ou les organismes en charge d'une mission de service public. Ainsi, les associations peuvent obtenir un compte administrateur si elles produisent un document attestant de la réalisation d'une telle mission pour un organisme public.
+
 ## Processus de conversion client
 
 - Premier contact :
