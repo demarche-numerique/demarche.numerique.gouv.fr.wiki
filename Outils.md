@@ -14,6 +14,7 @@
   * [Info](https://startups-detat.slack.com/messages/C2PKU73CN)
   * [Général](https://startups-detat.slack.com/messages/G3V2M5Z53/)
   * [Tech](https://startups-detat.slack.com/messages/G4RDGH2RF)
+  * [Bizdev](https://startups-detat.slack.com/messages/C9T0PJEEP/)
   * [UX](https://startups-detat.slack.com/messages/C4DGXD5GF/)
 
 ## Communication externe
