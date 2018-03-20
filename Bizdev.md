@@ -1,5 +1,7 @@
 ## Création de compte administrateur
 
+### Pipedrive
+
 1. Les personnes qui souhaitent un compte cliquent sur le bouton “Demander un compte” de notre page d’accueil, ce qui les redirige vers notre [formulaire de demande de compte](https://pipedrivewebforms.com/form/c4a5de08b0a1dcc92374e853aa11905a1871869).
 
 2. Une fois la demande remplie, le contact est automatiquement ajouté à Pipedrive.
@@ -14,6 +16,16 @@
 5. Si la demande est invalide (demande d'une entreprise ou d'un particulier) :
   - dans HelpScout, [écrire un nouveau message à cette personne](https://secure.helpscout.net/mailbox/53d8d0af004dda87/new-ticket/1653799/) avec la réponse enregistrée "Demande compte admin particulier / entreprise"
   - dans Pipedrive, changer le titre de l'offre pour `ENTREPRISE OU PARTICULIER -> refus envoyé` et sauvegarder
+
+### HelpScout
+
+1. Créer un compte à l’administrateur dans [Manager](https://www.demarches-simplifiees.fr/manager/administrateurs/new)
+
+2. Dans HelpScout, répondre avec la réponse enregistrée “Création compte à un nouveau”
+
+3. Dans HelpScout, cliquer sur le bouton "Add to Pipedrive"
+
+4. Une fois le contact ajouté, cliquer sur le lien vers son profil dans la carte Pipedrive de HelpScout, et une fois sur Pipedrive, ajouter une offre à ce nouveau contact
 
 ## Création de compte administrateur : règle de délivrance
 
