@@ -10,8 +10,8 @@
 ### Rétro 2018-02-27
 
 #### Starts
-*  ~Préparation réunion du 6 février (Ivan)
-*  ~Réunion stratégie com (Ivan)
+* ~Préparation réunion du 6 février (Ivan)
+* ~Réunion stratégie com (Ivan)
 * Page wiki recrutement (Ivan)
 * Réunion sur les forks (Greg)
 * Réunion sur les procs internes (Greg)
