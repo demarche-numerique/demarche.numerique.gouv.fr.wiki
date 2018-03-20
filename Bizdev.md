@@ -1,5 +1,9 @@
 ## Création de compte administrateur
 
+### Règle de délivrance
+
+Les personnes qui ont le droit à un compte administrateur sont les organismes publics ou les organismes en charge d'une mission de service public. Ainsi, les associations peuvent obtenir un compte administrateur si elles produisent un document attestant de la réalisation d'une telle mission pour un organisme public.
+
 ### Pipedrive
 
 1. Les personnes qui souhaitent un compte cliquent sur le bouton “Demander un compte” de notre page d’accueil, ce qui les redirige vers notre [formulaire de demande de compte](https://pipedrivewebforms.com/form/c4a5de08b0a1dcc92374e853aa11905a1871869).
@@ -26,10 +30,6 @@
 3. Dans HelpScout, cliquer sur le bouton "Add to Pipedrive"
 
 4. Une fois le contact ajouté, cliquer sur le lien vers son profil dans la carte Pipedrive de HelpScout, et une fois sur Pipedrive, ajouter une offre à ce nouveau contact
-
-## Création de compte administrateur : règle de délivrance
-
-Les personnes qui ont le droit à un compte administrateur sont les organismes publics ou les organismes en charge d'une mission de service public. Ainsi, les associations peuvent obtenir un compte administrateur si elles produisent un document attestant de la réalisation d'une telle mission pour un organisme public.
 
 ## Processus de conversion client
 
