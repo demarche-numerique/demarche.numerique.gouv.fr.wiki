@@ -2,7 +2,7 @@
 
 ### Règle de délivrance
 
-Les personnes qui ont le droit à un compte administrateur sont les organismes publics ou les organismes en charge d'une mission de service public. Ainsi, les associations peuvent obtenir un compte administrateur si elles produisent un document attestant de la réalisation d'une telle mission pour un organisme public.
+Les personnes qui ont le droit à un compte administrateur sont les organismes publics français ou les organismes français en charge d'une mission de service public. Ainsi, les associations peuvent obtenir un compte administrateur si elles produisent un document attestant de la réalisation d'une telle mission pour un organisme public.
 
 ### Pipedrive
 
