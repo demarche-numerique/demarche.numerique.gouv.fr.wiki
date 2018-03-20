@@ -6,6 +6,7 @@
 * Strategie BizDev Canaux d'acquisition (Ivan)
 * Strategie BizDev Suivi de la conversion (Ivan)
 * Point Support - Identification des VIP (Greg)
+* Atelier Vision (Camille)
 
 ### Rétro 2018-02-27
 
