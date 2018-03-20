@@ -1,10 +1,17 @@
 ## Ordre du jour de la prochaine réunion
 
+### Rétro 2018-03-20
+
+#### Starts
+* Strategie BizDev Canaux d'acquisition (Ivan)
+* Strategie BizDev Suivi de la conversion (Ivan)
+* Point Support - Identification des VIP (Greg)
+
 ### Rétro 2018-02-27
 
 #### Starts
-* Préparation réunion du 6 février (Ivan)
-* Réunion stratégie com (Ivan)
+* ~ Préparation réunion du 6 février (Ivan)
+* ~ Réunion stratégie com (Ivan)
 * Page wiki recrutement (Ivan)
 * Réunion sur les forks (Greg)
 * Réunion sur les procs internes (Greg)
