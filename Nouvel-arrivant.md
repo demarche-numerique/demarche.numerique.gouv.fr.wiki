@@ -4,6 +4,7 @@
 
 - [ ] Lire [le wiki de beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr/wiki)
 - [ ] Lire [le wiki de demarches-simplifiees.fr](https://github.com/betagouv/tps/wiki)
+- [ ] Regarder [les vidéos de démonstration de demarches-simplifiees.fr](https://vimeo.com/user83178987)
 - [ ] Lire [la documentation de demarches-simplifiees.fr](https://demarches-simplifiees.gitbook.io/demarches-simplifiees/)
 
 ## À l’arrivée
