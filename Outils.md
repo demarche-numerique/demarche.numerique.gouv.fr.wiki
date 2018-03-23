@@ -32,7 +32,7 @@
 
 - [GitBook](https://demarches-simplifiees.gitbook.io/demarches-simplifiees/)
   * [[Utilisation de GitBook]]
-- [Dailymotion](https://www.dailymotion.com/demarches-simplifiees)
+- [Vimeo](https://vimeo.com/user83178987)
 
 ## FAQ
 
