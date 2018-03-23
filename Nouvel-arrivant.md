@@ -12,14 +12,16 @@
 - [ ] Effectuer [l’onboarding de beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue)
 - [ ] Rejoindre nos [canaux Slack](https://github.com/betagouv/tps/wiki/Outils#communication-interne)
 - [ ] Donner l’accès au [Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
-- [ ] Donner le mot de passe du Keepass
+- [ ] Donner le mot de passe du Keepass, qui donne les accès à :
+  * GitBook
 - [ ] Se créer un compte [GitHub](https://github.com/)
 - [ ] S'ajouter à [l'équipe demarches-simplifiees.fr du GitHub SGMAP](https://github.com/orgs/betagouv/teams/tps/members)
 - [ ] Se créer un compte [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
-- [ ] Ajouter l'adresse email aux mailing-lists internes
+- [ ] Ajouter l'adresse email à la ML equipe
 
 ### Développeur
 
+- [ ] Ajouter l'adresse email à la ML tech
 - [ ] Encrypter son disque dur
 - [ ] Se créer un compte [CircleCI](https://circleci.com/gh/betagouv/tps)
 - [ ] Se créer un compte [Sentry](https://sentry.apientreprise.fr)
@@ -32,8 +34,8 @@
 
 ### Business developer
 
+- [ ] Ajouter l'adresse email à la ML bizdev
 - [ ] Se créer un compte [Pipedrive](https://app.pipedrive.com)
-- [ ] Se créer un compte [GitBook](https://beta.gitbook.com/login/demarches-simplifiees)
 
 # Équipe
 
