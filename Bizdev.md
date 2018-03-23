@@ -66,3 +66,8 @@ Les personnes qui ont le droit à un compte administrateur sont les organismes p
                - Demander s'ils sont prêts
           - Dans le cas où le passage en production bloque :
                - Diagnostiquer la source du blocage et discuter au cas par cas
+
+## Supports
+
+- [Documentation GitBook](https://demarches-simplifiees.gitbook.io/demarches-simplifiees/)
+- [Vidéos sur Vimeo](https://vimeo.com/demarchessimplifiees)
