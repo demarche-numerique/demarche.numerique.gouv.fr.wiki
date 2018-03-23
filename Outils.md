@@ -32,7 +32,7 @@
 
 - [GitBook](https://demarches-simplifiees.gitbook.io/demarches-simplifiees/)
   * [[Utilisation de GitBook]]
-- [Vimeo](https://vimeo.com/user83178987)
+- [Vimeo](https://vimeo.com/demarchessimplifiees)
 
 ## FAQ
 
