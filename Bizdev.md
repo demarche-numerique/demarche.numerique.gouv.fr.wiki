@@ -8,11 +8,11 @@ Les personnes qui ont le droit à un compte administrateur sont les organismes p
 
 - Aller sur [la page Demandes du manager](https://www.demarches-simplifiees.fr/manager/demandes)
 - Cette page liste toutes les demandes de comptes faites via le formulaire Pipedrive. Le critère de détection de ces contacts Pipedrive est le suivant : le propriétaire du contact Pipedrive est “Robot” et il n’y a pas de compte admin demarches-simplifiees.fr correspondant à l’email du contact
-- Si la demande semble valide, choisir un pipeline, et cliquer sur “Créer”. Cette action a les effets suivants :
+- Si la demande est valide, choisir un pipeline, et cliquer sur “Créer”. Cette action a les effets suivants :
   * création d’un compte administrateur à l’email renseigné
   * envoi d’un email de bienvenue avec le lien d’activation de compte
   * assignation dans Pipedrive de l’offre et du contact à Camille, dans le pipeline choisit
-- Si la demande semble invalide, cliquer sur le bouton “Refuser”. Cette action a les effets suivants :
+- Si la demande est invalide, cliquer sur le bouton “Refuser”. Cette action a les effets suivants :
   * envoi d’un email de qui explique pourquoi le compte n’a pas été créé
   * assignation dans Pipedrive de l’offre et du contact à Camille, dans le pipeline “Organismes refusés“, et perte de l’offre Pipedrive
 
