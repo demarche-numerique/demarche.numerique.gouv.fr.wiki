@@ -18,7 +18,8 @@ Les personnes qui ont le droit à un compte administrateur sont les organismes p
 
 ### Dans HelpScout
 
-- Si une demande arrive via HelpScout, rediriger la personne vers notre formulaire Pipedrive
+- Si la demande est valide, rediriger la personne vers notre formulaire Pipedrive (réponse enregistrée "Demande compte admin"
+- Si la demande est invalide, répondre avec la réponse enregistrée "Demande compte admin particulier / entreprise"
 
 ### Lors d’un évènement ou d’un appel
 
