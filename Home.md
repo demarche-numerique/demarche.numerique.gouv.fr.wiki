@@ -34,6 +34,8 @@
 ## Documentation
 
 - [[Utilisation de GitBook]]
+- [[Bonnes pratiques pour la création de démarches]]
+- [[Question fréquentes des administrateurs]]
 
 # Métier
 
