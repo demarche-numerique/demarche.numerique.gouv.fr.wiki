@@ -1,0 +1,1 @@
+- Ne jamais mettre de date de fin automatique d'une démarche un dimanche, car 80 % des dossiers vont être déposés ce jour là, jour où personne (de demarches-simplifiees.fr ou de l'administration qui gère la démarche) ne travaille
