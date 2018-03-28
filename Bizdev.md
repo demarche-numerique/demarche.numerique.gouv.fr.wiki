@@ -1,35 +1,45 @@
-## Création de compte administrateur
+## Création de comptes administrateurs
 
 ### Règle de délivrance
 
 Les personnes qui ont le droit à un compte administrateur sont les organismes publics français ou les organismes français en charge d'une mission de service public. Ainsi, les associations peuvent obtenir un compte administrateur si elles produisent un document attestant de la réalisation d'une telle mission pour un organisme public.
 
-### Pipedrive
+### Dans manager
 
-1. Les personnes qui souhaitent un compte cliquent sur le bouton “Demander un compte” de notre page d’accueil, ce qui les redirige vers notre [formulaire de demande de compte](https://pipedrivewebforms.com/form/c4a5de08b0a1dcc92374e853aa11905a1871869).
+- Aller sur [la page Demandes du manager](https://www.demarches-simplifiees.fr/manager/demandes)
+- Cette page liste toutes les demandes de comptes faites via le formulaire Pipedrive. Le critère de détection de ces contacts Pipedrive est le suivant : le propriétaire du contact Pipedrive est “Robot” et il n’y a pas de compte admin demarches-simplifiees.fr correspondant à l’email du contact
+- Si la demande semble valide, choisir un pipeline, et cliquer sur “Créer”. Cette action a les effets suivants :
+  * création d’un compte administrateur à l’email renseigné
+  * envoi d’un email de bienvenue avec le lien d’activation de compte
+  * assignation dans Pipedrive de l’offre et du contact à Camille, dans le pipeline choisit
+- Si la demande semble invalide, cliquer sur le bouton “Refuser”. Cette action a les effets suivants :
+  * envoi d’un email de qui explique pourquoi le compte n’a pas été créé
+  * assignation dans Pipedrive de l’offre et du contact à Camille, dans le pipeline “Organismes refusés“, et perte de l’offre Pipedrive
 
-2. Une fois la demande remplie, le contact est automatiquement ajouté à Pipedrive.
+### Dans HelpScout
 
-3. Sur [Pipedrive](https://demarches-simplifiees.pipedrive.com/pipeline/1/user/everyone), cliquer sur “Contacts”, puis “Personnes”, puis cliquer (à droite), sur les filtres, et choisir “Comptes à créer”, ce qui nous fait arriver sur un [tableau filtré](https://demarches-simplifiees.pipedrive.com/persons/list/filter/15).
+- Si une demande arrive via HelpScout, rediriger la personne vers notre formulaire Pipedrive
 
-4. Pour chaque contact dans cette liste, l’ouvrir en cliquant sur son nom, puis, si la demande est valide :
-  - créer un compte à l’administrateur dans [Manager](https://www.demarches-simplifiees.fr/manager/administrateurs/new)
-  - dans HelpScout, [écrire un nouveau message à cet administrateur](https://secure.helpscout.net/mailbox/53d8d0af004dda87/new-ticket/1653799/) avec la réponse enregistrée “Création compte à un nouveau”
-  - dans Pipedrive, enlever le préfixe `[TODO]` de l’offre et sauvegarder
+### Lors d’un évènement ou d’un appel
 
-5. Si la demande est invalide (demande d'une entreprise ou d'un particulier) :
-  - dans HelpScout, [écrire un nouveau message à cette personne](https://secure.helpscout.net/mailbox/53d8d0af004dda87/new-ticket/1653799/) avec la réponse enregistrée "Demande compte admin particulier / entreprise"
-  - dans Pipedrive, changer le titre de l'offre pour `ENTREPRISE OU PARTICULIER -> refus envoyé` et sauvegarder
+- Rediriger les personnes vers le formulaire Pipedrive
 
-### HelpScout
+### Cas particuliers
 
-1. Créer un compte à l’administrateur dans [Manager](https://www.demarches-simplifiees.fr/manager/administrateurs/new)
+#### Création d’un second compte admin pour une offre existante
 
-2. Dans HelpScout, répondre avec la réponse enregistrée “Création compte à un nouveau”
+- Créer le compte de manière classique
+- Dans Pipedrive :
+  * supprimer l’offre en doublon qui correspond au nouveau contact
+  * sur l’offre originale, rajouter ce nouveau contact dans la partie “Participants”
 
-3. Dans HelpScout, cliquer sur le bouton "Add to Pipedrive"
+#### Création d’un compte suite à un refus initial
 
-4. Une fois le contact ajouté, cliquer sur le lien vers son profil dans la carte Pipedrive de HelpScout, et une fois sur Pipedrive, ajouter une offre à ce nouveau contact
+- Dans Pipedrive :
+  * dé-assigner l’offre et le contact : les remettre à “Robot”
+  * Mettre l’offre dans le pipeline “Organismes” et changer son statut pour qu’il ne soit plus à “perdue”
+- Aller dans le manager pour accepter l’offre
+
 
 ## Processus de conversion client
 
