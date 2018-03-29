@@ -16,6 +16,8 @@ Les personnes qui ont le droit à un compte administrateur sont les organismes p
   * envoi d’un email de qui explique pourquoi le compte n’a pas été créé
   * assignation dans Pipedrive de l’offre et du contact à Camille, dans le pipeline “Organismes refusés“, et perte de l’offre Pipedrive
 
+Note : une vue équivalente à celle de la page "Demandes " du manager est disponible [dans Pipedrive](https://demarches-simplifiees.pipedrive.com/persons/list/filter/15)
+
 ### Dans HelpScout
 
 - Si la demande est valide, rediriger la personne vers notre formulaire Pipedrive (réponse enregistrée "Demande compte admin"
