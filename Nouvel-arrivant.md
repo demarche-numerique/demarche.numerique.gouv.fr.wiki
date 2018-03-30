@@ -15,6 +15,7 @@
 - [ ] Donner le mot de passe du Keepass, qui donne les accès à :
   * GitBook
 - [ ] Se créer un compte [GitHub](https://github.com/)
+- [ ] Créer un compte sur notre Manager
 - [ ] S'ajouter à [l'équipe demarches-simplifiees.fr du GitHub betagouv](https://github.com/orgs/betagouv/teams/demarches-simplifiees-fr)
 - [ ] Se créer un compte [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
 - [ ] Ajouter l'adresse email à la ML equipe
