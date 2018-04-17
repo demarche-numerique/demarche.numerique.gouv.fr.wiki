@@ -25,7 +25,7 @@
 
 - Item 4
 ```
-- Poster un [message de succès](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#--succ%C3%A8s) sur [`#incubateur-annonces`](https://startups-detat.slack.com/messages/incubateur-annonces) une avec le lien vers la release
+- Poster un [message de succès](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#--succ%C3%A8s) sur [`#startup-ds`](https://startups-detat.slack.com/messages/startup-ds) une avec le lien vers la release
 - Faire le ménage dans le project :
   * Déplacer dans la colonne “À communiquer” les issues avec le label `a-communiquer`
   * Enlever de la colonne les autres issues (flèche en haut à droite de la carte, puis "Remove from project")
