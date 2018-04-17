@@ -1,3 +1,7 @@
+# Bureaux
+
+À Ségur, salles `6.711` et `6.712`.
+
 # Réunions
 
 - [[Réunion de priorisation]], tous les lundis à 10 h 15
