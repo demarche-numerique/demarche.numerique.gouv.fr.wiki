@@ -4,7 +4,7 @@ A réaliser dans le mois
 ### Avril
 - RGS
 
-### May
+### Mai
 - RGPD
 - Bibliothèque des procédures pour les administrateurs
 
@@ -22,4 +22,3 @@ A réaliser dans le mois
 
 ### Décembre
 - Tableaux
-
