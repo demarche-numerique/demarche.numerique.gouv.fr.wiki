@@ -1,25 +1,25 @@
 A réaliser dans le mois
 ***
 
-Avril : 
+### Avril
 - RGS
 
-May : 
+### May
 - RGPD
 - Bibliothèque des procédures pour les administrateurs
 
-Juin : 
+### Juin
 - Listes conditionnelles (université de Nantes)
 - Silence vaut acceptation/refus (université de Nantes)
 
-Juillet :
+### Juillet
 - Interface usager 
 - RGAA
 
-Novembre : 
+### Novembre 
 - Conditionnel +
 - Blocs réparables
 
-Décembre : 
+### Décembre
 - Tableaux
 
