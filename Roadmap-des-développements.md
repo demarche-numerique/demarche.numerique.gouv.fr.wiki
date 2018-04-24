@@ -3,6 +3,7 @@ A réaliser dans le mois
 
 ### Avril
 - RGS
+- Nouvelle infra
 
 ### Mai
 - RGPD
