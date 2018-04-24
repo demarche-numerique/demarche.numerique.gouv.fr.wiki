@@ -7,6 +7,7 @@
 * Relancer EY (Sim)
 * Voir pour les bureaux FC and co (Greg)
 * Un dej par semaine pour toute l'équipe (Benjamin)
+* Les biz devs ajoutent directement des issues (Biz Dev)
 
 ### Rétro 2018-04-10
 #### Starts
