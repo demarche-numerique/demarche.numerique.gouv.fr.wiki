@@ -30,14 +30,14 @@
 
 ## Documentation
 
-- [GitBook](https://demarches-simplifiees.gitbook.io/demarches-simplifiees/)
+- [GitBook](https://doc.demarches-simplifiees.fr)
   * [[Utilisation de GitBook]]
 - [Vimeo](https://vimeo.com/demarchessimplifiees)
 
 ## FAQ
 
 - [HelpScout (Docs : FAQ demarches-simplifiees.fr)](https://secure.helpscout.net/docs/59eda64b0428630253621180/)
-  * Rendu : https://demarches-simplifiees.helpscoutdocs.com/
+  * Rendu : https:/faq.demarches-simplifiees.fr
 
 ## Développement
 
