@@ -1,0 +1,6 @@
+- le relecteur d'une PR peut prendre la main pour faire les modifs de formes
+- les modifs de formes non détectées automatiquement sont optionnelles
+- on cherche à faire des petites PRs
+- néanmoins les commits de cleans sont autorisés au seins de ces petites PRs
+- les remarques sur l’amélioration du code ne concernant pas directement la PR sont optionnelles
+- on peut proder par github
