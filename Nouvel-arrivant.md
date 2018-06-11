@@ -26,7 +26,7 @@
 - [ ] Encrypter son disque dur
 - [ ] Se créer un compte [CircleCI](https://circleci.com/gh/betagouv/tps), et demander sur Slack le rattachement à l'équipe "beta.gouv.fr",
 - [ ] Se créer un compte [Sentry](https://sentry.apientreprise.fr), et demander sur Slack le rattachement à l'équipe "API Entreprise",
-- [ ] Se créer un compte [Skylight](https://circleci.com/gh/betagouv/tps)
+- [ ] Se créer un compte [Skylight](https://www.skylight.io/app/applications/zAvWTaqO0mu1/)
 - [ ] Se créer un compte [InVision](https://projects.invision.app), et consulter les planches de [Design](https://github.com/betagouv/tps/wiki/Outils#design),
 - [ ] Se créer un compte [Zeplin](https://app.zeplin.io/project.html#pid=58d91c6f824616263cb8b508)
 - [ ] Ajouter la clé SSH aux serveurs
