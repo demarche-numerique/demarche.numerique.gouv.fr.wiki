@@ -14,6 +14,7 @@
 - [ ] Donner l’accès au [Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
 - [ ] Donner le mot de passe du Keepass, qui donne les accès à :
   * GitBook
+  * wiki.api-entreprise.fr
 - [ ] Se créer un compte [GitHub](https://github.com/)
 - [ ] Créer un compte sur notre Manager
 - [ ] S'ajouter à [l'équipe demarches-simplifiees.fr du GitHub betagouv](https://github.com/orgs/betagouv/teams/demarches-simplifiees-fr)
