@@ -24,10 +24,10 @@
 
 - [ ] Ajouter l'adresse email à la ML tech
 - [ ] Encrypter son disque dur
-- [ ] Se créer un compte [CircleCI](https://circleci.com/gh/betagouv/tps)
-- [ ] Se créer un compte [Sentry](https://sentry.apientreprise.fr)
+- [ ] Se créer un compte [CircleCI](https://circleci.com/gh/betagouv/tps), et demander sur Slack un rattachement à l'équipe beta.gouv.fr,
+- [ ] Se créer un compte [Sentry](https://sentry.apientreprise.fr), et demander sur Slack le rattachement à l'équipe "API Entreprise",
 - [ ] Se créer un compte [Skylight](https://circleci.com/gh/betagouv/tps)
-- [ ] Se créer un compte [InVision](https://projects.invisionapp.com)
+- [ ] Se créer un compte [InVision](https://projects.invision.app), et consulter les planches de [Design](https://github.com/betagouv/tps/wiki/Outils#design),
 - [ ] Se créer un compte [Zeplin](https://app.zeplin.io/project.html#pid=58d91c6f824616263cb8b508)
 - [ ] Ajouter la clé SSH aux serveurs
 - [ ] Lire [le wiki API Entreprise](https://wiki.apientreprise.fr/)
