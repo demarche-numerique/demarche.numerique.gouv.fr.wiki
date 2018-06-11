@@ -24,7 +24,7 @@
 
 - [ ] Ajouter l'adresse email à la ML tech
 - [ ] Encrypter son disque dur
-- [ ] Se créer un compte [CircleCI](https://circleci.com/gh/betagouv/tps), et demander sur Slack un rattachement à l'équipe beta.gouv.fr,
+- [ ] Se créer un compte [CircleCI](https://circleci.com/gh/betagouv/tps), et demander sur Slack le rattachement à l'équipe "beta.gouv.fr",
 - [ ] Se créer un compte [Sentry](https://sentry.apientreprise.fr), et demander sur Slack le rattachement à l'équipe "API Entreprise",
 - [ ] Se créer un compte [Skylight](https://circleci.com/gh/betagouv/tps)
 - [ ] Se créer un compte [InVision](https://projects.invision.app), et consulter les planches de [Design](https://github.com/betagouv/tps/wiki/Outils#design),
