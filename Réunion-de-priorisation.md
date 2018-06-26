@@ -2,7 +2,8 @@
 
 ### Rétro 2018-06-26
 #### Starts
-- standup ajouter les sujets transverse
+- standup 
+  - ajouter un temps pour les sujets transverses pour être sur qu'on loupe pas d'info
 - com externe : 
   - newsletter -> Clémence | Ivan
   - openlab -> Philippe à la rentrée
