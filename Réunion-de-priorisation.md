@@ -8,6 +8,7 @@
   - newsletter -> Clémence | Ivan
   - openlab -> Philippe à la rentrée
   - travail en cours sur les ambassadeurs dans le cas de la réplication
+  - à chaque release, on publie les nouveautés directement sur slack
 - RGS -> Philippe
 - Sécu -> priorise les pièces jointes chiffrées au retour de Paul
 - Footer
