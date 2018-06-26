@@ -4,7 +4,7 @@
 
 # Réunions
 
-- [[Réunion de priorisation]], tous les lundis à 10 h 15
+- [[Réunion de priorisation]] / Rétro, un mardi toutes les 2 semaines
 - [[Stand-ups]], tous les jours à 12 h
 
 # Outils
