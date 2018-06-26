@@ -1,5 +1,24 @@
 ## Ordre du jour de la prochaine réunion
 
+### Rétro 2018-06-26
+#### Starts
+- standup ajouter les sujets transverse
+- com externe : 
+  - newsletter -> Clémence | Ivan
+  - openlab -> Philippe à la rentrée
+  - travail en cours sur les ambassadeurs dans le cas de la réplication
+- RGS -> Philippe
+- Sécu -> priorise les pièces jointes chiffrées au retour de Paul
+- Footer
+  - pas assez d'info pour savoir l'impact
+  - envoi d'un mail pour forcer le remplissage (issue [[https://github.com/betagouv/tps/issues/2148]])
+- Armée
+  - roadmap pleine
+  - pas de temps de coordination
+  - vous pouvez faire ce que vous voulez
+  - à discrétion, on accepte des prs
+
+
 ### Rétro 2018-04-24
 #### Starts
 * Réunion sur les procs internes (Greg)
