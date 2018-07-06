@@ -35,6 +35,7 @@
   * si c'est un vrai spam -> on le supprime
   * si c'est une erreur (Demande de demo demarches-simplifiees.fr mais mail vide...) -> on le ferme
 
-- Tagguer les tickets pour en extraire des metrics : 
-  * "dev" : le ticket doit être traité par un dev a priori, ça ressembre à un un bug technique (cela permet d'identifier le bon support)
-  * "MI" : lorsqu'on met la réponse automatique "Mauvais interlocuteur" => permet d'identifier le mauvais support)
+## Tagguer les tickets pour en extraire des metrics
+- *dev* : le ticket doit être traité par un dev a priori, ça ressembre à un un bug technique (cela permet d'identifier le bon support)
+- *MI* : lorsqu'on met la réponse automatique "Mauvais interlocuteur" => permet d'identifier le mauvais support)
+- *permis* pour tous les tickets sur ce sujet (neph, candidat libre, labellisation d'auto-école)
