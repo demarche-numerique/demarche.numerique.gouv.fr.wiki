@@ -1,6 +1,45 @@
 ## Ordre du jour de la prochaine réunion
 
 ### Rétro 2018-06-26
+#### Décision
+- La landing actuelle va être changé pour correspondre à une cible usager
+- Pierre se concentre sur le chemin le plus rapide pour shooter l'ancienne UX usager
+
+#### Starts
+- RGS -> Ivan
+- Plus de data -> Chaib
+- Plus de data sur le potentiel du pipedrive -> Camille
+- Processus de Release Fastidieux -> Pierre
+- Cadrage sur l'amélioration de la liste des démarches -> Clémence
+- Flow des procédure -> Greg
+- Tester des idées avec la communauté -> Clémence
+- Cadrage sur une enquète d'impact -> Rédouane
+- Annoncer les grosses mises en production client de la semaine -> Rédouane
+- Créer une fonction `voir à la place de` pour le support -> Paul
+- Pb avec la newsletter -> Clémence
+  - envoi tous les 1er lundi du mois
+  - contient : feature (uniquement si déjà documentée), cas d'usage, témoignage
+- Création d'un board pour 2019 -> Ivan
+  - pour avoir des mentors, asseoir notre crédibilité et augmenter notre influence
+  - profils recherchés : chef chef dans l'administration, génie du juridique, titan du produit et de la croissance
+  - ca serait bien d'avoir la parité dans ce board
+  - Ivan écrit un brouillon décrivant les gens et le périmètre pour relecture
+- Trop de support niveau 0
+  - on veut rester au contact des usagers/accompagnateurs
+  - faire une passe sur les grosses procédures en cours pour leur demander de remplir le champ service -> Sim
+  - regarder le % de support irréductible -> Clémence
+  - étude sur une solution technique de routage des réponses usagers sur contact@ds -> greg
+  - accessibilité : attention certaine procédure sont principalement utilisés par téléphone, faire attention également à l’illettrisme numérique
+  - recrutement d'une personne en support supplémentaire en attente de des résultats de l'optim.
+- Armée : divergence entre leur dernier mail et la conception de la collaboration par l'équipe
+  - renvoie d'un mail par écrit pour clarifier -> Philippe
+- Juridique 
+  - arrivée possible d'un juriste du conseil d'état qui pourrait nous aider
+  - faire l'emboarding avec notre juridique -> Ivan
+- Philippe se barre le 1er octobre
+  - mettre de l'argent de coté pour payer un pot de départ digne de ce nom -> Philippe
+
+### Rétro 2018-06-26
 #### Starts
 - standup 
   - ajouter un temps pour les sujets transverses pour être sur qu'on loupe pas d'info
