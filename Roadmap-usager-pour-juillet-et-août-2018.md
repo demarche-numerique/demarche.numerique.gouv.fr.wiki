@@ -1,6 +1,6 @@
 ### # 1. Forwarder directement les mails au bon interlocuteur
 L’usager n’a pas encore déposé de dossier, il cherche une démarche qui n’est potentiellement pas hébergée par demarches-simplifiees.fr. 
-Au lieu de lui répondre “c’est pas nous, contacte la DREAl Paca”, forwarder directement le mail de l’usager au bon interlocuteur du bon service. Cela évitera que l’usager passe par le standard de la DREAL PACA, et perde plusieurs jours à obtenir le bon interlocuteur. 
+Au lieu de lui répondre “c’est pas nous, contacte la DREAl Paca”, forwarder directement le mail de l’usager au bon interlocuteur du bon service. Cela évitera que l’usager passe par le standard de la DREAL PACA, et perde plusieurs jours à obtenir le bon interlocuteur. Envoyer également un mail à l'usager pour l'informer que nous avons transféré son mail.
 
 ### # 2. checklist administrateur + validation manuelle = 1 j
 → V0 : lien vers gitbook = Clémence
