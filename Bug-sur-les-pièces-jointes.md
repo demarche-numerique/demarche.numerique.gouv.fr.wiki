@@ -1,7 +1,7 @@
 ### Contexte
 On a 2 types de pièces jointes dans les formulaires : 
-- Ancienne pièce jointe (créées dans l'onglet "piece jointe") : poid total supporté par le serveur est limité à 20 mega
-- Nouvelle pièce jointe (crées dans l'onglet "champ", disponible dans type par "pièce justificative) : poid total supporté limité à 500 mega, et contournement du check up fait par le serveur. Concretement quand l'usager appuie sur "soumettre un dossier", ça se fait en 2 temps : 
+- Ancienne pièce jointe : elles sont créées dans l'onglet "piece jointe" et affichées à la fin du formulaire. Le poids total supporté par le serveur est limité à 20 mega
+- Nouvelle pièce jointe : elles sont crées dans l'onglet "champ", disponible dans type par "pièce justificative. Pour l'usager, elles apparaissent dans le corps du formulaire. Le poids total supporté limité à 500 mega. Et la vérification faite par le serveur est  différente. Concretement quand l'usager appuie sur "soumettre un dossier", ça se fait en 2 temps : 
 1/ un serveur enregistre d'abord les pièces jointes et genère des liens pour chacune
 2/ le dossier est soumis avec le contenu du dossier, et uniquement les liens des PJ
 
@@ -10,7 +10,7 @@ Aujourd'hui les nouvelles pièces jointes sont activées à la demande. On va g�
 ### Problème généré au support
 Quand les usagers ont beaucoup de PJ a enregistrer (avec l'ancienn type de PJ), et que le total dépasse les 20 mega, ça pète. 
 
-Conséquence : on a des appels d'usager disant : 
+Conséquence : on a des appels d'usager disant 
 - "je n'arrive pas à enregistrer mon brouillon" : l'usager clique sur enregistrer, ça affiche "envoi...", et ça reste comme ça. 
 - "je n'arrive pas à soumettre mon dossier" 
 Parfois ça génère un message d'erreur de ce type : "echec de la connexion sécurisé [...] La pafe que vous essayé de consulter ne peut pas être affichée car l'authenticité des données reçues ne peut être vérifiée] .
