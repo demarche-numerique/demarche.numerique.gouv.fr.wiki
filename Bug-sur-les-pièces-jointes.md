@@ -16,6 +16,8 @@ Conséquence : on a des appels d'usager disant
 Parfois ça génère un message d'erreur de ce type : "echec de la connexion sécurisé [...] La pafe que vous essayé de consulter ne peut pas être affichée car l'authenticité des données reçues ne peut être vérifiée] .
 
 Solution: 
-Recommencer le formulaire, ajouter les PJ une à une en enregistrant à chaque fois, puis soumettre le dossier. 
+Ajouter les PJ une à une en enregistrant à chaque fois, puis soumettre le dossier. 
 Le but : le serveur va enregistrer une à une les PJ, comme ça on ne dépassera pas la limite des 20 mega. 
 Par ex : s'il y a 2 PJ de 15 mega chacune, le serveur enregistre d'abord la première, puis la deuxième. Donc on evite qu'il ait 30 mega d'un coup à enregistrer et que ça pète. 
+
+Attention : on a pas de solution aujourd'hui pour que l'usager puisse supprimer les PJ. Si cela lui demande un travail important de recommencer le formulaire depuis le début, demander à un développeur de supprimer les PJ manuellement. 
