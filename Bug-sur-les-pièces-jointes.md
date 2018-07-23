@@ -13,7 +13,7 @@ Quand les usagers ont beaucoup de PJ a enregistrer (avec l'ancienn type de PJ), 
 Conséquence : on a des appels d'usager disant 
 - "je n'arrive pas à enregistrer mon brouillon" : l'usager clique sur enregistrer, ça affiche "envoi...", et ça reste comme ça. 
 - "je n'arrive pas à soumettre mon dossier" 
-Parfois ça génère un message d'erreur de ce type : "echec de la connexion sécurisé [...] La pafe que vous essayé de consulter ne peut pas être affichée car l'authenticité des données reçues ne peut être vérifiée] .
+Parfois ça génère un message d'erreur de ce type : "echec de la connexion sécurisé [...] La plateforme que vous essayé de consulter ne peut pas être affichée car l'authenticité des données reçues ne peut être vérifiée] .
 
 Solution: 
 Ajouter les PJ une à une en enregistrant à chaque fois, puis soumettre le dossier. 
