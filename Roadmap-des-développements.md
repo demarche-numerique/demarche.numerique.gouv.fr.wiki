@@ -19,7 +19,7 @@ A réaliser dans le mois
 
 ### Novembre 
 - Conditionnel +
-- Blocs réparables
+- Blocs répétables
 
 ### Décembre
 - Tableaux
