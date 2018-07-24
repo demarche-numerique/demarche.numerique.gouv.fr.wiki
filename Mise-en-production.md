@@ -1,5 +1,5 @@
 - Demander à tout le monde de recetter
-- S’assurer que la colonne “À recetter” du project est vide
+- S’assurer que la colonne “À recetter” du [tableau de bord du projet](https://github.com/betagouv/tps/projects/1) est vide
 - Demander aux devs s’ils sont OK pour la MEP
 - Pendant que `master` pointe encore sur l’ancienne release, ouvrir la [page de comparaison master / dev](https://github.com/betagouv/tps/compare/master...dev) qui servira à rédiger la release note dans une étape ultérieure
 - En local, s’assurer que `dev` et `master` sont à jour, puis merger `dev` dans `master` et pousser `master` sur `origin`
