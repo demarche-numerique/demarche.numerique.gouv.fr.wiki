@@ -1,7 +1,9 @@
 # Bonnes pratiques
 
 ### Transférer les mails directement au bon interlocuteur
+
 _Contexte :_ L’usager n’a pas encore déposé de dossier, il cherche une démarche qui n’est potentiellement pas hébergée par demarches-simplifiees.fr. (Ce cas est différent de celui où un usager répond à un mail automatique pour parler à son service instructeur, mais le mail atterit chez nous, Cf point 8)
+
 _Comment réagir :_ Au lieu de lui répondre “c’est pas nous, contacter la DREAl Paca”, forwarder directement le mail de l’usager au bon interlocuteur du bon service. Cela évitera que l’usager passe par le standard de la DREAL PACA, et perde plusieurs jours, voir plusieurs semaines à obtenir le bon interlocuteur. 
 Envoyer également un mail à l'usager pour l'informer que nous avons transféré son mail.
 Ne pas oublier d'ajouter le tag "forward"
@@ -11,8 +13,11 @@ Ne pas oublier d'ajouter le tag "forward"
 Parfois nous apportons une solution à l'usager, puis nous nous rendons compte que le problème était ailleurs. Pour éviter cela, il faut consacrer une minute ou deux au tout début de la conversion pour identifier précisément le problème. Cela peut passer par de la reformulation : "si j'ai bien compris votre problème, vous avez fait telle manip, puis avez rencontré telle difficulté, est ce bien ça ?"
 
 ### Tager les mails
+
 Comme nous sommes plusieurs à faire le support, les tag permettent d'identifier les problèmes récurrents et leur source. Ils permettent également d'évaluer l'impact et la pertinence des correctifs que nous apportons lorsque nous essayons d'optimiser le support. 
+
 La source du problème peut venir du type de procédure, de l'administration en charge du problème,... Il ne faut donc pas hésiter à qualifier le mail par plusieurs tags, par exemple "rhone", "neph", "permis", "probleme de connexion",...
+
 Quelques tag à ne pas oublier : 
 - "forward" lorsque vous avez transféré le mail directement au bon interlocuteur"
 - "usager perdu" lorsque l'usager est perdu entre différentes administration depuis plusieurs semaines et qu'il tourne en rond. 
