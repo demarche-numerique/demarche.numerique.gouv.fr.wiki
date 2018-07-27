@@ -68,7 +68,7 @@ Attention nous en avons 2 distinctes à ne pas confondre :
 
 ## Fraude sur la procédure d'accéssibilité 
 
-_Contexte : _ Une arnaque circule sur la procédure d'accessibilité des établissements recevant du public. Les entreprises reçoivent des courriers, les menaçant de 1500€ d'amende s'ils ne se régularisent pas.
+_Contexte :_ Une arnaque circule sur la procédure d'accessibilité des établissements recevant du public. Les entreprises reçoivent des courriers, les menaçant de 1500€ d'amende s'ils ne se régularisent pas.
 Ces démarchages sont connus depuis 4 ans par la Direction Ministerielle de l'Accessibilité, qui a régulièrement communiqué sur le sujet. Des procédures judiciaires sont en cours.
 
 _Comment réagir au support :_ Conseiller aux usagers de ne consulter que les sites gouvernementaux, en rappelant que l'administration ne fait pas de démarchage par téléphone ou par courrier.
