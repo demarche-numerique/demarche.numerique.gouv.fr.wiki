@@ -45,12 +45,6 @@ Comprendre l'organisation de ces procédure, le role de chaque administration,..
 https://drive.google.com/open?id=16p-6ALWA_JWtAHJuZ5w_tWo9vpO--C2RT6U_q40kJQE 
 https://drive.google.com/open?id=1Rdcd2GcsVCVoPx7H3GfTj4mYxQ6pkJww
 
-
-### Les procédures pour les étudiants étrangers 
-Attention nous en avons 2 distinctes : 
-- Les autorisations provisoire de séjour pour étudiants étrangers en fin d'études : gérée par la préfecture du Rhone
-- Les Autorisation provisoire de travail pour les étudiants étrangers : procédure de Workin France, les dossiers sont instruits par Service de la main d'œuvre étrangère de la Dirrecte d'Ile de France
-
 ### Les procédures d'accéssibilité
 
 Nous avons 2 procédures qui concernent les ERP (= Etablissement recevant du public), c'est-à-dire potentiellement 1 million d'établissements divers et variés comme les boulangeries, les chambres d'hote, les cabinets de medecins...
@@ -65,6 +59,10 @@ _2/ Attestation d'achèvement des travaux et/ou actions de mise en accessibilit�
 370 dossiers aujourd'hui. 
 Ad'Ap = agenda d'accessibilité approuvé 
 
+### Les procédures pour les étudiants étrangers 
+Attention nous en avons 2 distinctes à ne pas confondre : 
+- Les autorisations provisoire de séjour pour étudiants étrangers en fin d'études : gérée par la préfecture du Rhone
+- Les Autorisation provisoire de travail pour les étudiants étrangers : procédure de Workin France, les dossiers sont instruits par Service de la main d'œuvre étrangère de la Dirrecte d'Ile de France
 
 # Problèmes fréquents
 
