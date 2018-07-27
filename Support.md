@@ -30,7 +30,9 @@ _Exemple : _les administrations communiquent parfois mal les liens des procédur
 # Les procédures à connaitre qui génèrent une grande partie du support
 
 ## Les permis de conduire
+Comprendre l'organisation de cette procédure, le role de chaque administration,... à partir du cas du Rhone : 
 https://drive.google.com/open?id=16p-6ALWA_JWtAHJuZ5w_tWo9vpO--C2RT6U_q40kJQE 
+https://drive.google.com/open?id=1Rdcd2GcsVCVoPx7H3GfTj4mYxQ6pkJww
 
 # Problèmes fréquents
 
