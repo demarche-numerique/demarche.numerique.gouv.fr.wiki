@@ -27,12 +27,29 @@ Pour résoudre les problèmes des usagers en amont, les échanges au téléphone
 Quand c'est possible, penser à leur demander de nous envoyer par mail une capture d'écran ou le mail original qui aurait pu les induire en erreur. 
 _Exemple : _les administrations communiquent parfois mal les liens des procédures, obtenir les mails qu'ils envoient aux usagers est un bon moyen d'identifier ces erreurs. 
 
-# Les procédures à connaitre qui génèrent une grande partie du support
+# Les grosses procédures à connaitre 
 
-## Les permis de conduire
-Comprendre l'organisation de cette procédure, le role de chaque administration,... à partir du cas du Rhone : 
+###  Les permis de conduire
+
+Cela représente environ 10 000 dossiers, cad 1/4 des dossiers sur demarches-simplifiees.fr et donc une grosse partie du support
+
+On a 2 grandes procédures : 
+- NEPH 
+- Demande de place à l'examen pratique du permis de conduire
+
+Elles sont gérées par les Bureaux Education Routières des DDT de chaque département. 
+LEs DDT se partagent les démarches administratives relatives au permis avec l'ANTS ( Agence Nationale des titres Sécurisées). Les cas des usagers peuvent donc parfois concerner l'ANTS et non les DDT. 
+Les demandes des usagers viennent soit des candidats eux même, soit des auto-école qui font les démarches à la place des candidats. 
+
+Comprendre l'organisation de ces procédure, le role de chaque administration,... à partir du cas du Rhone : 
 https://drive.google.com/open?id=16p-6ALWA_JWtAHJuZ5w_tWo9vpO--C2RT6U_q40kJQE 
 https://drive.google.com/open?id=1Rdcd2GcsVCVoPx7H3GfTj4mYxQ6pkJww
+
+
+### les procédures pour les étudiants étrangers 
+Attention nous en avons 2 distinctes : 
+- Les autorisations provisoire de séjour pour étudiants étrangers en fin d'études : gérée par la préfecture du Rhone
+- Les Autorisation provisoire de travail pour les étudiants étrangers : procédure de Workin France, les dossiers sont instruits par Service de la main d'œuvre étrangère de la Dirrecte d'Ile de France
 
 # Problèmes fréquents
 
