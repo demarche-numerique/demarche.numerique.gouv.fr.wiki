@@ -79,7 +79,7 @@ https://www.ecologique-solidaire.gouv.fr/laccessibilite-des-etablissements-recev
 
 ## Bug sur les pièces jointes
 
-_Contexte_ Nous avons 2 types de pièces jointes dans les formulaires : 
+_Contexte : _ Nous avons 2 types de pièces jointes dans les formulaires : 
 - Ancienne pièce jointe : elles sont créées dans l'onglet "piece jointe" et affichées à la fin du formulaire. Le poids total supporté par le serveur est limité à 20 mega
 - Nouvelle pièce jointe : elles sont crées dans l'onglet "champ", disponible dans type par "pièce justificative. Pour l'usager, elles apparaissent dans le corps du formulaire. Le poids total supporté limité à 500 mega. Et la vérification faite par le serveur est  différente. Concretement quand l'usager appuie sur "soumettre un dossier", ça se fait en 2 temps : 
 1/ un serveur enregistre d'abord les pièces jointes et genère des liens pour chacune
