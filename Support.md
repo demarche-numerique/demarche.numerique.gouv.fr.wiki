@@ -27,7 +27,7 @@ Pour résoudre les problèmes des usagers en amont, les échanges au téléphone
 Quand c'est possible, penser à leur demander de nous envoyer par mail une capture d'écran ou le mail original qui aurait pu les induire en erreur. 
 _Exemple : _les administrations communiquent parfois mal les liens des procédures, obtenir les mails qu'ils envoient aux usagers est un bon moyen d'identifier ces erreurs. 
 
-# Les grosses procédures à connaitre 
+# Les grosses procédures à connaître 
 
 ###  Les permis de conduire
 
