@@ -1,3 +1,20 @@
+# Problèmes fréquents
+
+## Fraude sur la procédure d'accéssibilité 
+
+### Contexte
+Une arnaque circule sur la procédure d'accessibilité des établissements recevant du public. Les entreprises reçoivent des courriers, les menaçant de 1500€ d'amende s'ils ne se régularisent pas.
+Ces démarchages sont connus depuis 4 ans par la Direction Ministerielle de l'Accessibilité, qui a régulièrement communiqué sur le sujet. Des procédures judiciaires sont en cours.
+
+### Comment réagir au support
+Conseiller aux usagers de ne consulter que les sites gouvernementaux, en rappelant que l'administration ne fait pas de démarchage par téléphone ou par courrier.
+
+En cas de doute, renvoyer le site de la DMA qui a mis en ligne des éléments de doctrine à suivre en cas de doute https://www.ecologique-solidaire.gouv.fr/sites/default/files/5%20d%C3%A9marchage%20agressif_%C3%A9l%C3%A9ments%20de%20doctrine.pdf)
+Voir également :
+https://www.ecologique-solidaire.gouv.fr/laccessibilite-des-etablissements-recevant-du-public-erp#e2
+
+## Bug sur les pièces jointes
+
 ### Contexte
 On a 2 types de pièces jointes dans les formulaires : 
 - Ancienne pièce jointe : elles sont créées dans l'onglet "piece jointe" et affichées à la fin du formulaire. Le poids total supporté par le serveur est limité à 20 mega
