@@ -14,7 +14,7 @@ Parfois nous apportons une solution à l'usager, puis nous nous rendons compte q
 
 ### Tager les mails
 
-Comme nous sommes plusieurs à faire le support, les tag permettent d'identifier les problèmes récurrents et leur source. Ils permettent également d'évaluer l'impact et la pertinence des correctifs que nous apportons lorsque nous essayons d'optimiser le support. 
+Comme nous sommes plusieurs à faire le support, les tags permettent d'identifier les problèmes récurrents et leur source. Ils permettent également d'évaluer l'impact et la pertinence des correctifs que nous apportons lorsque nous essayons d'optimiser le support. 
 
 La source du problème peut venir du type de procédure, de l'administration en charge du problème,... Il ne faut donc pas hésiter à qualifier le mail par plusieurs tags, par exemple "rhone", "neph", "permis", "probleme de connexion",...
 
@@ -33,7 +33,7 @@ _Exemple : _les administrations communiquent parfois mal les liens des procédur
 
 Cela représente environ 10 000 dossiers, cad 1/4 des dossiers sur demarches-simplifiees.fr et donc une grosse partie du support
 
-On a 2 grandes procédures : 
+Nous avons 2 grandes procédures, utilisées par une quinzaine de départements : 
 - NEPH 
 - Demande de place à l'examen pratique du permis de conduire
 
