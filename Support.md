@@ -79,7 +79,7 @@ https://www.ecologique-solidaire.gouv.fr/laccessibilite-des-etablissements-recev
 
 ## Bug sur les pièces jointes
 
-_Contexte : _ Nous avons 2 types de pièces jointes dans les formulaires : 
+_Contexte :_ Nous avons 2 types de pièces jointes dans les formulaires : 
 - Ancienne pièce jointe : elles sont créées dans l'onglet "piece jointe" et affichées à la fin du formulaire. Le poids total supporté par le serveur est limité à 20 mega
 - Nouvelle pièce jointe : elles sont crées dans l'onglet "champ", disponible dans type par "pièce justificative. Pour l'usager, elles apparaissent dans le corps du formulaire. Le poids total supporté limité à 500 mega. Et la vérification faite par le serveur est  différente. Concretement quand l'usager appuie sur "soumettre un dossier", ça se fait en 2 temps : 
 1/ un serveur enregistre d'abord les pièces jointes et genère des liens pour chacune
@@ -87,7 +87,8 @@ _Contexte : _ Nous avons 2 types de pièces jointes dans les formulaires :
 
 Aujourd'hui les nouvelles pièces jointes sont activées à la demande. On va généraliser ça dans le futur. Et à terme l'onglet "pièce jointe" dans l'interface administrateur n'existera plus, et nous convertirons toutes les anciennes pièces jointes en nouvelles pièces jointes. 
 
-_Problème généré au support : _ Quand les usagers ont beaucoup de PJ a enregistrer (avec l'ancienn type de PJ), et que le total dépasse les 20 mega, ça pète. 
+_Problème généré au support :_
+Quand les usagers ont beaucoup de PJ a enregistrer (avec l'ancienn type de PJ), et que le total dépasse les 20 mega, ça pète. 
 
 Conséquence : on a des appels d'usager disant 
 - "je n'arrive pas à enregistrer mon brouillon" : l'usager clique sur enregistrer, ça affiche "envoi...", et ça reste comme ça. 
