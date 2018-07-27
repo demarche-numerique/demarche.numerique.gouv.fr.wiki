@@ -23,6 +23,10 @@ Quelques tag à ne pas oublier :
 - "usager perdu" lorsque l'usager est perdu entre différentes administration depuis plusieurs semaines et qu'il tourne en rond. 
 
 
+# Les procédures à connaitre qui génèrent une grande partie du support
+
+## Les permis de conduire
+
 
 # Problèmes fréquents
 
