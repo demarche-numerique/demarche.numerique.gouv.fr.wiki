@@ -22,11 +22,15 @@ Quelques tag à ne pas oublier :
 - "forward" lorsque vous avez transféré le mail directement au bon interlocuteur"
 - "usager perdu" lorsque l'usager est perdu entre différentes administration depuis plusieurs semaines et qu'il tourne en rond. 
 
+### Identifier la source du problème
+Pour résoudre les problèmes des usagers en amont, les échanges au téléphone avec les usagers au téléphone sont une bonne occasion pour essayer de remonter la chaine du problème et en identifier la source. 
+Quand c'est possible, penser à leur demander de nous envoyer par mail une capture d'écran ou le mail original qui aurait pu les induire en erreur. 
+_Exemple : _les administrations communiquent parfois mal les liens des procédures, obtenir les mails qu'ils envoient aux usagers est un bon moyen d'identifier ces erreurs. 
 
 # Les procédures à connaitre qui génèrent une grande partie du support
 
 ## Les permis de conduire
-
+https://drive.google.com/open?id=16p-6ALWA_JWtAHJuZ5w_tWo9vpO--C2RT6U_q40kJQE 
 
 # Problèmes fréquents
 
