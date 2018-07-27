@@ -46,10 +46,25 @@ https://drive.google.com/open?id=16p-6ALWA_JWtAHJuZ5w_tWo9vpO--C2RT6U_q40kJQE
 https://drive.google.com/open?id=1Rdcd2GcsVCVoPx7H3GfTj4mYxQ6pkJww
 
 
-### les procédures pour les étudiants étrangers 
+### Les procédures pour les étudiants étrangers 
 Attention nous en avons 2 distinctes : 
 - Les autorisations provisoire de séjour pour étudiants étrangers en fin d'études : gérée par la préfecture du Rhone
 - Les Autorisation provisoire de travail pour les étudiants étrangers : procédure de Workin France, les dossiers sont instruits par Service de la main d'œuvre étrangère de la Dirrecte d'Ile de France
+
+### Les procédures d'accéssibilité
+
+Nous avons 2 procédures qui concernent les ERP (= Etablissement recevant du public), c'est-à-dire potentiellement 1 million d'établissements divers et variés comme les boulangeries, les chambres d'hote, les cabinets de medecins...
+Elle sont gérées par J.Z de la DMA = Direction Ministérielle de l'accéssibilité. 
+Les dossiers sont instruits par chaque département, nous avons donc 450 accompagnateurs.  
+Une fraude circule sur cette procédure : voir ci-dessous
+
+_1/ Attestation d'accessibilité d'un établissement recevant du public #5430
+Aujourd'hui nous avons 1700 dossiers, cela va donc augmenter fortement au vu du potentiel. 
+
+_2/ Attestation d'achèvement des travaux et/ou actions de mise en accessibilité prévus dans un Ad'AP approuvé d'un établissement recevant du public #5210_
+370 dossiers aujourd'hui. 
+Ad'Ap = agenda d'accessibilité approuvé 
+
 
 # Problèmes fréquents
 
