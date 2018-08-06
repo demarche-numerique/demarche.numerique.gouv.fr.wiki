@@ -50,7 +50,7 @@ Il arrive que ces personnes finissent au support de demarches-simplifiees.fr car
 Tag : "annulation de permis"
 
 
-Comprendre l'organisation de ces procédure, le role de chaque administration,... à partir du cas du Rhone : 
+Comprendre l'organisation de ces procédures, le role de chaque administration,... à partir du cas du Rhone : 
 https://drive.google.com/open?id=16p-6ALWA_JWtAHJuZ5w_tWo9vpO--C2RT6U_q40kJQE 
 https://drive.google.com/open?id=1Rdcd2GcsVCVoPx7H3GfTj4mYxQ6pkJww
 
