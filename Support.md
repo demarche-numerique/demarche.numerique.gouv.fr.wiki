@@ -42,7 +42,7 @@ LEs DDT se partagent les démarches administratives relatives au permis avec l'A
 Les demandes des usagers viennent soit des candidats eux même, soit des auto-école qui font les démarches à la place des candidats. 
 
 **Annulation de permis**
-Le cas des personnes en “annulation de permis” est spécifique : elles ont eu un retrait de le permis suite à une perte de points un délit etc. 
+Le cas des personnes en “annulation de permis” est spécifique : elles ont eu un retrait de permis suite à une perte de points un délit etc. 
 Ils doivent avant toutes choses refaire une demande d’inscription à l’ANTS. L'objectif est que leur dossier soit mis à jour (c’est à dire qu’il passe du statut  “en annulation” à “en demande") et qu'il leur soit délivré automatiquement une attestation d’inscription avec un NEPH et un relevé d’information leur indiquant s’il faut repasser juste le code ou repasser le code ET le permis.
 Certaines personnes s’inscrivent directement au code et au permis, elles font une demande NEPH au BER du Rhone, et c’est au moment de l’examen du permis de conduire qu’on se rend compte qu’elles ne sont pas inscrites. 
 Donc le BER essaie d’identifier ces personnes au moment où ils demandent leur NEPH, ils refusent leur dossier, en indiquant dans le motif de refus qu’ils doivent s’inscrire à l’ANTS.
