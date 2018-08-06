@@ -42,11 +42,12 @@ LEs DDT se partagent les démarches administratives relatives au permis avec l'A
 Les demandes des usagers viennent soit des candidats eux même, soit des auto-école qui font les démarches à la place des candidats. 
 
 **Annulation de permis**
-Le cas des personnes en “annulation de permis” est spécifique : ils se sont fait retirer le permis suite à une perte de points un délit etc. 
-Ils doivent avant tout choses refaire une demande d’inscription à l’ANTS. Le but c’est que leur dossier soit mis à jour (c’est à dire qu’il passe du statut  “en annulation” à “en demande") et que ça leur délivre automatiquement une attestation d’inscription avec un NEPH et un relevé d’information leur indiquant s’il faut repasser juste le code ou le code + le permis.
-Certaines personnes s’inscrivent directement au code et au permis, ils font une demande NEPH au BER du Rhone, et c’est au moment de l’examen de conduire qu’on se rend compte qu’ils ne sont pas inscrit. 
+Le cas des personnes en “annulation de permis” est spécifique : elles ont eu un retrait de le permis suite à une perte de points un délit etc. 
+Ils doivent avant toutes choses refaire une demande d’inscription à l’ANTS. Le but c’est que leur dossier soit mis à jour (c’est à dire qu’il passe du statut  “en annulation” à “en demande") et que ça leur délivre automatiquement une attestation d’inscription avec un NEPH et un relevé d’information leur indiquant s’il faut repasser juste le code ou le code + le permis.
+Certaines personnes s’inscrivent directement au code et au permis, elles font une demande NEPH au BER du Rhone, et c’est au moment de l’examen du permis de conduire qu’on se rend compte qu’elles ne sont pas inscrites. 
 Donc le BER essaie d’identifier ces personnes au moment où ils demandent leur NEPH, ils refusent leur dossier, en indiquant dans le motif de refus qu’ils doivent s’inscrire à l’ANTS.
-Il arrivent que ces personnes finissent au support de demarches-simplifiees.fr car elles ne savent pas qu'elles doivent d'abord s'inscrire sur l'ANTS. Elles perdent souvent de nombreuses de nombreuses semaines entre differentes administrations qui se renvoient la balle. 
+Il arrive que ces personnes finissent au support de demarches-simplifiees.fr car elles ne savent pas qu'elles doivent d'abord s'inscrire sur l'ANTS. Elles perdent souvent de nombreuses de nombreuses semaines entre differentes administrations qui se renvoient la balle. 
+Tag : "annulation de permis"
 
 
 Comprendre l'organisation de ces procédure, le role de chaque administration,... à partir du cas du Rhone : 
