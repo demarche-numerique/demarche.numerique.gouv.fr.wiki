@@ -8,21 +8,16 @@
   * Pour le contenu, utiliser le format suivant, à alimenter avec la page de comparaison ouverte plus haut ainsi que les issues dans la colonne “Prêt à mettre en prod” du project :
 ```
 # Nouveautés
-
 - Item 1
 
 # Améliorations et correctifs
-
 ## Majeurs
-
 - Item 2
 
 ## Mineurs
-
 - Item 3
 
 # Technique
-
 - Item 4
 ```
 - Poster un [message de succès](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#--succ%C3%A8s-) sur [`#startup-ds`](https://startups-detat.slack.com/messages/startup-ds) une avec le lien vers la release
