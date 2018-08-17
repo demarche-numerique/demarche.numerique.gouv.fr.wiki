@@ -19,13 +19,13 @@ L'ensemble des appels passés par les membres de l'équipe se retrouve dans le j
 ## Suivi d'un appel
 
 A chaque appel, on rentre le nom/prénom de la personne
-![](https://drive.google.com/open?id=114avbab4sj0-BCJWHAfk1PbL-2pTj4cP)
+![](https://lh6.googleusercontent.com/483szWtBB-_4t-b4g8bz6bZatr3IX7VSjrdhXQkQLKwJXeVwozMUpU4xdeCwArnL9Xd8CC4n4KVu3fogIbSp=w3840-h1958)
 
 On décrit le contenu de la conversation 
-![](https://drive.google.com/open?id=1d6LiNitBc94t_Jq70QhdwUu-BWWcMHIB)
+![](https://lh6.googleusercontent.com/-bONnNCYaLf1yMVWJD4KRjiBxjDs1jmk8jZ2TSPv4I93syTVQvGYTxswJ5LlkeWx3q4-kx3qp6bIozBeCzAs=w3840-h1958)
 
 On n’oublie pas de partager le contact avec son équipe 
-![](https://drive.google.com/open?id=1yaV0ZOxt9-1-Ya-LiG9Q2oL8L2hCpPO3)
+![](https://lh6.googleusercontent.com/uLtTj9fKOwmfNWfTmIKyJxAeDhFT364-FgayQ1SS-97Fh5tvRdG1QU8zSbDqn41jVaXWdFhgPDjRQX9-oy5i=w3840-h1162)
 
 
 
