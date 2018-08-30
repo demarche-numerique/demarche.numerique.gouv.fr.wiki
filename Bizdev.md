@@ -11,7 +11,7 @@ Les personnes qui ont le droit à un compte administrateur sont les organismes p
 - Si la demande est valide, choisir "Suspect", et cliquer sur “Créer”. Cette action a les effets suivants :
   * création d’un compte administrateur à l’email renseigné
   * envoi d’un email de bienvenue avec le lien d’activation de compte
-  * assignation dans Pipedrive de l’offre et du contact à Camille, dans le pipeline "Suspectsé"  et la colonne "Compte créé"
+  * assignation dans Pipedrive de l’offre et du contact à Camille, dans le pipeline "Suspects"  et la colonne "Compte créé"
 - Si la demande est invalide, cliquer sur le bouton “Refuser”. Cette action a les effets suivants :
   * envoi d’un email de qui explique pourquoi le compte n’a pas été créé
   * assignation dans Pipedrive de l’offre et du contact à Camille, dans le pipeline “Organismes refusés“, et perte de l’offre Pipedrive
