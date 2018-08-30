@@ -1,3 +1,13 @@
+## Gestion des suspects
+
+Un suspect est une administration qui pourrait utiliser DS et qui n'a pas encore crée de compte administrateur.
+
+- Créer une offre avec un contact dans le Pipe "Suspects", dans la colonne "Potentiels identifiés" 
+- Envoyer un email, un emailing, ou appeler le suspects au téléphone pour obtenir un RDV téléphonique de présentation de DS
+- Suite au RDV de présentation, lui envoyer la documentation de DS et le passer dans la colonne "Doc envoyée"
+
+Next step : Creation d'un compte administrateur
+
 ## Création de comptes administrateurs
 
 ### Règle de délivrance
@@ -46,7 +56,7 @@ Note : une vue équivalente à celle de la page "Demandes " du manager est dispo
 
 ## Processus de conversion client
 
-- Premier contact :
+- Premier contact "Welcome Call" :
      - Moyens : Template de mail "demande de démo , step 1" ou appel téléphonique
      - Contenu :
           - Brève présentation de demarches-simplifiees.fr
