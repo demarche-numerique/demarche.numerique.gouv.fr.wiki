@@ -5,6 +5,7 @@ Un suspect est une administration qui pourrait utiliser DS et qui n'a pas encore
 - Créer une offre avec un contact dans le Pipe "Suspects", dans la colonne "Potentiels identifiés" 
 - Envoyer un email, un emailing, ou appeler le suspects au téléphone pour obtenir un RDV téléphonique de présentation de DS
 - Suite au RDV de présentation, lui envoyer la documentation de DS et le passer dans la colonne "Doc envoyée"
+- Effectué le suivi jusqu'a la prochaine étape : 
 
 Next step : Creation d'un compte administrateur
 
