@@ -42,4 +42,5 @@ A réaliser dans le mois
 - Conditionnel +
 - Tableaux
 - Blocs répétables
+- Champs typés (pour éviter d'avoir du texte dans les champs nombre par exemple)
 
