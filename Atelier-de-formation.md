@@ -1,5 +1,5 @@
 # Avant
-* demander les mails des participants et leur créer un compte administrateur / accompagnateur / usager
+* demander les mails des participants et leur créer un compte administrateur / instructeur / usager
 * demander aux participants de venir avec leurs procédures
 * réserver une salle informatique avec rétroprojecteur
 * demander un accès internet
@@ -10,7 +10,7 @@
 * présentation
 * implémentation d'une procédure type
 * binomage sur des implémentation des procédures des participants
-* utilisation en tant qu'usager / accompagnateur
+* utilisation en tant qu'usager / instructeur
 * conclusion
 * ROTI
 
