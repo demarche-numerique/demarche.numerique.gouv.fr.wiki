@@ -29,7 +29,7 @@ def modifications_since(datetime)
 end
 ```
 de rajouter un champ datetime `last_view_at` à la table `follows`,
-et d'ajouter à accompagnateur
+et d'ajouter à instructeur
 
 ```
 def notifications
