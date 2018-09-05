@@ -9,7 +9,7 @@ Pour que l'Instructeur bénéficie de cette fonctionnalité, il faut qu'il suive
 ## Implémentation
 
 La notification est stockée dans le champ `state` du dossier, `state = updated`. Cette valeur n'est possible que si le dossier est en construction.
-De plus le mécanisme est partagé entre tous les accompagnateurs.
+De plus le mécanisme est partagé entre tous les instructeurs.
 
 ### Machine à état
 La mise à jour de cet état se fait uniquement dans la méthode `next_step!` du modèle dossier.
