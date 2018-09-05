@@ -7,7 +7,7 @@
   * dates des différents statuts
 - Intervenants (acteurs)
   * identifiant usager
-  * identifiants gestionnaires
+  * identifiants instructeur
   * identifiants usagers invités
   * identifiants experts (donneurs d’avis)
 
