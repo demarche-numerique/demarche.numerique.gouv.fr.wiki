@@ -58,7 +58,7 @@ https://drive.google.com/open?id=1Rdcd2GcsVCVoPx7H3GfTj4mYxQ6pkJww
 
 Nous avons 2 procédures qui concernent les ERP (= Etablissement recevant du public), c'est-à-dire potentiellement 1 million d'établissements divers et variés comme les boulangeries, les chambres d'hote, les cabinets de medecins...
 Elle sont gérées par J.Z de la DMA = Direction Ministérielle de l'accéssibilité. 
-Les dossiers sont instruits par chaque département, nous avons donc 450 accompagnateurs.  
+Les dossiers sont instruits par chaque département, nous avons donc 450 instructeurs.  
 Une fraude circule sur cette procédure : voir ci-dessous
 
 _1/ Attestation d'accessibilité d'un établissement recevant du public #5430
