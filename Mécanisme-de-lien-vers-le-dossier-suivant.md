@@ -1,4 +1,4 @@
-# ETQ Accompagnateur, il est pénible actuellement de devoir retourner sur la liste des dossiers, trouver la bonne page de la liste et cliquer sur le dossier, et recommencer à chaque fois.
+# ETQ Instructeur, il est pénible actuellement de devoir retourner sur la liste des dossiers, trouver la bonne page de la liste et cliquer sur le dossier, et recommencer à chaque fois.
 
 Exemples à trouver
 
@@ -18,7 +18,7 @@ Au final, si ces paramètres sont présents, un bouton supplémentaire 'retour �
 ### Inconvénients
 
 * Il faut propager les params sur tous les liens et bouton d'action
-* L'accompagnateur doit repasser par la liste pour aller au dossier suivant, mais il peut le faire quand meme si on veut, donc ça va
+* L'instructeur doit repasser par la liste pour aller au dossier suivant, mais il peut le faire quand meme si on veut, donc ça va
 
 ## Meilleure solution (selon SLE)
 
