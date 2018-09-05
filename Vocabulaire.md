@@ -11,6 +11,7 @@
   * Peut créer des *démarches*
 
 - **Instructeur**
+  * Est affecté à des *démarches*
   * Peut instruire des *dossiers*
 
 - **Usager**
@@ -36,6 +37,7 @@
   * D'un **fil de discussion**
   * Elle est créée par un **organisme**
   * Elle est rattachée à un **service**
+  * Des *instructeurs* lui sont affectés
 
 - **Dossier**, instance d'une *procédure* constituée :
   * D'une **demande** (*formulaire* rempli par un *usager*)
