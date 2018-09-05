@@ -7,7 +7,7 @@
 - **Super administrateur**
   * Peut créer des comptes *administrateurs*
 
-- **Instructeur**
+- **Administrateur**
   * Peut créer des *démarches*
 
 - **Instructeur**
