@@ -1,5 +1,5 @@
 # But
-La notification permet au gestionnaire de savoir si un dossier a subit des modifications par l'usager, si de nouveaux avis ont été rendus ou si des annotations privées ont changées.
+La notification permet à l'Instructeur de savoir si un dossier a subit des modifications par l'usager, si de nouveaux avis ont été rendus ou si des annotations privées ont changées.
 
 # Comportement actuel
 Une notification est ajoutée lors de la sauvegarde `after_save :internal_notification` de 
@@ -40,7 +40,7 @@ end
 ## Avantages
 * Plus de gestion d'état compliquée (`next_step!`)
 * Facilement extensible à de nouveaux évènements, nouveaux avis par exemple
-* Gestion des notifications par gestionnaire
+* Gestion des notifications par Instructeur
 
 ## Prérequis
 les champs doivent posséder les champs updated_at
