@@ -4,7 +4,7 @@ Les modifications peuvent être :
 * un nouveau commentaire
 * l'ajout de pièces jointes (description_controller:86)
 
-Pour que le gestionnaire bénéficie de cette fonctionnalité, il faut qu'il suive le dossier.
+Pour que l'Instructeur bénéficie de cette fonctionnalité, il faut qu'il suive le dossier.
 
 ## Implémentation
 
