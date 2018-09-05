@@ -1,10 +1,10 @@
 Il s'agit de permettre dans demarches-simplifiees.fr l'organisation du routage des dossiers selon des critères prédéfinis.
 
-L'objectifs est d'attacher automatiquement des dossiers à des accompagnateurs.
+L'objectifs est d'attacher automatiquement des dossiers à des Instructeurs.
 
 Première solution:
 
-Dans l'interface administrateur, on utilise l'option "filtre" présente sur l'interface "accompagnateurs" pour affecter des accompagnateurs.
+Dans l'interface administrateur, on utilise l'option "filtre" présente sur l'interface "Instructeurs" pour affecter des accompagnateurs.
 
 Cela suppose:
 que l'on soit capable de créer plusieurs filtres
