@@ -44,7 +44,10 @@ A réaliser dans le mois
 - Blocs répétables
 - Champs typés (pour éviter d'avoir du texte dans les champs nombre par exemple)
 
+***
+
 ### Remontées bizdev
+
 Majeurs:
 Routage (médailles Rhônes, DREAL, armée, DGFIP... = X00 000 dossiers)
 Niveau supplémentaire de conditionnel (VAE, versailles, conseils départementaux...)
@@ -59,3 +62,7 @@ Autres :
 Récupérer automatiquement des pjs
 Faciliter la construction du formulaire
 Tests / Prod
+
+***
+
+### Propositions Philippe
