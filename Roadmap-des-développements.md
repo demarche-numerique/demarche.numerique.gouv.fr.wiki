@@ -49,20 +49,17 @@ A réaliser dans le mois
 ### Remontées bizdev
 
 Majeurs:
-Routage (médailles Rhônes, DREAL, armée, DGFIP... = X00 000 dossiers)
-Niveau supplémentaire de conditionnel (VAE, versailles, conseils départementaux...)
-Faire appel à des référentiels externes (importation de métal, ports... ex. liste mie à jour par l'UE)
+- Routage (médailles Rhônes, DREAL, armée, DGFIP... = X00 000 dossiers)
+- Niveau supplémentaire de conditionnel (VAE, versailles, conseils départementaux...)
+- Faire appel à des référentiels externes (importation de métal, ports... ex. liste mie à jour par l'UE)
 
 Mineurs:
-Mise en page de l'attestation (ex. funéraire)
-Notifications pour les petites procédures (ex. )
-Pouvoir redéposer un dossier sans ressaissir des informations (ex. )
+- Mise en page de l'attestation (ex. funéraire)
+- Notifications pour les petites procédures (ex. )
+- Pouvoir redéposer un dossier sans ressaissir des informations (ex. )
 
 Autres :
-Récupérer automatiquement des pjs
-Faciliter la construction du formulaire
-Tests / Prod
+- Récupérer automatiquement des pjs
+- Faciliter la construction du formulaire
+- Tests / Prod
 
-***
-
-### Propositions Philippe
