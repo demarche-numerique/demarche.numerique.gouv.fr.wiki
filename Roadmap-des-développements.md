@@ -1,8 +1,14 @@
-# À finir- Interface Usager (Pierre)
+# À finir
+
+- Interface Usager (Pierre)
 - Nouvelle infra (dont Sentry, Kibana) (Sim, Mat)
 - Conditionnel simple (Fred)
 - Procédures de test (Paul)
-- Amélioration du support (Greg)# À faire- RGS
+- Amélioration du support (Greg)
+
+# À faire
+
+- RGS
 - Généralisation des grosses PJ, chez OVH
 - PJ chiffrées exploration
 - Préparation au routage : Gestion des rôles (fusion Usager, Instructeur, Admin)
