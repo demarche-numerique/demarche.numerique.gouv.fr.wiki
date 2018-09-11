@@ -1,4 +1,18 @@
-A réaliser dans le mois
+# À finir- Interface Usager (Pierre)
+- Nouvelle infra (dont Sentry, Kibana) (Sim, Mat)
+- Conditionnel simple (Fred)
+- Procédures de test (Paul)
+- Amélioration du support (Greg)# À faire- RGS
+- Généralisation des grosses PJ, chez OVH
+- PJ chiffrées exploration
+- Préparation au routage : Gestion des rôles (fusion Usager, Instructeur, Admin)
+- Préparation au routage : quand un usager répond à un mail, ça va dans la messagerie de l’instructeur
+- Préparation au routage : réorganisation de la structure Service - Procedure
+- Champ SIRET (UX, API, export spreadsheet)
+- Dégager l'étape d'identification
+- Améliorations instructeur : PJ dans les avis
+- Un dev à mi-temps pour les petites demandes en fast track (besoin à valider) 
+
 ***
 
 ### Avril
