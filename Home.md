@@ -17,6 +17,7 @@
 - [[Utilisation des issues]]
 - [[Vocabulaire]]
 - [[Typographie]]
+- [[Départ de l'équipe]]
 
 ## Support client
 
