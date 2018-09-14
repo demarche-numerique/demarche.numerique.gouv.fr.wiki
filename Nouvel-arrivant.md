@@ -31,6 +31,7 @@
 - [ ] Se créer un compte [InVision](https://projects.invision.app), et consulter les planches de [Design](https://github.com/betagouv/tps/wiki/Outils#design),
 - [ ] Se créer un compte [Zeplin](https://app.zeplin.io/project.html#pid=58d91c6f824616263cb8b508)
 - [ ] Ajouter la clé SSH aux serveurs
+- [ ] Demander le script `tunnel.sh` à un membre de l'équipe
 - [ ] Lire [le wiki API Entreprise](https://wiki.apientreprise.fr/)
 - [ ] Cloner le projet, faire tourner les tests
 
