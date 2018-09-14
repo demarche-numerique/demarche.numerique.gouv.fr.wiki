@@ -57,8 +57,10 @@
   * [Project](https://github.com/betagouv/tps/projects/1)
   * [Milestones](https://github.com/betagouv/tps/milestones)
   * [Releases](https://github.com/betagouv/tps/releases)
-- [Kibana](https://kibana.apientreprise.fr/)
-- [Sentry](https://sentry.apientreprise.fr/)
+- GitLab : cf. l’URL donnée par `tunnel.sh`
+- Grafana : cf. l’URL donnée par `tunnel.sh`
+- Sentry : cf. l’URL donnée par `tunnel.sh`
+- Kibana : cf. l’URL donnée par `tunnel.sh`
 - [CircleCI](https://circleci.com/gh/betagouv/tps)
 - [Skylight](https://www.skylight.io/app/applications/zAvWTaqO0mu1/)
 - [Mailjet](https://app.mailjet.com/dashboard)
