@@ -7,7 +7,19 @@
 - Les panneaux "Attention" signifient qu'aucune activité n'a été programmée
 - Les panneaux rouges signifient qu'il y a du retard dans la réalisation d'une activité
 
-## Détail du pipe
+## Détail du pipe suspect 
+
+Les suspects sont des organismes qui pourraient utiliser DS mais ne le font pas encore. 
+
+- Potentiels identifiés : Aucun contact encore établi avec l'organisme, qui n'a peut être jamais entendu parlé de nous, ou de facon peut précise.
+- Doc envoyé : le suspect a été contacté par nous et une présentation de DS lui a été envoyé. Ce 1er contact peut être  téléphonique, mais pas que (il a pu avoir lieu pendant un event, un webinaire, une reunion, etc). 
+- Compte Crée : le suspect a crée un compte sur DS. Certains suspects arrivent directement a cette étape. 
+- Cas d'usage non identifié : le prospect n'a pas commencé le recensement auprès des services métiers afin d'identifier des procédures susceptibles d’être dématérialisées avec demarches-simplifiees.fr , ou le resultat est negatif. 
+
+## Détail des pipes  
+
+Les organismes dans ces pipes sont inscrit à DS et ont identifié au moins un cas d'usages. 
+Il exite un pipe par segment cible : Organismes, Admin centrale, etc
 
 - Stock : premier contact établi avec un organisme public intéressé par demarches-simplifiees.fr
 - Recensement : l'organisme public est en phase de recensement auprès des services métiers afin d'identifier des procédures susceptibles d’être dématérialisées avec demarches-simplifiees.fr
