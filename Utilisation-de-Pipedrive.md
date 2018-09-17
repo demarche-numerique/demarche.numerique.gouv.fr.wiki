@@ -42,7 +42,3 @@ Raisons de l'échec a choisir :
 - Doublon avec une autre offre
 
 
-l'organisme est arrivé à la conclusion que demarches-simplifiees.fr n'est pas la solution adaptée ou l'organisme est en attente d'une nouvelle fonctionnalité
-
-
-
