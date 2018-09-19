@@ -30,16 +30,16 @@
 
 1. [ ] J’envoie ma clé ssh à quelqu’un pour qu’il la rajoute à notre infra
 2. [ ] Demander à quelqu’un :
-  *[ ] le script tunnel.sh actuel
+  *[ ] le script tunnel.rb actuel
   *[ ] la config ssh à rajouter ta conf
 3. [ ] Télécharger l'application pour faire du 2FA (demande à un dev)
-4. [ ] Faire un `./tunnel.sh prod up`
-5. [ ] Aller sur le GitLab, cf. l’URL donnée par `tunnel.sh`
+4. [ ] Faire un `./tunnel.rb prod up`
+5. [ ] Aller sur le GitLab, cf. l’URL donnée par `tunnel.rb`
 6. [ ] S’enregistrer, puis mettre ses clés dans le [GitLab](http://localhost:8000/profile/keys)
 7. [ ] Cloner le [repo ansible](http://localhost:8000/root/ansible)
-8. [ ] Supprimer le premier script `tunnel.sh` et n’utiliser que celui du repo ansible fraichement cloné
+8. [ ] Supprimer le premier script `tunnel.rb` et n’utiliser que celui du repo ansible fraichement cloné
 9. [ ] Mettre à jour sa conf ssh selon [les informations du ansible](http://localhost:8000/root/ansible/blob/master/README.md)
-10. [ ] Pour accéder aux différents outils de dev, il faut désormais lancer `./tunnel.sh prod up`
+10. [ ] Pour accéder aux différents outils de dev, il faut désormais lancer `./tunnel.rb prod up`
 
 - [ ] Se créer un compte [CircleCI](https://circleci.com/gh/betagouv/tps), et demander sur Slack le rattachement à l'équipe "beta.gouv.fr",
 - [ ] Se créer un compte [Sentry](https://sentry.apientreprise.fr), et demander sur Slack le rattachement à l'équipe "API Entreprise",
