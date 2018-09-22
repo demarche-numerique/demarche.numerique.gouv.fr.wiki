@@ -26,10 +26,10 @@
   * `engagement` : issue pour laquelle on s'est engagé pour une date précise
   * `feature` : nouvelle fonctionnalité
   * `idea`
-  * `legal`
+  * `legal` : obligation légale
   * `nouvelle-ui`
   * `ops`
-  * `quick-win`
+  * `quick-win` : se fait rapidement
   * `retour-utilisateur`
   * `sentry` : issue pour laquelle on a une issue correspondante dans Sentry
   * `sugar`
