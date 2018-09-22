@@ -19,6 +19,7 @@
 - Renseigner les labels qui s'appliquent à l'issue
   * `a-communiquer` : lorsqu'il faut avertir des utilisateurs qui avaient demandé la fonctionnalité / modification
   * `breaking-change` : changement brutal (interface, modèle de données ou autre) qui impact la compréhension que les utilisateurs ont de l'outil et sur lequel on doit communiquer
+  * `API` : concerne notre API
   * `bug`
   * `cleaning` : ménage interne de l'application ou du design
   * `critique` : problème prioritaire impactant la prod à traiter d'urgence
