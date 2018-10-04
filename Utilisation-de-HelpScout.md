@@ -24,8 +24,6 @@
 
 - Il est possible de créer et utiliser des réponses enregistrées, plus d'infos sur [le site d’aide](http://docs.helpscout.net/article/18-saved-replies)
 
-- On ne répond aux mails "Demande de démo Téléprocédures Simplifiées" que si l'expediteur a une adresse administrative (sinon on ferme)
-
 - Lorsqu'une demande entraine la création d'une issue ou correspond à une issue déjà existante, noter dans l'issue la référence en ticket pour pouvoir la confirmer une fois l'issue fermée. Cf. [[Utilisation des issues]].
 
 - Lorsqu'un problème revient plusieurs fois :
@@ -37,7 +35,16 @@
   * si c'est un vrai spam -> on le supprime
   * si c'est une erreur (Demande de demo demarches-simplifiees.fr mais mail vide...) -> on le ferme
 
+## Cas courants
+
+- SIRET qui ne fonctionne pas -> réponse enregistrée "Problème SIRET"
+- Demande sur un dossier déposé -> réponse enregistrée "Mauvais interlocuteur"
+- Pas de réponse de l'administration dans la messagerie :
+  * si il y a un service pour la démarche, donner son email et son numéro de téléphone
+  * sinon forwarder l'email à l'administrateur de la démarche en lui demandant de bien vouloir répondre à l'usager, et notifier l'usager qu'on a forwardé son email
+
 ## Tagguer les tickets pour en extraire des metrics
+
 - **dev** : le ticket doit être traité par un dev a priori, ça ressembre à un un bug technique (cela permet d'identifier le bon support)
 - **MI** : lorsqu'on met la réponse automatique "Mauvais interlocuteur" => permet d'identifier le mauvais support)
 - **permis** pour tous les tickets sur ce sujet (neph, candidat libre, labellisation d'auto-école)
