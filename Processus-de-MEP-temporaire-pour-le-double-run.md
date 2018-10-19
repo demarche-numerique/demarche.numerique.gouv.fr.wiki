@@ -12,3 +12,7 @@
   * ouvrir un tunnel sur l'env de prod
   * http://localhost:9000/root/deploy/-/jobs
   * lancer un job (un triangle à droite des lignes)
+
+# Gestion du loadbalancer
+
+plus d'info la http://localhost:9000/root/ansible/wikis/loadbalancer
