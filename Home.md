@@ -1,6 +1,6 @@
 # Bureaux
 
-À Ségur, salles `2.371`, `2.375` et `2.379`.
+Pas de bureaux pour le moment.
 
 # Réunions
 
