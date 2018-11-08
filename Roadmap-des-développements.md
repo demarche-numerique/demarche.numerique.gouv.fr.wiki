@@ -4,6 +4,7 @@
 - Migration des PJ chez OVH (Fred)
 - Procédures de test (Paul)
 - Champs répétables (Paul)
+- Glyphosate (Greg)
 - Dev à mi-temps pour les petites demandes en fast track (rôle tournant)
   - Suppression des PJ https://github.com/betagouv/tps/issues/598 (Sim)
 - Amélioration du flow utilisateur (connexion, emails, etc) (Pierre)
