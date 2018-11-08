@@ -1,85 +1,32 @@
-# À finir
+# En cours
 
-- Interface Usager (Pierre)
-- Nouvelle infra (dont Sentry, Kibana) (Sim, Mat)
-- Conditionnel simple (Fred)
+- RGS (Mat / Sim)
+- Migration des PJ chez OVH (Fred)
 - Procédures de test (Paul)
-- Amélioration du support (Greg)
+- Champs répétables (Paul)
+- Dev à mi-temps pour les petites demandes en fast track (rôle tournant)
+  - Suppression des PJ https://github.com/betagouv/tps/issues/598 (Sim)
+- Amélioration du flow utilisateur (Pierre)
 
-# À faire
+# Priorisé
 
-- RGS
-- Généralisation des grosses PJ, chez OVH
-- PJ chiffrées exploration
+## Engagements
+- Amélioration du message d'invitation pour avis https://github.com/betagouv/tps/issues/2929
+- Bloquer la modification d’un avis externe une fois que le dossier est traité https://github.com/betagouv/tps/issues/2814
+- Exposer les Avis dans l'API https://github.com/betagouv/tps/issues/446
+- Exporter les Avis dans les XlSX, ODT https://github.com/betagouv/tps/issues/447
+
+## Features
+- Refonte page de garde des démarches (Pierre)
 - Préparation au routage : Gestion des rôles (fusion Usager, Instructeur, Admin)
-- Préparation au routage : quand un usager répond à un mail, ça va dans la messagerie de l’instructeur
-- Préparation au routage : réorganisation de la structure Service - Procedure
-- Champ SIRET (UX, API, export spreadsheet)
-- Dégager l'étape d'identification
-- Améliorations instructeur : PJ dans les avis
-- Un dev à mi-temps pour les petites demandes en fast track (besoin à valider) 
-
-***
-
-### Avril
-- RGS
-- Nouvelle infra
-
-### Mai
-- RGPD
-- Bibliothèque des procédures pour les administrateurs
-
-### Juin
-- Listes conditionnelles (université de Nantes)
-- Silence vaut acceptation/refus (université de Nantes)
-
-### Juillet
-- Interface usager 
-- RGAA
-
-### Novembre 
-- Conditionnel +
-- Blocs répétables
-
-### Décembre
-- Tableaux
-
-
-
-***
-
-### Draft
-- Interface Usager (Pierre)
-- Nouvelle infra (Sim, Mat)
-- Conditionnel simple (Fred)
-- Procédures de test (Paul)
-- Amélioration du support (Greg)
+- Préparation au routage : quand un usager répond à un mail, ça va dans la messagerie de l’instructeur https://github.com/betagouv/tps/issues/1783 (Pierre)
 - Routage
-- RGS
-- PJ chez OVH
-- PJ chiffrées
-- Champ SIRET
-- Conditionnel +
-- Tableaux
-- Blocs répétables
-- Champs typés (pour éviter d'avoir du texte dans les champs nombre par exemple)
+- PJ chiffrées exploration
+- Champs Api Particulier (Raphaël)
 
-***
-
-### Remontées bizdev
-
-Majeurs:
-- Routage (médailles Rhônes, DREAL, armée, DGFIP... = X00 000 dossiers)
-- Niveau supplémentaire de conditionnel (VAE, versailles, conseils départementaux...)
-- Faire appel à des référentiels externes (importation de métal, ports... ex. liste mie à jour par l'UE)
-
-Mineurs:
-- Mise en page de l'attestation (ex. funéraire)
-- Notifications pour les petites procédures (ex. )
-- Pouvoir redéposer un dossier sans ressaissir des informations (ex. )
-
-Autres :
-- Récupérer automatiquement des pjs
-- Faciliter la construction du formulaire
-- Tests / Prod
+## Couicouines bizdevs
+- Ne plus afficher côté usager les exercices de l’entreprises (info remontée par le numéro SIRET). https://github.com/betagouv/tps/issues/2738
+- Pouvoir cacher le nom de l’instructeur dans la messagerie interne https://github.com/betagouv/tps/issues/2739
+- Pouvoir mettre des PJ dans les avis externes https://github.com/betagouv/tps/issues/306 
+- Pouvoir joindre une PJ au moment de l’acceptation afin qu’elle apparaissent dans l’email d’acceptation https://github.com/betagouv/tps/issues/2631
 
