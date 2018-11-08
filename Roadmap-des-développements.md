@@ -6,7 +6,7 @@
 - Champs répétables (Paul)
 - Dev à mi-temps pour les petites demandes en fast track (rôle tournant)
   - Suppression des PJ https://github.com/betagouv/tps/issues/598 (Sim)
-- Amélioration du flow utilisateur (Pierre)
+- Amélioration du flow utilisateur (connexion, emails, etc) (Pierre)
 
 # Priorisé
 
