@@ -57,10 +57,10 @@
   * [Project](https://github.com/betagouv/tps/projects/1)
   * [Milestones](https://github.com/betagouv/tps/milestones)
   * [Releases](https://github.com/betagouv/tps/releases)
-- GitLab : cf. l’URL donnée par `ds-cli/ds tunnel up`
-- Grafana : cf. l’URL donnée par `ds-cli/ds tunnel up`
-- Sentry : cf. l’URL donnée par `ds-cli/ds tunnel up`
-- Kibana : cf. l’URL donnée par `ds-cli/ds tunnel up`
+- GitLab : cf. l’URL donnée par `ds tunnel up`
+- Grafana : cf. l’URL donnée par `ds tunnel up`
+- Sentry : cf. l’URL donnée par `ds tunnel up`
+- Kibana : cf. l’URL donnée par `ds tunnel up`
 - [CircleCI](https://circleci.com/gh/betagouv/tps)
 - [Skylight](https://www.skylight.io/app/applications/zAvWTaqO0mu1/)
 - [Mailjet](https://app.mailjet.com/dashboard)
@@ -85,5 +85,6 @@
 - [Zeplin](https://app.zeplin.io/project.html#pid=58d91c6f824616263cb8b508)
 - [Fichiers sources dans le Google Drive](https://drive.google.com/drive/u/0/folders/0BxZdUM0LDwfZSlF6cU1DaTZpdDA), créés avec [Sketch](https://sketchapp.com/)
 
-## Statistiques 
+## Statistiques
+
 - [Matomo](https://matomo.org/)
