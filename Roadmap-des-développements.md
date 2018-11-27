@@ -24,6 +24,7 @@
 - Préparation au routage : Gestion des rôles (fusion Usager, Instructeur, Admin)
 - Préparation au routage : quand un usager répond à un mail, ça va dans la messagerie de l’instructeur https://github.com/betagouv/tps/issues/1783 (Pierre)
 - Routage
+- ETQ Usager je veux supprimer un dossier en construction #2687
 - PJ chiffrées exploration
 - Champs Api Particulier (Raphaël)
 
