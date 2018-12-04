@@ -1,0 +1,9 @@
+Cette page rassemble les projets externes qui s'intègrent à demarches-simplifiees.fr.
+
+**Ces projets ne sont pas développés par demarches-simplifiees.fr**, et sont sous la responsabilité de leurs auteurs respectifs.
+
+## ds-collector
+
+Fournit un webhook pour la mise à jour des dossiers, et affiche diverses statistiques sur le traitement.
+
+https://github.com/SocialGouv/ds-collector
