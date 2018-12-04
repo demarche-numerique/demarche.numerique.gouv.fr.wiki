@@ -67,3 +67,4 @@ Pas de bureaux pour le moment.
 # Connaissances
 
 - [[Solutions similaires]]
+- [[Intégrations externes]] : outils développés par d'autres personnes s'intégrant avec demarches-simplifiees.fr
