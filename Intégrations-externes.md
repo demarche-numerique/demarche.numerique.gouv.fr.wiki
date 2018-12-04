@@ -8,5 +8,7 @@ _Si vous souhaitez rajouter votre projet à cette page, [contactez-nous](https:/
 
 Fournit un webhook pour la mise à jour des dossiers, et affiche diverses statistiques sur le traitement.
 
+![](https://raw.githubusercontent.com/SocialGouv/ds-collector/master/ds-collector.png)
+
 - Démonstration : https://wif-dashboard.num.social.gouv.fr/national
 - Code source : https://github.com/SocialGouv/ds-collector
