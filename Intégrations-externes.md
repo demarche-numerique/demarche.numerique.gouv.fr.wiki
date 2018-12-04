@@ -6,4 +6,5 @@ Cette page rassemble les projets externes qui s'intègrent à demarches-simplifi
 
 Fournit un webhook pour la mise à jour des dossiers, et affiche diverses statistiques sur le traitement.
 
-https://github.com/SocialGouv/ds-collector
+- Démonstration : https://wif-dashboard.num.social.gouv.fr/national
+- Code source : https://github.com/SocialGouv/ds-collector
