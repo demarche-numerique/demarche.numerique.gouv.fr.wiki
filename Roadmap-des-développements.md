@@ -13,7 +13,7 @@
 
 ## Engagements 🕐
 - 22/11/2018
-  - Amélioration du message d'invitation pour avis https://github.com/betagouv/tps/issues/2929
+  - ~Amélioration du message d'invitation pour avis https://github.com/betagouv/tps/issues/2929~
   - Bloquer la modification d’un avis externe une fois que le dossier est traité https://github.com/betagouv/tps/issues/2814
 - 15/12/2018
   - Exposer les Avis dans l'API https://github.com/betagouv/tps/issues/446
