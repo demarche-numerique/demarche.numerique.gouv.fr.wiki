@@ -2,7 +2,7 @@
 
 `demarches-simplifiees.fr`
 
-## Roles / profils / comptes
+## Rôles / profils / comptes
 
 - **Super administrateur**
   * Peut créer des comptes *administrateurs*
@@ -47,4 +47,4 @@
 
 ## Types de champs (à faire)
 
-## Etats d'un dossier (à faire)
+## États d'un dossier (à faire)
