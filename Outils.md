@@ -87,4 +87,4 @@
 
 ## Statistiques
 
-- [Matomo](https://matomo.org/)
+- [stats.data.gouv.fr](https://stats.data.gouv.fr/index.php?idSite=73) (demander un accès sur Slack)
