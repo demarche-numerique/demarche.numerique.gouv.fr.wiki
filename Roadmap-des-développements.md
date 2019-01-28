@@ -1,6 +1,7 @@
 # Planning des développements en cours
 
-- [Planche Trello](https://trello.com/b/PIPOFgTX/dev-demarches-simplifieesfr)
+- [Backlog](https://docs.google.com/spreadsheets/d/1HEXP8X6eepfIGTmcFqVb5SfQE3llfIzYw4qWUSAj7t0/edit?usp=sharing) (non-priorisé)
+- [Planning de sprints](https://trello.com/b/PIPOFgTX/dev-demarches-simplifieesfr) (priorisé)
 
 # En cours
 
