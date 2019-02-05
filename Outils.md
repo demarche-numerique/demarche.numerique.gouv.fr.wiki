@@ -20,9 +20,9 @@
 
 ## Communication externe
 
-- [Mailjet](https://app.mailjet.com/dashboard)
+- [Mailjet](https://app.mailjet.com/dashboard), pour les email transactionnels
 - [Twitter](https://twitter.com/demarches_simpl)
-- [Sendinblue](https://sendinblue.com)
+- [Sendinblue](https://sendinblue.com), pour les newsletters et le marketing automation
 
 ## Support client
 
