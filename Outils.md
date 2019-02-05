@@ -75,7 +75,7 @@
 - Pour les démos :
      - [appear.in](https://appear.in/), service de visio souvent bloqué dans les administrations
      - [screenleap.com](https://www.screenleap.com/), service de partage d'écran limité à 30 mn en version gratuite
-- [Appointlet (prise de RDV)](https://admin.appointlet.com/)
+- [Calendly (prise de RDV)](https://calendly.com/)
 
 ## Design
 
