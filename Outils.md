@@ -22,6 +22,7 @@
 
 - [Mailjet](https://app.mailjet.com/dashboard)
 - [Twitter](https://twitter.com/demarches_simpl)
+- [Sendinblue](https://sendinblue.com)
 
 ## Support client
 
