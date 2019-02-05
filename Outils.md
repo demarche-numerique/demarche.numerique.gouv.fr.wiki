@@ -49,7 +49,7 @@
 # Produit
 
 - [Framindmap](https://framindmap.org/c/maps/519070/public)
-- [Surveygizmo](https://surveygizmo.com)
+- [Surveygizmo](https://surveygizmo.com), outil de sondage et enquête client
 
 ## Développement
 
@@ -91,4 +91,4 @@
 
 - [stats.data.gouv.fr](https://stats.data.gouv.fr/index.php?idSite=73) (demander un accès sur Slack)
 - [Metabase](https://metabase.com)(demander un accès sur Slack)
-- [Linkody](https://www.linkody.com/) (demander un accès sur Slack)
+- [Linkody](https://www.linkody.com/) (demander un accès sur Slack), outil de tracking de backlinks
