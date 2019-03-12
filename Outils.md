@@ -31,10 +31,6 @@
 - [Ringover](https://www.ringover.com/fr/)
   * [[Utilisation de Ringover]]
 
-## Uptime
-
-- [updown.io](https://updown.io/liwx)
-
 ## Documentation
 
 - [GitBook](https://doc.demarches-simplifiees.fr)
@@ -45,6 +41,10 @@
 
 - [HelpScout (Docs : FAQ demarches-simplifiees.fr)](https://secure.helpscout.net/docs/59eda64b0428630253621180/)
   * Rendu : https://faq.demarches-simplifiees.fr
+
+## Uptime
+
+- [updown.io](https://updown.io/liwx)
 
 # Produit
 
