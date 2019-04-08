@@ -30,8 +30,8 @@
 
 1. [ ] J’envoie ma clé ssh à quelqu’un pour qu’il la rajoute à notre infra
 2. [ ] Demander à quelqu’un :
-  *[ ] le script tunnel.rb actuel
-  *[ ] la config ssh à rajouter ta conf
+   * [ ] le script tunnel.rb actuel
+   * [ ] la config ssh à rajouter ta conf
 3. [ ] Télécharger l'application pour faire du 2FA (demande à un dev)
 4. [ ] Faire un `./tunnel.rb prod up`
 5. [ ] Aller sur le GitLab, cf. l’URL donnée par `tunnel.rb`
@@ -58,4 +58,4 @@
 
 # Équipe
 
-- [ ] Prévenir Matthias si l'arrivant sera géré par Octo
+- [ ] Prévenir Diariata si l'arrivant sera géré par Octo
