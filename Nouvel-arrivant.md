@@ -17,9 +17,9 @@
 - [ ] Se créer un compte [GitHub](https://github.com/)
 - [ ] Créer un compte sur notre Manager
 - [ ] S'ajouter à [l'équipe demarches-simplifiees.fr du GitHub betagouv](https://github.com/orgs/betagouv/teams/demarches-simplifiees-fr)
-- [ ] Se créer un compte [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
-- [ ] Se faire inviter à [l’équipe @demarches-simplifiees sur Gitbook](https://app.gitbook.com/@demarches-simplifiees)
-- [ ] Ajouter l'adresse email à la ML equipe
+- [ ] Se faire inviter sur [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
+- [ ] Se faire inviter à [l’équipe @demarches-simplifiees sur Gitbook](https://app.gitbook.com/@demarches-simplifiees)
+- [ ] Ajouter l’adresse email à la ML equipe
 
 ### Développeur
 
@@ -29,6 +29,7 @@
 #### Accès aux machines et aux outils de dev
 
 1. [ ] J’envoie ma clé ssh à quelqu’un pour qu’il la rajoute à notre infra
+   * 
 2. [ ] Demander à quelqu’un :
    * [ ] le script tunnel.rb actuel
    * [ ] la config ssh à rajouter ta conf
@@ -42,12 +43,10 @@
 10. [ ] Pour accéder aux différents outils de dev, il faut désormais lancer `./tunnel.rb prod up`
 
 - [ ] Se créer un compte [CircleCI](https://circleci.com/gh/betagouv/tps), et demander sur Slack le rattachement à l'équipe "beta.gouv.fr",
-- [ ] Se créer un compte [Sentry](https://sentry.apientreprise.fr), et demander sur Slack le rattachement à l'équipe "API Entreprise",
+- [ ] Se faire inviter sur [Sentry](https://sentry.io/organizations/demarches-simplifiees/projects/),
 - [ ] Se créer un compte [Skylight](https://www.skylight.io/app/applications/zAvWTaqO0mu1/)
 - [ ] Se créer un compte [InVision](https://projects.invision.app), et consulter les planches de [Design](https://github.com/betagouv/tps/wiki/Outils#design),
 - [ ] Se créer un compte [Zeplin](https://app.zeplin.io/project.html#pid=58d91c6f824616263cb8b508)
-- [ ] Ajouter la clé SSH aux serveurs
-- [ ] Lire [le wiki API Entreprise](https://wiki.apientreprise.fr/)
 - [ ] Cloner le projet, faire tourner les tests
 
 ### Business developer
