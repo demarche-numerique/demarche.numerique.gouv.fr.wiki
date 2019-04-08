@@ -34,8 +34,8 @@
    * [ ] le script tunnel.rb actuel
    * [ ] la config ssh à rajouter ta conf
 3. [ ] Télécharger l'application pour faire du 2FA (demande à un dev)
-4. [ ] Faire un `./tunnel.rb prod up`
-5. [ ] Aller sur le GitLab, cf. l’URL donnée par `tunnel.rb`
+4. [ ] Faire un `./ds tunnel up --env=prod`
+5. [ ] Aller sur le GitLab, cf. l’URL donnée par `./ds tunnel up`
 6. [ ] S’enregistrer, puis mettre ses clés dans le [GitLab](http://localhost:8000/profile/keys)
 7. [ ] Cloner le [repo ansible](http://localhost:8000/root/ansible)
 8. [ ] Supprimer le premier script `tunnel.rb` et n’utiliser que celui du repo ansible fraichement cloné
