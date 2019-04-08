@@ -3,9 +3,8 @@
 ## Avant l’arrivée
 
 - [ ] Lire [le wiki de beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr/wiki)
-- [ ] Lire [le wiki de demarches-simplifiees.fr](https://github.com/betagouv/tps/wiki)
-- [ ] Regarder [les vidéos de démonstration de demarches-simplifiees.fr](https://vimeo.com/demarchessimplifiees)
-- [ ] Lire [la documentation de demarches-simplifiees.fr](https://demarches-simplifiees.gitbook.io/demarches-simplifiees/)
+- [ ] Lire [le wiki de demarches-simplifiees.fr](https://github.com/betagouv/demarches-simplifiees.fr/wiki)
+- [ ] Lire [la documentation de demarches-simplifiees.fr](https://doc.demarches-simplifiees.fr)
 
 ## À l’arrivée
 
