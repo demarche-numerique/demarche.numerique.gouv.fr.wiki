@@ -12,13 +12,13 @@
 - [ ] Rejoindre nos [canaux Slack](https://github.com/betagouv/tps/wiki/Outils#communication-interne)
 - [ ] Donner l’accès au [Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
 - [ ] Donner le mot de passe du Keepass, qui donne les accès à :
-  * GitBook
   * Aircall
   * etc
 - [ ] Se créer un compte [GitHub](https://github.com/)
 - [ ] Créer un compte sur notre Manager
 - [ ] S'ajouter à [l'équipe demarches-simplifiees.fr du GitHub betagouv](https://github.com/orgs/betagouv/teams/demarches-simplifiees-fr)
 - [ ] Se créer un compte [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
+- [ ] Se faire inviter à [l’équipe @demarches-simplifiees sur Gitbook](https://app.gitbook.com/@demarches-simplifiees)
 - [ ] Ajouter l'adresse email à la ML equipe
 
 ### Développeur
