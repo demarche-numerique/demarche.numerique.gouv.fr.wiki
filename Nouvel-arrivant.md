@@ -52,7 +52,7 @@
 
 - [ ] Ajouter l'adresse email à la ML bizdev
 - [ ] Se créer un compte [Pipedrive](https://app.pipedrive.com)
-- [ ] Se créer un compte [Aircall](https://aircall.io/)
+- [ ] Se créer un compte [Ringover](https://ringover.me/)
 
 # Équipe
 
