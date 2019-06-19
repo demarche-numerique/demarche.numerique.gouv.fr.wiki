@@ -47,4 +47,6 @@
 
 - **dev** : le ticket doit être traité par un dev a priori, ça ressembre à un un bug technique (cela permet d'identifier le bon support)
 - **MI** : lorsqu'on met la réponse automatique "Mauvais interlocuteur" => permet d'identifier le mauvais support)
-- **permis** pour tous les tickets sur ce sujet (neph, candidat libre, labellisation d'auto-école)
+- **permis**: pour tous les tickets sur ce sujet (neph, candidat libre, labellisation d'auto-école)
+- **CAF** : pour tous les problèmes liés à la CAF (notamment déclaration CMG)
+- **lien démarche** : pour les usagers qui ne trouvent pas le lien de leur demarche
