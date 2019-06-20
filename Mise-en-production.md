@@ -1,12 +1,27 @@
+## Avant de mettre en prod
+
 - Demander aux devs s’ils sont OK pour la MEP
-- Lancer `ds-cli deploy --env=prod` sur son poste, puis :
-	- Créer une Pull request de `dev` dans `master` (ou laisser `ds-cli` le faire automatiquement)
-	- Dans Github :
-		- Modifier le titre de la PR pour avoir un format `AAAA-MM-JJ-XX` (où `XX` est le numéro de la release du jour en question) ;
-		- Éditer et nettoyer les notes de version en modifiant la description de la PR ;
-		- Une fois que les tests passent, merger la PR dans `master`.
-	- Signaler à `ds-cli` que la PR est mergée, et confirmer le lancement du déploiement
-	- Créer [une nouvelle release sur GitHub](https://github.com/betagouv/tps/releases/new) et y inclure les notes de version (ou laisser `ds-cli` créer la release automatiquement)
+
+## Mettre en prod avec `ds-cli`
+
+Lancer  sur son poste :
+
+```shell
+./ds-cli deploy --env=prod
+```
+
+Puis :
+
+- Créer une Pull request de `dev` dans `master` (ou laisser `ds-cli` le faire automatiquement)
+- Dans Github :
+	- Modifier le titre de la PR pour avoir un format `AAAA-MM-JJ-XX` (où `XX` est le numéro de la release du jour en question) ;
+	- Éditer et nettoyer les notes de version en modifiant la description de la PR ;
+	- Une fois que les tests passent, merger la PR dans `master`.
+- Signaler à `ds-cli` que la PR est mergée, et confirmer le lancement du déploiement
+- Créer [une nouvelle release sur GitHub](https://github.com/betagouv/tps/releases/new) et y inclure les notes de version (ou laisser `ds-cli` créer la release automatiquement)
+
+## Après la mise en prod
+
 - Si la release contient des nouveautés importantes, poster un [message de succès](https://github.com/betagouv/beta.gouv.fr/wiki/Slack#--succ%C3%A8s-) sur [`#startup-ds`](https://startups-detat.slack.com/messages/startup-ds) une avec le lien vers la release
 - Faire le ménage dans le [projet](https://github.com/betagouv/tps/projects/1) :
   * Déplacer dans la colonne “À communiquer” les issues avec le label `a-communiquer`
