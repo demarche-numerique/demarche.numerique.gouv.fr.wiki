@@ -18,4 +18,8 @@ Pipedrive : outil de gestion client
 
 Slack : outil de travail collaboratif
 
+Gitbook : une plateforme de documentation
+
+Github : un service d'hebergement de code collaboratif
+
 
