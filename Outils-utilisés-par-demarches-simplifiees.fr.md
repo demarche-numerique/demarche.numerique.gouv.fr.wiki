@@ -1,8 +1,8 @@
 Afin de réaliser au mieux sa mission, l'équipe demarches-simplifiees.fr utilise différents services. Comme prévu dans nos CGU, vous trouverez ci dessous l'ensemble des outils que nous utilisons.
 
-Mailjet : outil de mailing que nous utilisons pour tous nos mails transcationnels du type mail d'activation du compte ou accusé de réception d'un dossier
+Mailjet : outil de mailing que nous utilisons pour tous nos mails transcationnels du type mail d'activation du compte ou accusé de réception d'un dossier.
 
-Sendinblue : outil de mailing que nous utilisons pour tous nos mails communicationnels du type newsletter, invitations à des événements
+Sendinblue : outil de mailing que nous utilisons pour tous nos mails communicationnels du type newsletter ou invitations à des événements.
 
 Helpscout : outil de support client que nous utilisons pour répondre aux mails des usagers et des instructeurs quand ils écrivent à contact@demarches-simplifiees.fr ou quand ils remplissent le formulaire de contact.
 
