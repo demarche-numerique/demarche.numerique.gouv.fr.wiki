@@ -64,7 +64,7 @@
 - Sentry : cf. l’URL donnée par `ds tunnel up`
 - Kibana : cf. l’URL donnée par `ds tunnel up`
 - [CircleCI](https://circleci.com/gh/betagouv/tps)
-- [Skylight](https://www.skylight.io/app/applications/zAvWTaqO0mu1/)
+- [Skylight](https://www.skylight.io/app/applications/zAvWTaqO0mu1/) (performances en temps-réel)
 - [Mailjet](https://app.mailjet.com/dashboard)
 - [AccessLint](https://www.accesslint.com/)
 
