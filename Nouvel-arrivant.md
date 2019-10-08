@@ -19,11 +19,11 @@
 - [ ] S'ajouter à [l'équipe demarches-simplifiees.fr du GitHub betagouv](https://github.com/orgs/betagouv/teams/demarches-simplifiees-fr)
 - [ ] Se faire inviter sur [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
 - [ ] Se faire inviter à [l’équipe @demarches-simplifiees sur Gitbook](https://app.gitbook.com/@demarches-simplifiees)
-- [ ] Ajouter l’adresse email à la ML equipe
+- [ ] Ajouter l’adresse email à la [mailing-list](Mailing Lists) equipe
 
 ### Développeur
 
-- [ ] Ajouter l'adresse email à la ML tech
+- [ ] Ajouter l'adresse email à la [mailing-list](Mailing Lists) tech
 - [ ] Encrypter son disque dur
 
 #### Accès aux machines et aux outils de dev
@@ -50,7 +50,7 @@
 
 ### Business developer
 
-- [ ] Ajouter l'adresse email à la ML bizdev
+- [ ] Ajouter l'adresse email à la [mailing-list](Mailing Lists) bizdev
 - [ ] Se créer un compte [Pipedrive](https://app.pipedrive.com)
 - [ ] Se créer un compte [Ringover](https://ringover.me/)
 
