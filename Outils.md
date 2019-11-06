@@ -18,6 +18,10 @@
   * [Bizdev](https://startups-detat.slack.com/messages/C9T0PJEEP/)
   * [UX](https://startups-detat.slack.com/messages/C4DGXD5GF/)
 
+- Discussion à plusieurs en remote
+  * [Visio - zoom](https://zoom.us/j/872587297)
+  * [Conf call via téléphone - ovh](https://www.ovh.com/cgi-bin/telephony/webconf.pl)
+
 ## Communication externe
 
 - [Mailjet](https://app.mailjet.com/dashboard), pour les email transactionnels
