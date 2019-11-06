@@ -27,6 +27,7 @@
 - [Mailjet](https://app.mailjet.com/dashboard), pour les email transactionnels
 - [Twitter](https://twitter.com/demarches_simpl)
 - [Sendinblue](https://sendinblue.com), pour les newsletters et le marketing automation
+- [Livestorm](https://livestorm.co/), outil pour organiser des webinaires
 
 ## Support client
 
@@ -34,6 +35,8 @@
   * [[Utilisation de HelpScout]]
 - [Ringover](https://www.ringover.com/fr/)
   * [[Utilisation de Ringover]]
+- [Crisp](https://crisp.chat/fr/)
+  
 
 ## Documentation
 
