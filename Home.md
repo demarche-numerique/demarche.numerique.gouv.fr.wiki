@@ -1,6 +1,6 @@
 # Bureaux
 
-Les bureaux de l'équipe "demarches.simplifiees.fr" sont situés 20 avenue de Ségur, au 6 ème étage 
+Les bureaux de l'équipe "demarches.simplifiees.fr" sont situés 20 avenue de Ségur, au 6ème étage 
 
 # Réunions
 
