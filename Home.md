@@ -34,6 +34,7 @@ Les bureaux de l'équipe "demarches.simplifiees.fr" sont situés 20 avenue de S�
 
 ## Vente et croissance
 
+- [Outils pour les emails](Emails) : transactionnels, newsletters, etc.
 - [[Outils pour la croissance]]
 - [[Utilisation de Pipedrive]]
 
