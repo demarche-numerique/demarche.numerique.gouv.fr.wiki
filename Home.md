@@ -32,8 +32,9 @@ Les bureaux de l'équipe "demarches.simplifiees.fr" sont situés 20 avenue de S�
 - [[Ordre des données d'un dossier]]
 - [[Utilisation des issues]]
 
-## Vente
+## Vente et croissance
 
+- [[Outils pour la croissance]]
 - [[Utilisation de Pipedrive]]
 
 ## Documentation
