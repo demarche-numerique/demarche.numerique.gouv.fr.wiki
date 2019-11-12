@@ -1,13 +1,12 @@
 ## Organisation
 
+- [Basecamp](https://3.basecamp.com/4303663/projects/14021822)
 - [Wiki GitHub](https://github.com/betagouv/tps/wiki)
-- [Wiki API Entreprise](https://wiki.apientreprise.fr/)
-- [Dossier Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
-- [Trello](https://trello.com/demarchessimplifieesfr)
+- [Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
 
 ## Gestion des mots de passe
 
-- KeePass
+- KeePassX
 
 ## Communication interne
 
@@ -22,21 +21,21 @@
   * [Visio - zoom](https://zoom.us/j/872587297)
   * [Conf call via téléphone - ovh](https://www.ovh.com/cgi-bin/telephony/webconf.pl)
 
+- [Trello](https://trello.com/demarchessimplifieesfr)
+
 ## Communication externe
 
-- [Mailjet](https://app.mailjet.com/dashboard), pour les email transactionnels
+- [Outils pour les emails](Emails) : transactionnels, newsletters, etc.
 - [Twitter](https://twitter.com/demarches_simpl)
-- [Sendinblue](https://sendinblue.com), pour les newsletters et le marketing automation
 - [Livestorm](https://livestorm.co/), outil pour organiser des webinaires
 
 ## Support client
 
-- [HelpScout (Mailbox)](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
-  * [[Utilisation de HelpScout]]
+- [HelpScout (mailbox entrante)](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
+	- [[Utilisation de HelpScout]]
+- [Crisp](https://crisp.chat/fr/)
 - [Ringover](https://www.ringover.com/fr/)
   * [[Utilisation de Ringover]]
-- [Crisp](https://crisp.chat/fr/)
-  
 
 ## Documentation
 
@@ -96,9 +95,11 @@
 
 ## Statistiques
 
-- [stats.data.gouv.fr](https://stats.data.gouv.fr/index.php?idSite=73) (demander un accès sur Slack)
-- [Metabase](https://metabase.com)(demander un accès sur Slack)
+- [Matomo](https://stats.data.gouv.fr/index.php?idSite=73) (demander un accès sur Slack)
+- [Metabase](https://metabase.com) (demander un accès sur Slack)
 - [Linkody](https://www.linkody.com/) (demander un accès sur Slack), outil de tracking de backlinks
 
-## Growth
+## Croissance
+
+- [Outils pour la croissance](Croissance)
 - [Zapier](https://zapier.com), automatisation
