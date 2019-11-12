@@ -62,11 +62,6 @@ Les bureaux de l'équipe "demarches.simplifiees.fr" sont situés 20 avenue de S�
 
 - [[Atelier de formation]]
 
-# Événements
-
-- [[Open Lab du 26 janvier]]
-- [[Boostcamp 15 mai 2017]]
-
 # Connaissances
 
 - [[Solutions similaires]]
