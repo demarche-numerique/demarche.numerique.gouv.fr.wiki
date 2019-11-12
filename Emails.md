@@ -16,8 +16,8 @@ _# TODO_
 
 https://sendinblue.com
 
-_# TODO_
-
+ - Envoyer une newsletter : 
+ - Ajouter des contact : https://www.youtube.com/watch?v=eMs_qYnBcPI&feature=youtu.be
 ## Outils pour vérifier la délivrabilité
 
 _# TODO_
