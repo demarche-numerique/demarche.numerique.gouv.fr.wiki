@@ -10,6 +10,8 @@ Dans ce message on compte : le message de bienvenu avec différent lien pour aid
 
 Certains emails peuvent aussi servir a connaitre le taux de satisfaction des administrateurs actifs après 3 mois d'utilisation de DS
 
+Voir la vidéo : https://youtu.be/q1UZMLCrODo
+
 ## Matomo
 
 Matomo permet de connaitre précisément le nombre, la qualité et la provenance des visites des utilisateurs sur notre site. 
