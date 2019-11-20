@@ -20,7 +20,7 @@ Comment son configurer nos emails automatique, comment les changer ou en ajouter
 
 https://sendinblue.com
 
- - Envoyer une newsletter : 
+ - Envoyer une newsletter : https://youtu.be/pj_CwHvDbm0
  - Ajouter des contact : https://www.youtube.com/watch?v=eMs_qYnBcPI&feature=youtu.be
 ## Outils pour vérifier la délivrabilité
 
