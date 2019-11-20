@@ -12,9 +12,17 @@ Certains emails peuvent aussi servir a connaitre le taux de satisfaction des adm
 
 ## Matomo
 
-Matomo permet de 
+Matomo permet de connaitre précisément le nombre, la qualité et la provenance des visites des utilisateurs sur notre site. 
+
+- Le nombre : permets de savoir si on est passé au journal de 20h :D 
+- La qualité : les usagers quittent-ils le site sans avoir rempli de démarche ? Pourquoi ?
+- La provenance : d'où vient notre trafic ? Est-il légitime ? 
+
+Il est important de surveiller ces statistiques régulièrement afin de pouvoir détecter au plutôt une hausse future de notre support, mais aussi de notre charge serveur. 
 
 ## Metabase
+
+Metabase permet de faire et d'enregistrer des questions (requêtes SQL) sur notre base anonymisée. Cela permet de rester au plus proche de nos données et donc de l'usage qui est fait de l'outil. Cette interface est très visuelle, ce qui permet à un non Dev de faire des requêtes moyennant une formation d'une heure. 
 
 
 
@@ -22,7 +30,7 @@ Matomo permet de
 
 SurveyGizmo permet de créer facilement des sondages et enquêtes performants. Nous l'utilisons pour connaitre le taux de satisfaction des admins, mais aussi savoir ce qu'ils voudraient comment fonctionnalités.
 
-Parmis ces questions, la plus importantes est le NPS (Net Promoter score). 
+Parmi ces questions, la plus importante est le NPS (Net Promoter score). 
 
 
 ## Linkody
