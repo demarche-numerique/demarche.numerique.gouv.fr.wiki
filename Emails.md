@@ -12,6 +12,10 @@ https://sendinblue.com
 
 _# TODO_
 
+## Email automatique
+
+Comment son configurer nos emails automatique, comment les changer ou en ajouter : https://youtu.be/q1UZMLCrODo
+
 ## Newsletters
 
 https://sendinblue.com
