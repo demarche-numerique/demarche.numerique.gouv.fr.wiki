@@ -15,7 +15,16 @@ Certains emails peuvent aussi servir a connaitre le taux de satisfaction des adm
 Matomo permet de 
 
 ## Metabase
+
+
+
 ## SurveyGizmo
+
+SurveyGizmo permet de créer facilement des sondages et enquêtes performants. Nous l'utilisons pour connaitre le taux de satisfaction des admins, mais aussi savoir ce qu'ils voudraient comment fonctionnalités.
+
+Parmis ces questions, la plus importantes est le NPS (Net Promoter score). 
+
+
 ## Linkody
 
 Abandonné. Linkody permettait de connaitre les pages web qui diffusaient des liens vers notre site. Typiquement les liens d'une démarche. Bien pratique pour savoir si une démarche est en ligne, ou si un webmaster a mis un mauvais lien vers une démarche (lien mort ou lien de connexion), source de support. 
