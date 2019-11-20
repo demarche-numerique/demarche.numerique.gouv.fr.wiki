@@ -11,7 +11,20 @@ Dans ce message on compte : le message de bienvenu avec différent lien pour aid
 Certains emails peuvent aussi servir a connaitre le taux de satisfaction des administrateurs actifs après 3 mois d'utilisation de DS
 
 ## Matomo
+
+Matomo permet de 
+
 ## Metabase
 ## SurveyGizmo
 ## Linkody
+
+Abandonné. Linkody permettait de connaitre les pages web qui diffusaient des liens vers notre site. Typiquement les liens d'une démarche. Bien pratique pour savoir si une démarche est en ligne, ou si un webmaster a mis un mauvais lien vers une démarche (lien mort ou lien de connexion), source de support. 
+
 ## Zapier
+
+Zapier permet d'automatiser beaucoup de choses et de faire communiquer différents outils entre eux. En gros Zapier permet d'implémenter des règles entre logiciels que nous utilisons déjà, sous la forme "SI il se passe ceci sur ce logiciel, alors que je veux qu'il se passe cela sur tel autre". 
+Exemple : Si un RDV est pris par un admin sur calendly , alors je veux une notification de ces RDV, avec les détails, sur le slack Bizdev. 
+
+La plupart de nos outils sont compatibles avec Zapier : Pipedrive, Sendinblue, Slack, Sentry, Gmail (ou une autre messagerie) etc. 
+
+Zapier est donc parfait pour automatiser des taches répétitives
