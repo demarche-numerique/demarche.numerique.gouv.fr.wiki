@@ -20,4 +20,6 @@ https://sendinblue.com
  - Ajouter des contact : https://www.youtube.com/watch?v=eMs_qYnBcPI&feature=youtu.be
 ## Outils pour vérifier la délivrabilité
 
-_# TODO_
+- https://www.mail-tester.com/ : une fois par mois, tester le score d'un email transactionnel et d'un newsletter.
+- https://mxtoolbox.com/blacklists.aspx : une fois par mois, tester nos ip dédiés d'envoi (transactionnel et marketing) pour voir si on est blacklisté quelque part. 
+- https://gmail.com/postmaster : verifier une fois par mois que nos taux de de mise en spam, réputation des nos ip, boucle de retro action, chiffre et erreur de distribution son ok
