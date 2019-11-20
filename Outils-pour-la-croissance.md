@@ -47,3 +47,5 @@ Exemple : Si un RDV est pris par un admin sur calendly , alors je veux une notif
 La plupart de nos outils sont compatibles avec Zapier : Pipedrive, Sendinblue, Slack, Sentry, Gmail (ou une autre messagerie) etc. 
 
 Zapier est donc parfait pour automatiser des taches répétitives
+
+Vidéo : https://youtu.be/Z3tD4hCZbPQ
