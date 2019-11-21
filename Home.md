@@ -25,7 +25,6 @@ Les bureaux de l'équipe "demarches.simplifiees.fr" sont situés 20 avenue de S�
 
 ## Développement
 
-- [[Roadmap des développements]]
 - [[Assets]]
 - [[Git]]
 - [[Mise en production]]
