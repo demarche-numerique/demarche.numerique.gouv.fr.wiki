@@ -17,6 +17,7 @@ Les bureaux de l'équipe "demarches.simplifiees.fr" sont situés 20 avenue de S�
 - [[Utilisation des issues]]
 - [[Vocabulaire]]
 - [[Typographie]]
+- [[Accessibilité]]
 - [[Départ de l'équipe]]
 
 ## Support client
