@@ -3,14 +3,15 @@
 - `dev`, branche qui contient le code du site tel qu'il est [en intégration](https://dev.demarches-simplifiees.fr/)
 - `master`, branche qui contient le code du site tel qu'il est [en production](https://www.demarches-simplifiees.fr/)
 
-# Workflow
+# Cycle de développement
 
-- Pour chaque ensemble de modifications, créer une branche associée
-- Une fois les modifications faites, créer une pull request sur GitHub
-- Quand la pull request a été validée :
-  * rebaser la branche par rapport à `develop`
-  * push-forcer la branche sur `origin`
-  * merger la PR
+1. Pour chaque ensemble de modifications, créer une branche associée<br>(sur le repo principal ou sur un fork perso, au choix).
+2. Une fois les modifications faites, créer une Pull request sur GitHub.
+3. Si un·e relectrice·eur ne s'est pas manifesté·e au bout de 48 h, relancer en mettant un message dans la PR.
+4. Quand la Pull request a été relue et validée :
+    1. rebaser la branche par rapport à `dev`,
+    2. push-forcer la branche sur `dev`,
+    3. merger la PR.
 
 # Bonnes pratiques
 
@@ -21,3 +22,9 @@
 - Faire les commits les plus unitaires possible
 - Les commits correctifs sont à fixuper dans les commits qu'ils corrigent
 - Séparer les modifications relatives à du nettoyage dans un commit séparé, voire une PR séparée
+
+# Attention
+
+- **Ne pas utiliser le bouton "Update branch" de GitHub**.<br>
+Ce bouton merge `dev` dans la feature branch – ce qui casse l'historique semi-linéraire. (Nous, ce qu'on voudrait, c'est rebaser).<br>
+À la place, rebaser manuellement la feature-branch sur `dev`.
