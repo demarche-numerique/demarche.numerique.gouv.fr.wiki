@@ -55,3 +55,6 @@
 
 ## Livres
 * Web Form Design: Filling in the Blanks by Luke Wroblewski
+  * Indiquer en page de garde le temps nécessaire pour remplir le formulaire (p63)
+  * Utiliser un indicateur de progression pour les formulaires en multiple page (p70)
+  * longueur des inputs doit correspondre à la longueur attendu du texte contenu (voir [affordance](https://fr.wikipedia.org/wiki/Affordance)) (p116)
