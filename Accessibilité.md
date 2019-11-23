@@ -58,3 +58,6 @@
   * Indiquer en page de garde le temps nécessaire pour remplir le formulaire (p63)
   * Utiliser un indicateur de progression pour les formulaires en multiple page (p70)
   * longueur des inputs doit correspondre à la longueur attendu du texte contenu (voir [affordance](https://fr.wikipedia.org/wiki/Affordance)) (p116)
+  * Écrire ce que l'astérisque signifie
+    * si une majorité de champ sont obligatoires, ajouter un texte uniquement aux optionnels
+    * s'ils sont tous obligatoires ne pas ajouter de texte
