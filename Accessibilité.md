@@ -1,6 +1,7 @@
 # En général
 ## Référentiels
-* https://references.modernisation.gouv.fr/rgaa-accessibilite/
+* https://www.numerique.gouv.fr/publications/rgaa-accessibilite/
+* http://references.modernisation.gouv.fr/cerfa-numerique
 * https://www.w3.org/WAI/tutorials/
 * https://design-system.service.gov.uk/
 
