@@ -35,7 +35,10 @@
   * Question écrite avec une phrase et reprise dans le titre `What is your full name?`
   * Validations
     * Pas de tag `required`, utilisation de javascript, affichage a coté de bouton continuer d'une alert + liseré rouge à coté du problème + explication du problème (le mois est invalide)
-  * Pas de création de compte initiale ! Une des dernière question est `If we have questions about your application, how should we contact you?` et là choix entre tel / email/ adresse postale. puis page récapitulative et button submit pour soumettre le formulaire
+  * Pas de création de compte initiale ! 
+    * Une des dernière question est `If we have questions about your application, how should we contact you?` et là choix entre tel / email/ adresse postale.
+    * page récapitulative et button submit pour soumettre le formulaire
+    * pas de sauvegarde d'état coté client. Si on sort en court de route, tout est à refaire
 
 ## blog
 * native form validation : https://medium.com/samsung-internet-dev/native-form-validation-part-1-bf8e35099f1d
