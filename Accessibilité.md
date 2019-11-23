@@ -33,6 +33,7 @@
     * Bloc optionnel qui s'affiche que si nécessaire
     * Aide caché par défaut avec un bouton pour afficher
     * Date n'utilisant pas un input date mais 3 inputs number (https://designnotes.blog.gov.uk/2013/12/05/asking-for-a-date-of-birth/ , https://design-system.service.gov.uk/patterns/dates/)
+      * pour la date de naissance, tenter le https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete avec `bday-day month year` ? 
   * Question écrite avec une phrase et reprise dans le titre `What is your full name?`
   * Validations
     * Pas de tag `required`, utilisation de javascript, affichage a coté de bouton continuer d'une alert + liseré rouge à coté du problème + explication du problème (le mois est invalide)
@@ -45,6 +46,7 @@
 
 ## Composants
 * https://design-system.service.gov.uk/
+* https://www.w3.org/WAI/tutorials/forms/
 
 ## Blog
 * native form validation : https://medium.com/samsung-internet-dev/native-form-validation-part-1-bf8e35099f1d
