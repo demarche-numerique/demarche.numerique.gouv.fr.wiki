@@ -20,6 +20,23 @@
 
 # En particulier sur les formulaires
 
+## Exemples
+* https://www.gov.uk/register-to-vote
+  * Sections intéressantes en page de garde :
+    * Ce dont vous avez besoin pour remplir ce formulaire
+    * Autres moyens pour s'inscrire
+    * Dates de fermeture de la procédure
+  * Organisation du formulaire avec une question par page
+  * Composants
+    * Radio button avec un fond qui sépare chacun des choix
+    * Bloc optionnel qui s'affiche que si nécessaire
+    * Aide caché par défaut avec un bouton pour afficher
+    * Date n'utilisant pas un input date mais 3 inputs number (https://designnotes.blog.gov.uk/2013/12/05/asking-for-a-date-of-birth/ , https://design-system.service.gov.uk/patterns/dates/)
+  * Question écrite avec une phrase et reprise dans le titre `What is your full name?`
+  * Validations
+    * Pas de tag `required`, utilisation de javascript, affichage a coté de bouton continuer d'une alert + liseré rouge à coté du problème + explication du problème (le mois est invalide)
+  * Pas de création de compte initiale ! Une des dernière question est `If we have questions about your application, how should we contact you?` et là choix entre tel / email/ adresse postale. puis page récapitulative et button submit pour soumettre le formulaire
+
 ## blog
 * native form validation : https://medium.com/samsung-internet-dev/native-form-validation-part-1-bf8e35099f1d
 * inline-form-validation : https://baymard.com/blog/inline-form-validation
