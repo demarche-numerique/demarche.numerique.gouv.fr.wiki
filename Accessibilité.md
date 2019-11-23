@@ -5,12 +5,12 @@
 * https://design-system.service.gov.uk/
 
 ## Outils
-### validateurs en ligne
+### Validateurs en Ligne
 * https://validator.w3.org/nu/
 * https://wave.webaim.org/
 * https://app.asqatasun.org/login.html
 
-### screen reader
+### Screen Reader
 * JAWS https://www.freedomscientific.com/products/software/jaws/
 * NVDA https://www.nvaccess.org/
 * VoiceOver https://www.apple.com/accessibility/mac/vision/
@@ -40,7 +40,12 @@
     * page récapitulative et button submit pour soumettre le formulaire
     * pas de sauvegarde d'état coté client. Si on sort en court de route, tout est à refaire
 
-## blog
+* Formulaire de paiement Amazon (TODO)
+
+## Composants
+* https://design-system.service.gov.uk/
+
+## Blog
 * native form validation : https://medium.com/samsung-internet-dev/native-form-validation-part-1-bf8e35099f1d
 * inline-form-validation : https://baymard.com/blog/inline-form-validation
 * required attribute : https://developer.paciellogroup.com/blog/2019/02/required-attribute-requirements/
