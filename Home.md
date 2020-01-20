@@ -52,6 +52,7 @@ Les bureaux de l'équipe "demarches.simplifiees.fr" sont situés 20 avenue de S�
 - [[Mécanisme des avis]]
 - [[Mécanisme pour voir les messages en attente]]
 - [[Ordre des données d'un dossier]]
+- [[Suppression d'un utilisateur]]
 
 # Technique
 
