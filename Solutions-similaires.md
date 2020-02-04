@@ -6,7 +6,7 @@
 - [6tzen](http://www.6tzen.fr/)
 - [Eolas](https://cms.eolas.fr/500-des-formulaires-sur-mesure-.htm)
 - [Cap Demat](http://communaute-capdemat.fr/)
-- [Form.gov.sg](https://form.gov.sg) – Le demarches-simplifiees.fr de Singapour
+- [Formsg](https://form.gov.sg) – Le demarches-simplifiees.fr de Singapour
 
 ## Générique
 
