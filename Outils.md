@@ -34,8 +34,7 @@
 - [HelpScout (mailbox entrante)](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
 	- [[Utilisation de HelpScout]]
 - [Crisp](https://crisp.chat/fr/)
-- [Ringover](https://www.ringover.com/fr/)
-  * [[Utilisation de Ringover]]
+- [Feature Upvote](https://demarches-simplifiees.featureupvote.com/)
 
 ## Documentation
 
