@@ -25,7 +25,7 @@
 ### Développeur
 
 - [ ] Ajouter l'adresse email à la [mailing-list](Mailing-Lists) tech
-- [ ] Encrypter son disque dur
+- [ ] Activer le chiffrement de son disque dur
 
 #### Accès aux machines et aux outils de dev
 
