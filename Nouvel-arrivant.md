@@ -27,7 +27,7 @@
 - [ ] Ajouter l'adresse email à la [mailing-list](Mailing-Lists) tech
 - [ ] Activer le chiffrement de son disque dur
 
-#### Accès aux machines et aux outils de dev
+#### Accès aux machines de dev
 
 1. [ ] Envoyer sa clé ssh à quelqu’un pour qu’il la rajoute à notre infra
 2. [ ] Demander à quelqu’un :
@@ -41,6 +41,8 @@
 8. [ ] Mettre ses clés dans le [GitLab](http://localhost:8000/profile/keys)
 9. [ ] Demander à un développeur l'accès aux différents projets du GitLab
 10. [ ] Pour accéder aux différents outils de dev, il faut désormais lancer `ds-cli tunnel --env=prod`
+
+#### Accès aux outils de dev
 
 - [ ] Se créer un compte [CircleCI](https://circleci.com/gh/betagouv/tps), et demander sur Slack le rattachement à l'équipe "beta.gouv.fr",
 - [ ] Se faire inviter sur [Sentry](https://sentry.io/organizations/demarches-simplifiees/projects/),
