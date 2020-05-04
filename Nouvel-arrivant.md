@@ -17,6 +17,7 @@
 - [ ] Se créer un compte [GitHub](https://github.com/)
 - [ ] Créer un compte sur notre Manager
 - [ ] S'ajouter à [l'équipe demarches-simplifiees.fr du GitHub betagouv](https://github.com/orgs/betagouv/teams/demarches-simplifiees-fr)
+- [ ] Se faire inviter sur Basecamp
 - [ ] Se faire inviter sur [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
 - [ ] Se faire inviter à [l’équipe @demarches-simplifiees sur Gitbook](https://app.gitbook.com/@demarches-simplifiees)
 - [ ] Ajouter l’adresse email à la [mailing-list](Mailing-Lists) equipe
