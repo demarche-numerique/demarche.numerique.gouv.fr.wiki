@@ -1,5 +1,3 @@
-# Nouvel arrivant·e
-
 ## Avant l’arrivée
 
 - [ ] Lire [le wiki de beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr/wiki)
