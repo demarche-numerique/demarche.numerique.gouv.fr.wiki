@@ -1,4 +1,4 @@
-# Nouvel arrivant
+# Nouvel arrivant·e
 
 ## Avant l’arrivée
 
