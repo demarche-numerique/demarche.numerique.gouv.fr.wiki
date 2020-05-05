@@ -31,7 +31,7 @@
 2. [ ] Demander à quelqu’un :
    * [ ] le dépôt `ds-cli` actuel
    * [ ] le dépôt `ansible` actuel
-3. [ ] Mettre à jour sa conf ssh selon [les informations du ansible](http://localhost:8000/root/ansible/blob/master/README.md)
+3. [ ] Mettre à jour sa conf ssh selon [les informations du ansible](http://localhost:9000/root/ansible/blob/master/README.md)
 4. [ ] Télécharger l'application pour faire du 2FA (demande à un dev)
 5. [ ] Faire un `./ds tunnel up --env=prod`
 6. [ ] Aller sur le GitLab, cf. l’URL donnée par `./ds tunnel up`
