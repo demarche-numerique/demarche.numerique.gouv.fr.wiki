@@ -29,6 +29,18 @@ Puis :
 - Si la mise en production est conséquente, envoyer une newsletter informant nos utilisateurs des mises-à-jour principales
 - Traiter les issues avec les tags `a-communiquer` et `sentry`, cf. [[Gestion des issues | Utilisation des issues#Gestion des issues]]
 
+## Rollback
+
+En cas d'erreur en production, il est possible de revenir rapidement à la version précédente (sans avoir à tout rebuilder).
+
+Pour revenir à la version précédente :
+
+1. Se connecter au **Gitlab interne** (développement ou production) ;
+2. Aller dans `Project 'deploy' ▸ Pipelines` ;
+3. Sur le dernier Pipeline en cours, cliquer sur le bouton "Rollback".
+
+<img width="800" alt="Gitlab rollback screenshot" src="https://user-images.githubusercontent.com/179923/82216099-b8634600-9918-11ea-8ddb-60554334215d.png">
+
 ## Format des notes de version
 
 ```
