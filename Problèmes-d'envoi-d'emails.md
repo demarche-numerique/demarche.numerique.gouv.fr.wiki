@@ -1,5 +1,9 @@
 Il arrive occasionnellement que des emails ne soient pas reçus par les usagers.
 
+Pour comprendre d'où vient le problème, on peut regarder les logs (soit dans SendInBlue, soit dans Mailjet).
+
+## SendInBlue
+
 On peut inspecter la situation dans les [logs transactionnels](https://app-smtp.sendinblue.com/log). En cliquant sur l'adresse mail, on peut voir plus d'historique.
 
 Les mails qui n'arrivent jamais peuvent être:
