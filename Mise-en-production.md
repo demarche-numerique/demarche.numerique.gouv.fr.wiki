@@ -41,6 +41,11 @@ Pour revenir à la version précédente :
 
 <img width="800" alt="Gitlab rollback screenshot" src="https://user-images.githubusercontent.com/179923/82216099-b8634600-9918-11ea-8ddb-60554334215d.png">
 
+#### Notes :
+
+- Le rollback est très rapide (< 1mn), car on redirige juste un lien symbolique vers la version précédente (sans tout rebuilder).
+- Les migrations de base de donnée ne sont **pas** rollbackées.
+
 ## Format des notes de version
 
 ```
