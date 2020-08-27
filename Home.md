@@ -31,7 +31,7 @@ Les bureaux de l'équipe "demarches.simplifiees.fr" sont situés 20 avenue de S�
 - [[Mise en production]]
 - [[Ordre des données d'un dossier]]
 - [[Utilisation des issues]]
-- [[Configurer l'accès au Manager en local]]]
+- [[Configurer l'accès au Manager en local]]
 
 ## Vente et croissance
 
