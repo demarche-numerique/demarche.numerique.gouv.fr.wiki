@@ -12,7 +12,7 @@ Lancer  sur son poste :
 
 Puis :
 
-- Créer une Pull request de `dev` dans `master` (ou laisser `ds-cli` le faire automatiquement)
+- Créer une Pull request de `main` dans `production` (ou laisser `ds-cli` le faire automatiquement)
 - Dans Github :
 	- Modifier le titre de la PR pour avoir un format `AAAA-MM-JJ-XX` (où `XX` est le numéro de la release du jour en question) ;
 	- Éditer et nettoyer les notes de version en modifiant la description de la PR ;
