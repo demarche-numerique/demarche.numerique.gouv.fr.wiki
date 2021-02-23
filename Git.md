@@ -1,7 +1,7 @@
 # Branches
 
-- `dev`, branche qui contient le code du site tel qu'il est [en intégration](https://dev.demarches-simplifiees.fr/)
-- `master`, branche qui contient le code du site tel qu'il est [en production](https://www.demarches-simplifiees.fr/)
+- `main`, branche qui contient le code du site tel qu'il est [en intégration](https://dev.demarches-simplifiees.fr/)
+- `production`, branche qui contient le code du site tel qu'il est [en production](https://www.demarches-simplifiees.fr/)
 
 # Cycle de développement
 
@@ -9,7 +9,7 @@
 2. Une fois les modifications faites, créer une Pull request sur GitHub.
 3. Si un·e relectrice·eur ne s'est pas manifesté·e au bout de 48 h, relancer en mettant un message dans la PR.
 4. Quand la Pull request a été relue et validée :
-    1. rebaser la branche par rapport à `dev` (manuellement, ou en mettant un commentaire "/rebase" dans la PR),
+    1. rebaser la branche par rapport à `main` (manuellement, ou en mettant un commentaire "/rebase" dans la PR),
     2. merger la PR.
 
 # Bonnes pratiques pour les commits
@@ -30,5 +30,5 @@
 # Attention
 
 - **Ne pas utiliser le bouton "Update branch" de GitHub**.<br>
-Ce bouton merge `dev` dans la feature branch – ce qui casse l'historique semi-linéraire. (Nous, ce qu'on voudrait, c'est rebaser).<br>
-À la place, rebaser manuellement la feature-branch sur `dev` (ou mettre un commentaire "/rebase" dans la PR).
+Ce bouton merge `main` dans la feature branch – ce qui casse l'historique semi-linéraire. (Nous, ce qu'on voudrait, c'est rebaser).<br>
+À la place, rebaser manuellement la feature-branch sur `main` (ou mettre un commentaire "/rebase" dans la PR).
