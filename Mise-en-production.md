@@ -16,7 +16,7 @@ Puis :
 - Dans Github :
 	- Modifier le titre de la PR pour avoir un format `AAAA-MM-JJ-XX` (où `XX` est le numéro de la release du jour en question) ;
 	- Éditer et nettoyer les notes de version en modifiant la description de la PR ;
-	- Une fois que les tests passent, merger la PR dans `master`.
+	- Une fois que les tests passent, merger la PR dans `production`.
 - Signaler à `ds-cli` que la PR est mergée, et confirmer le lancement du déploiement
 - Créer [une nouvelle release sur GitHub](https://github.com/betagouv/tps/releases/new) et y inclure les notes de version (ou laisser `ds-cli` créer la release automatiquement)
 
