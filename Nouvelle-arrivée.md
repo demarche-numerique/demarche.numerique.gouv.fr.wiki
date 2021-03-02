@@ -54,7 +54,3 @@
 - [ ] Ajouter l'adresse email à la [mailing-list](Mailing-Lists) bizdev
 - [ ] Se créer un compte [Pipedrive](https://app.pipedrive.com)
 - [ ] Se créer un compte [Ringover](https://ringover.me/)
-
-# Équipe
-
-- [ ] Prévenir Diariata si l'arrivant sera géré par Octo
