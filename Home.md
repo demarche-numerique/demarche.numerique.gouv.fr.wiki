@@ -4,8 +4,8 @@ Les bureaux de l'équipe "demarches.simplifiees.fr" sont situés 20 avenue de S�
 
 # Réunions
 
-- [[Réunion de priorisation]] / Rétro, un mardi toutes les 2 semaines
-- [[Stand-ups]], tous les jours à 12 h, sauf le mercredi à 11h45
+- [[Réunion de priorisation]] / Rétro, un mardi toutes les 2 semaines à 16 h
+- [[Stand-ups]], tous les jours à 11 h 45
 
 # Outils
 
