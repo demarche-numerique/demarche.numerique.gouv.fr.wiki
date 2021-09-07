@@ -34,7 +34,7 @@ expect_any_instance_of(Procedure).to receive(:procedure_overview).and_return(pro
 
 # Sur les PR
 
-- faites des petites PR. Si la PR est trop grosse (~ 200 lignes), découpez en plusieurs PR.
+- faites des petites PR. Si la PR est trop grosse (> 200 lignes), découpez en plusieurs PR.
 - chaque petite PR doit essayer d'apporter de la valeur au client, d'apporter une petite fonctionnalité.
 - Le relecteur d'une PR peut prendre la main (après l'avoir demandé) pour faire les modifs de formes
 - Les modifs de formes non détectées automatiquement sont optionnelles
