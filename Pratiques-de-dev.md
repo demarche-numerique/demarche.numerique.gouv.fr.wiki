@@ -5,7 +5,7 @@ Si c’est votre 1ère contribution, commencez par une toute petite Pr (par exem
 
 - le code doit être testé, tout pr sans test sera a priori rejetée
 - pas de code mort
--  le code doit être simple, pas d’injection de dépendance superflue
+-  le code doit être simple, pas d’injection de dépendance non utilisée
    - c.a.d. pas d'injection de dépendance dans les constructeurs sauf si 2 implémentations différentes (hors tests) sont injectés
    - on mock directement les dépendances concernées (parce que ruby, c'est magique)
 
