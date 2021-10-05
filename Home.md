@@ -22,9 +22,14 @@ Une bonne partie de l'équipe travaille à distance.
 - [[Accessibilité]]
 - [[Départ de l'équipe]]
 
-## 💁 Support client
+## 📚 Documentation et support client
 
-- [[Utilisation de HelpScout]]
+- [Documentation du produit](https://doc.demarches-simplifiees.fr/)
+  - [[Utilisation de GitBook]]
+- [FAQ du produit](https://faq.demarches-simplifiees.fr/)
+- [[Support client|Utilisation de HelpScout]]
+- [[Question fréquentes des administrateurs]]
+- [[Bonnes pratiques pour la création de démarches]]
 
 ## 🧑‍💻 Développement
 
@@ -43,9 +48,7 @@ Une bonne partie de l'équipe travaille à distance.
 
 ## 📚 Documentation
 
-- [[Utilisation de GitBook]]
-- [[Bonnes pratiques pour la création de démarches]]
-- [[Question fréquentes des administrateurs]]
+
 
 # 🗂 Métier
 
