@@ -26,7 +26,7 @@ Une bonne partie de l'équipe travaille à distance.
 
 - [Documentation du produit](https://doc.demarches-simplifiees.fr/)
   - [[Utilisation de GitBook]]
-- [FAQ du produit](https://faq.demarches-simplifiees.fr/)
+- [Aide et FAQ du produit](https://faq.demarches-simplifiees.fr/)
 - [[Support client|Utilisation de HelpScout]]
 - [[Question fréquentes des administrateurs]]
 - [[Bonnes pratiques pour la création de démarches]]
