@@ -46,10 +46,6 @@ Une bonne partie de l'équipe travaille à distance.
 - [[Outils pour la croissance]]
 - [[Utilisation de Pipedrive]]
 
-## 📚 Documentation
-
-
-
 # 🗂 Métier
 
 ## Comportement de l'application
