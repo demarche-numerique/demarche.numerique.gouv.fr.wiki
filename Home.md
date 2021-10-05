@@ -11,7 +11,7 @@ Une bonne partie de l'équipe travaille à distance.
 
 # 🛠 Outils
 
-- [[Outils]]
+Cette liste recense [[tous les outils numériques utilisés|Outils]] pour développer demarches-simplifiees.fr.
 
 # 📖 Styleguides et règles
 
