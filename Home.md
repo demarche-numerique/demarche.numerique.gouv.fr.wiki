@@ -6,7 +6,7 @@ Une bonne partie de l'équipe travaille à distance.
 
 # 🧑‍💼 Réunions
 
-- [[Réunion de priorisation / Rétro]], un mardi toutes les 2 semaines à 16 h 30
+- [[Réunion de triage, priorisation et rétro]], un mardi toutes les 2 semaines à 16 h 30
 - [[Stand-ups]], tous les jours à 16 h 30
 
 # 🛠 Outils
