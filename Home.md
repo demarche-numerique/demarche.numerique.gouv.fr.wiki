@@ -1,11 +1,13 @@
 # Bureaux
 
-Les bureaux de l'équipe "demarches.simplifiees.fr" sont situés 20 avenue de Ségur, au 6ème étage 
+Les bureaux de l'équipe "demarches.simplifiees.fr" sont situés 20 avenue de Ségur, au 6ème étage.
+
+Une bonne partie de l'équipe travaille à distance.
 
 # Réunions
 
-- [[Réunion de priorisation]] / Rétro, un mardi toutes les 2 semaines à 16 h
-- [[Stand-ups]], tous les jours à 11 h 45
+- [[Réunion de priorisation]] / Rétro, un mardi toutes les 2 semaines à 16 h 30
+- [[Stand-ups]], tous les jours à 16 h 30
 
 # Outils
 
