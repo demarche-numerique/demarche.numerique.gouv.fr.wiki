@@ -1,6 +1,7 @@
 _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre 2021)_
 
 - Admin: champs conditionnel
+- Admin: améliorer l'archivage des dossiers
 - Instructeurs : traitement multiple de dossiers
 - Usagers : Faciliter pour l'usager la possiblité de contacter l'administration pour une démarche donnée
 - Usagers : implémenter le travail de l'UX
