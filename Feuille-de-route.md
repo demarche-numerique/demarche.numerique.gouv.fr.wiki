@@ -8,4 +8,5 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
 - Décideurs : Statistiques sur les démarches de mon ministère
 - Décideurs: offre d'accompagnement
 - Contributeurs : mettre en place la communauté des contributeurs
+- Securité : migrer vers un hébergement SecNumCloud
 
