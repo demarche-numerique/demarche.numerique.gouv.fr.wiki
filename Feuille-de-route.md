@@ -30,4 +30,4 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
 - [ ] Securité (engagement plan de relance, fin 2022) : migrer vers un hébergement SecNumCloud
   - [ ] mise en place d'un env de développement
   - [ ] mise en place d'un env de production
-
+  - [ ] conformité juridique et sécu
