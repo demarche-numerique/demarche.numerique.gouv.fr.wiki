@@ -22,7 +22,7 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
   - [x] Guide avec la DITP
   - [ ] webinaire spécialisé
   - [ ] (engagement: budget fast 2022/2023) professionnalisation des ministère pour utilisation de DS
-- [ ] Contributeurs : mettre en place la communauté des contributeurs
+- [x] Contributeurs : mettre en place la communauté des contributeurs
   - [x] point mensuel
 - Securité : migrer vers un hébergement SecNumCloud
 
