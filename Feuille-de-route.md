@@ -10,9 +10,10 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
   - essai de mettre un robot pour tester les numéros, ne marche pas car appelle d'autres robots
   - [x] on a renforcé le texte pour mettre des info correctes
   - tester le format des numéro de tel ?
-- Usagers : implémenter le travail de l'UX
+- [ ] Usagers : implémenter le travail de l'UX
   - [ ] taille des inputs
   - [ ] message des erreurs a coté des champs + résumé en haut
+  - [ ] RGAA : budget pour être accompagné sur l'amélioration des compétences de l'équipe
 - Décideurs : Statistiques sur les démarches de mon ministère
 - Décideurs: offre d'accompagnement
 - Contributeurs : mettre en place la communauté des contributeurs
