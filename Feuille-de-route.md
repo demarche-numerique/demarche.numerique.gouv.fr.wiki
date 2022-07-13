@@ -10,6 +10,9 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
   - essai de mettre un robot pour tester les numéros, ne marche pas car appelle d'autres robots
   - [x] on a renforcé le texte pour mettre des info correctes
   - tester le format des numéro de tel ?
+- [ ] Usagers
+  - [ ] (engagement: budget plan de relance, fin 2022) interconnection des api particulier france connecté
+  - [ ] (engagement: budget plan de relance, fin 2022) exposé les avancements des dossiers sur MonFranceConnect
 - [ ] Usagers : implémenter le travail de l'UX
   - [ ] taille des inputs
   - [ ] message des erreurs a coté des champs + résumé en haut
