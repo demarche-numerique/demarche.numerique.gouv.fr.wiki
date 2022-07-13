@@ -6,11 +6,13 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
   - generalisation des exports pour les admins
   - confirmation que le systeme marche bien a l'échelle
 - Instructeurs : traitement multiple de dossiers
-- Usagers : Faciliter pour l'usager la possiblité de contacter l'administration pour une démarche donnéees
+- [x] Usagers : Faciliter pour l'usager la possiblité de contacter l'administration pour une démarche donnéees
   - essai de mettre un robot pour tester les numéros, ne marche pas car appelle d'autres robots
-  - on a renforcé le texte pour mettre des info correctes
+  - [x] on a renforcé le texte pour mettre des info correctes
   - tester le format des numéro de tel ?
 - Usagers : implémenter le travail de l'UX
+  - [ ] taille des inputs
+  - [ ] message des erreurs a coté des champs + résumé en haut
 - Décideurs : Statistiques sur les démarches de mon ministère
 - Décideurs: offre d'accompagnement
 - Contributeurs : mettre en place la communauté des contributeurs
