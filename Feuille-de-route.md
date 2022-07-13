@@ -13,7 +13,7 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
 - [ ] Usagers : implémenter le travail de l'UX
   - [ ] taille des inputs
   - [ ] message des erreurs a coté des champs + résumé en haut
-  - [ ] RGAA : budget pour être accompagné sur l'amélioration des compétences de l'équipe
+  - [ ] RGAA : budget sur an, stratégie à définir ensemble, martin a fait un truc super
 - Décideurs : Statistiques sur les démarches de mon ministère
 - Décideurs: offre d'accompagnement
 - Contributeurs : mettre en place la communauté des contributeurs
