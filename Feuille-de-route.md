@@ -27,7 +27,7 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
   - [ ] (engagement: budget fast 2022/2023) professionnalisation des ministère pour utilisation de DS
 - [x] Contributeurs : mettre en place la communauté des contributeurs
   - [x] point mensuel
-- Securité : migrer vers un hébergement SecNumCloud
+- [ ] Securité (engagement plan de relance, fin 2022) : migrer vers un hébergement SecNumCloud
   - [ ] mise en place d'un env de développement
   - [ ] mise en place d'un env de production
 
