@@ -2,9 +2,9 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
 
 - [ ] Admin: champs conditionnel
   - [ ] v1 : en cours
-- Admin: améliorer l'archivage des dossiers
-  - generalisation des exports pour les admins
-  - confirmation que le systeme marche bien a l'échelle
+- [ ] Admin: améliorer l'archivage des dossiers
+  - [ ] generalisation des exports pour les admins
+  - [ ] confirmation que le systeme marche bien a l'échelle
 - Instructeurs : traitement multiple de dossiers
 - [x] Usagers : Faciliter pour l'usager la possiblité de contacter l'administration pour une démarche donnéees
   - essai de mettre un robot pour tester les numéros, ne marche pas car appelle d'autres robots
@@ -18,6 +18,7 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
   - [ ] travaille avec le zonage
   - [ ] open data
 - Décideurs: offre d'accompagnement
-- Contributeurs : mettre en place la communauté des contributeurs
+- [ ] Contributeurs : mettre en place la communauté des contributeurs
+  - [x] point mensuel
 - Securité : migrer vers un hébergement SecNumCloud
 
