@@ -14,7 +14,9 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
   - [ ] taille des inputs
   - [ ] message des erreurs a coté des champs + résumé en haut
   - [ ] RGAA : budget sur an, stratégie à définir ensemble, martin a fait un truc super
-- Décideurs : Statistiques sur les démarches de mon ministère
+- [ ] Décideurs : Statistiques sur les démarches de mon ministère
+  - [ ] travaille avec le zonage
+  - [ ] open data
 - Décideurs: offre d'accompagnement
 - Contributeurs : mettre en place la communauté des contributeurs
 - Securité : migrer vers un hébergement SecNumCloud
