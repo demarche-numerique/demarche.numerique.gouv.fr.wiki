@@ -13,7 +13,7 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
 - [ ] Usagers : implémenter le travail de l'UX
   - [ ] taille des inputs
   - [ ] message des erreurs a coté des champs + résumé en haut
-  - [ ] (budget dédiée) RGAA : stratégie à définir ensemble, Martin a fait un truc super
+  - [ ] (engagement: budget dédiée) RGAA : stratégie à définir ensemble, Martin a fait un truc super
 - [ ] Décideurs : Statistiques sur les démarches de mon ministère
   - [ ] travaille avec le zonage
   - [ ] open data
@@ -21,7 +21,7 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
   - [x] Tour de France
   - [x] Guide avec la DITP
   - [ ] webinaire spécialisé
-  - [ ] (budget fast) professionnalisation des ministère pour utilisation de DS
+  - [ ] (engagement: budget fast 2022/2023) professionnalisation des ministère pour utilisation de DS
 - [ ] Contributeurs : mettre en place la communauté des contributeurs
   - [x] point mensuel
 - Securité : migrer vers un hébergement SecNumCloud
