@@ -19,7 +19,9 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
   - [ ] (engagement: budget dédiée) RGAA : stratégie à définir ensemble, Martin a fait un truc super
 - [ ] Décideurs : Statistiques sur les démarches de mon ministère
   - [ ] travaille avec le zonage
-  - [ ] open data
+  - [] open data
+    - [ ] publier les chiffres aggréger
+    - [ ] publier le contenu des démarches
 - [ ] Décideurs: offre d'accompagnement
   - [x] Tour de France
   - [x] Guide avec la DITP
