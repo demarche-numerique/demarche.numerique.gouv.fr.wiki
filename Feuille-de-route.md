@@ -14,7 +14,7 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
   - [ ] (engagement: budget plan de relance, fin 2022) interconnection des api particulier france connecté
   - [ ] (engagement: budget plan de relance, fin 2022) exposé les avancements des dossiers sur MonFranceConnect
 - [ ] Usagers : implémenter le travail de l'UX
-  - [ ] taille des inputs
+  - [x] taille des inputs
   - [ ] message des erreurs a coté des champs + résumé en haut
   - [ ] (engagement: budget dédiée) RGAA : stratégie à définir ensemble, Martin a fait un truc super
 - [ ] Décideurs : Statistiques sur les démarches de mon ministère
