@@ -7,15 +7,10 @@
 ## À l’arrivée
 
 - [ ] Effectuer [l’onboarding de beta.gouv.fr](https://github.com/betagouv/beta.gouv.fr/wiki/Bienvenue)
-- [ ] Rejoindre nos [canaux Slack](https://github.com/betagouv/tps/wiki/Outils#communication-interne)
-- [ ] Donner l’accès au [Google Drive](https://drive.google.com/drive/u/0/folders/0BwDxUNidRp5FMHZCRnFPUXN5elE)
-- [ ] Donner le mot de passe du Keepass, qui donne les accès à :
-  * Aircall
-  * etc
+- [ ] Rejoindre nos canaux Mattermost (demander l'invitation)
 - [ ] Se créer un compte [GitHub](https://github.com/)
-- [ ] Créer un compte sur notre Manager
+- [ ] Créer un compte sur notre Manager (demander l'invitation)
 - [ ] S'ajouter à [l'équipe demarches-simplifiees.fr du GitHub betagouv](https://github.com/orgs/betagouv/teams/demarches-simplifiees-fr)
-- [ ] Se faire inviter sur Basecamp
 - [ ] Se faire inviter sur [HelpScout](https://secure.helpscout.net/mailbox/53d8d0af004dda87/1653799/)
 - [ ] Se faire inviter à [l’équipe @demarches-simplifiees sur Gitbook](https://app.gitbook.com/@demarches-simplifiees)
 - [ ] Ajouter l’adresse email à la [mailing-list](Mailing-Lists) equipe
@@ -45,8 +40,6 @@
 - [ ] Se créer un compte [CircleCI](https://circleci.com/gh/betagouv/tps), et demander sur Slack le rattachement à l'équipe "beta.gouv.fr",
 - [ ] Se faire inviter sur [Sentry](https://sentry.io/organizations/demarches-simplifiees/projects/),
 - [ ] Se créer un compte [Skylight](https://www.skylight.io/app/applications/zAvWTaqO0mu1/)
-- [ ] Se créer un compte [InVision](https://projects.invision.app), et consulter les planches de [Design](https://github.com/betagouv/tps/wiki/Outils#design),
-- [ ] Se créer un compte [Zeplin](https://app.zeplin.io/project.html#pid=58d91c6f824616263cb8b508)
 - [ ] Cloner le projet, faire tourner les tests
 
 ### Business developer
