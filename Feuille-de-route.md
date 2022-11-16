@@ -1,7 +1,7 @@
 _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre 2021)_
 
-- [ ] Admin: champs conditionnel
-  - [ ] v1 : en cours
+- [x] Admin: champs conditionnel
+  - [x] v1
   - [ ] v1.1 : a appliquer sur le routage
   - [ ] v1.2 : les sections [un groupe de champs]
 - [ ] Admin: améliorer l'archivage des dossiers
