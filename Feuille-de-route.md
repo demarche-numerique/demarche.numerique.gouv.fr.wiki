@@ -4,8 +4,8 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
   - [x] v1
   - [ ] v1.1 : a appliquer sur le routage
   - [ ] v1.2 : les sections [un groupe de champs]
-- [ ] Admin: améliorer l'archivage des dossiers
-  - [ ] generalisation des exports pour les admins
+- [x] Admin: améliorer l'archivage des dossiers
+  - [x] generalisation des exports pour les admins
   - [ ] confirmation que le systeme marche bien a l'échelle
 - [ ] Instructeurs : traitement multiple de dossiers
 - [x] Usagers : Faciliter pour l'usager la possiblité de contacter l'administration pour une démarche donnéees
