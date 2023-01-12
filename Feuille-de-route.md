@@ -8,8 +8,8 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
   - [x] generalisation des exports pour les admins
   - [ ] confirmation que le systeme marche bien a l'échelle
 - [ ] Instructeurs : traitement multiple de dossiers
-  - [x] faire les actions facile et poser une archi
-  - [x] faire l'action critique d'accepter (avec les contraintes) et poser une UX
+  - [x] archivage multiple de dossiers
+  - [x] acceptation multiple de dossiers
   - [ ] faire toutes les autres actions, jusqu'a traiter toutes les pages d'un coup 
 - [x] Usagers : Faciliter pour l'usager la possiblité de contacter l'administration pour une démarche donnéees
   - essai de mettre un robot pour tester les numéros, ne marche pas car appelle d'autres robots
@@ -17,24 +17,25 @@ _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre
   - tester le format des numéro de tel ?
 - [ ] Usagers
   - [ ] (engagement: budget plan de relance, fin 2022) interconnection des api particulier france connecté
-  - [ ] (engagement: budget plan de relance, fin 2022) exposé les avancements des dossiers sur MonFranceConnect
+  - [ ] (engagement: budget plan de relance, fin 2022) exposer les avancements des dossiers sur MonFranceConnect
 - [ ] Usagers : implémenter le travail de l'UX
   - [x] taille des inputs
   - [ ] message des erreurs a coté des champs + résumé en haut
-  - [ ] (engagement: budget dédiée) RGAA : stratégie à définir ensemble, Martin a fait un truc super
+  - [ ] amelioration de l'accessibilité (grâce notamment au recrutement d'une experte)
 - [ ] Décideurs : Statistiques sur les démarches de mon ministère
-  - [ ] travaille avec le zonage
+  - [x] associer une zone à chaque démarche
+  - [x] lister toutes les démarches d'une zone
   - [ ] open data
-    - [ ] publier les chiffres aggréger
+    - [x] publier les chiffres aggrégés
     - [ ] publier le contenu des démarches
 - [ ] Décideurs: offre d'accompagnement
   - [x] Tour de France
   - [x] Guide avec la DITP
-  - [ ] webinaire spécialisé
-  - [ ] (engagement: budget fast 2022/2023) professionnalisation des ministère pour utilisation de DS
+  - [x] webinaire spécialisé
+  - [ ] (engagement: budget fast 2022/2023) professionnalisation des ministères pour utilisation de DS
 - [x] Contributeurs : mettre en place la communauté des contributeurs
   - [x] point mensuel
 - [ ] Securité (engagement plan de relance, fin 2022) : migrer vers un hébergement SecNumCloud
-  - [ ] mise en place d'un env de développement
+  - [x] mise en place d'un env de développement
   - [ ] mise en place d'un env de production
   - [ ] conformité juridique et sécu
