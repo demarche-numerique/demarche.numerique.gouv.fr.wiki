@@ -1,3 +1,66 @@
+_Prototype de feuille de route 2023 établie par l'équipe de la DINUM (novembre 2021)_
+
+# Roadmap 2023
+
+- Animation DS
+    - rassembler physiquement au premier trimestre 2023 les différents acteurs (admin, instructeurs, usagers, contributeurs, equipe coeur)
+    - contributeurs : faire avancer un sujet (sso par exemple) où ce sont les contributeurs qui sont moteurs
+    - rencontrer davantage les utilisateurs
+
+- Gouvernance DS
+- Améliorer la qualité des démarches
+    - Package Demarches de qualité
+
+- Interopérabilité
+    - "augmenter" le dossier
+    - rpa dernier km
+
+- Améliorer l'expérience instructeur
+  - informer des nouvelles fonctionnalités 
+  - etq instructeur, envoyer les dossiers par lots aux experts invités
+  - permettre aux instructeurs de rerouter les dossiers
+  - interface instructeur
+  - SVA/SVR
+  - canal messagerie usager-instructeur
+  - permettre la modification et la soumission d'un dossier par un instructeur pour le compte d'un utilisateur avec son authorisation
+
+- côté admin
+  - informer des nouvelles fonctionnalités 
+  - choisir quels éléments on envoie à l'expert invité
+  - améliorer la mise en forme attestation, etc
+  - choisir les champs à vider lors de la duplication usager
+  - délégation de création de compte admin
+  - ajout csv même sans routage et si démarche en test
+  - copier un champ (dans un formulaire ou dans un autre formulaire)
+
+  - traitement par lot
+
+- Améliorer le support
+  - intégrer le support dans DS
+  - faq par type utilisateur
+  - intégrer la doc dans DS
+
+- Améliorer l'UX/UI Formulaire
+  - signaler les erreurs de remplissage à l'usager 
+  - champ commune
+  - conditionnel
+    - par section complète
+    - dans un bloc répétable
+    - côté instructeur
+    - sur routage
+  - pouvoir choisir pour chaque pj si doc unique ou possibilité d'en mettre plusieurs
+  - résoudre le problème de la fatalité (pas possible de déposer un dossier lorsqu'un usager a un profil particulier qui ne rentre pas dans les cases, et qu'il aimerait l'expliquer à l'instructeur. Champ libre ?)
+
+- Prolonger le travail initié sur la sécurité
+
+- nettoyage (dossiers et usagers)
+
+## Points à approfondir
+
+- autosave en construction
+- generaliser workflow existants ?
+- connecteur vers BI ?
+
 _Prototype de feuille de route 2022 établie par l'équipe de la DINUM (novembre 2021)_
 
 - [x] Admin: champs conditionnel
