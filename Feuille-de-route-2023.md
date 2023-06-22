@@ -9,7 +9,7 @@
 - [ ] permettre d'ajouter le cadre budgetaire (AIFE/Chorus) dans DS / Integrer l'API Chorus Bretagne pour initier les connecteur de remontées d'information avec Chorus (5)
 
 ### Le top features upvotes 
-- [ ] attestation (https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/9200)
+- [ ] [amélioration de l'attestation](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/9200)
 - [ ] champ tableau
 - [ ] dossier état terminé sans passer par instruction
 - [ ] envoyer plusieurs pjs dans la messageries
