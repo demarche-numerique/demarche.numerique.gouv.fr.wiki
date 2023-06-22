@@ -6,7 +6,7 @@
 - [ ] amélioration de l'attestation (6) (https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/9200)
 - [ ] Finir la refonte du formulaire utilisateur/amélioration UX usager (6)
 - [ ] prendre rdv avec un instructeur depuis DS (5)
-- [ ] permettre d'ajouter le cadre budgetaire (AIFE/Chorus) dans DS / Integrer l'API Chorus Bretagne pour initié les connecteur de remontées d'information avec Chorus (5)
+- [ ] permettre d'ajouter le cadre budgetaire (AIFE/Chorus) dans DS / Integrer l'API Chorus Bretagne pour initier les connecteur de remontées d'information avec Chorus (5)
 
 ### Le top features upvotes 
 - [ ] attestation (https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/9200)
