@@ -3,7 +3,7 @@
 ## le top
 ### Le top 5 des fonctionnalités
 - [ ] Informer des nouvelles fonctionnalités ******* (7)
-- [ ] amélioration de l'attestation ****** (6)
+- [ ] amélioration de l'attestation ****** (6) (https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/9200)
 - [ ] Finir la refonte du formulaire utilisateur/amélioration UX usager ** (6)
 - [ ] prendre rdv avec un instructeur depuis DS **** :heart: (5)
 - [ ] permettre d'ajouter le cadre budgetaire (AIFE/Chorus) dans DS / Integrer l'API Chorus Bretagne pour initié les connecteur de remontées d'information avec Chorus ***** (5)
@@ -23,22 +23,29 @@
 - [ ] Perf vitesse d'affichage gros formulaire type fonds verts **
 - [ ] 100% site usager au DSFR *
 
-- [ ] ETQ instructeur, vue des dossiers. Remanier le système de filtres pour permettre de les  sauvegarder/partager/faire des exports depuis un filtre/utiliser les filtres a la place des onglets *
-
+### instructeurs
+- [ ] Remontée + de données d'API Entreprise
+- [ ] Améliorer le classement des démarches 
+- [ ] vue des dossiers. Remanier le système de filtres pour permettre de les  sauvegarder/partager/faire des exports depuis un filtre/utiliser les filtres a la place des onglets *
 - [ ] toutes les semaines : 1 membre de l'équipe pendant 1 jour dans 1 service + implem
 
-### sujet interops
+### administrateurs
+- [ ] Améliorer l'éditeur des champs **
+- [ ] Améliorer le classement des démarches
+
+### interops
 - [ ] Tester des premières intégrations de prise telephonique avec audiocoonf *
 - [ ] permettre d'ajouter le cadre budgetaire (AIFE/Chorus) dans DS / Integrer l'API Chorus Bretagne pour initié les connecteur de remontées d'information avec Chorus *****
 - [ ] Accompagner les services à faire du bon RPA
+- [ ] Intégrer la pastilles pour commencer à faciliter les connexions avec les autres outils de la suites applicatives aux agents
 - [ ] HUBEE - interopérabilité entre DS et HUBEE (création de télédossier via le front DS à destination des acteurs de HUBEE). DS peut devenir concurrent à service-public.fr *
 - [ ] HUBEE - interopérabilité entre DS et HUBEE(permettre à un acteur HUBEE d'être partie prenante du traitement d'un dossier) *
 
-### Support
+### support
 - [ ] HUBEE - Mutualisation du support entre HUBEE et DS
 
 ### secu
-- [ ] Auth 2FA pour qui veut. Enforcé pour admins / instructeurs en 2024
+- [ ] Auth 2FA pour qui veut. renforcé pour admins / instructeurs en 2024
 
 ### sujet attestation et emails
 - [ ] Nouveau éditeur WYSIWYG pour les attestations et les emails (avec gestion des tags intégrée)** :star:
@@ -53,7 +60,7 @@
 - [ ] redis cache
 - [ ] sidekiq
 
-### sujet open data
+### open data
 - [ ] continuer à améliorer la qualification de nos données :heart: 
 - [ ] Cartographie dynamique des démarches mise en ligne :heart: 
 
@@ -74,26 +81,14 @@
 - [ ] Travailler sur les juridiques ( CGU / FAQ juridique/ accompagner les admins pour etre en conformité avec le RGPD )*
 - [ ] Initier un travail avec PIX pour faciliter le travail d'appropiation de DS
 
-### administrateurs
-
-- [ ] Améliorer l'éditeur des champs **
-- [ ] Améliorer le classement des démarches
-
-### instructeurs
-- [ ] Remontée + de données d'API Entreprise
-- [ ] Améliorer le classement des démarches 
-
 ### amélioration continue 
-
 - [ ] Informer des nouvelles fonctionnalités *******
 
-### stratégiques (des thunes)
+### stratégiques
 - [ ] Terminer les dossiers FTAP (qui prennent en compte les différents modules)
 
-### sujet validité des dossiers
+###  validité des dossiers
 - [ ] Revoir le stockage des valeurs des champs et la notion de validité d'un dossier *** 
-
-- [ ] Intégrer la pastilles pour commencer à faciliter les connexions avec les autres outils de la suites applicatives aux agents
 
 # feuille de route premiers 6 mois 2023 (fait en décembre 2022)
 - Animation DS
@@ -102,7 +97,7 @@
     - [ ] rencontrer davantage les admins/instructeurs
     - [ ] **a faire** pour les usagers
 
-- Gouvernance DS
+- gouvernance DS
     - [ ] **a faire** pas de gros changement avec les ministeres
 
 - Améliorer la qualité des démarches
@@ -149,7 +144,6 @@
   - [ ] résoudre le problème de la fatalité (pas possible de déposer un dossier lorsqu'un usager a un profil particulier qui ne rentre pas dans les cases, et qu'il aimerait l'expliquer à l'instructeur. Champ libre ?)
 
 - Prolonger le travail initié sur la sécurité
-
 - nettoyage (dossiers et usagers)
 
 ## Points à approfondir
