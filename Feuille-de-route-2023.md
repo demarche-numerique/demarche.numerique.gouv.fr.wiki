@@ -2,10 +2,10 @@
 
 ## le top
 ### Le top 5 des fonctionnalités
-- [ ] Informer des nouvelles fonctionnalités (7) (https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/9235)
-- [ ] amélioration de l'attestation (6) (https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/9200)
-- [ ] Finir la refonte du formulaire utilisateur/amélioration UX usager (6)
-- [ ] prendre rdv avec un instructeur depuis DS (5)
+- [ ] [informer des nouvelles fonctionnalités](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/9235) (7 votes)
+- [ ] [amélioration de l'attestation](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/9200) (6)
+- [ ] finir la refonte du formulaire utilisateur/amélioration UX usager (6)
+- [ ] [prendre rdv avec un instructeur depuis DS](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/9236) (5)
 - [ ] permettre d'ajouter le cadre budgetaire (AIFE/Chorus) dans DS / Integrer l'API Chorus Bretagne pour initier les connecteur de remontées d'information avec Chorus (5)
 
 ### Le top features upvotes 
