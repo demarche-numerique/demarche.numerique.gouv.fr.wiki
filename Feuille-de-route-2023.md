@@ -13,7 +13,7 @@
 - [ ] champ tableau
 - [ ] dossier état terminé sans passer par instruction
 - [ ] envoyer plusieurs pjs dans la messageries
-- [ ] renommer les pjs dans les exports en fonction des champs du formulaire 
+- [ ] renommer les pjs dans les exports en fonction des champs du formulaire (Pour les pièces jointes multiples par champ, obliger l'utilisateur à nommer chaque fichier)
 
 ## le détail
 ### usager
