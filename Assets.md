@@ -3,5 +3,5 @@
   * Avec [ImageOptim](https://imageoptim.com/) pour les PNG et JPG. Faire attention à [ne pas supprimer les “optional chunks”](https://github.com/betagouv/beta.gouv.fr/pull/505#pullrequestreview-23937817), pour tous les formats d'images (à configurer dans ImageOptim)
 
 ## Logo
-- Version [SVG](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/assets/150279/8c77e6fc-6905-448d-ba56-db2c155f8b23)
-- Version [PNG transparent](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/assets/150279/625ebe11-638d-4681-a0a9-6305a5a0d07f)
+- Version [SVG](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/assets/150279/51f36b92-675c-46bb-9d9d-1be8df1adcd2)
+- Version [PNG transparent](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/assets/150279/c30b0df9-56ad-4c08-9760-22f34ab5054c)
