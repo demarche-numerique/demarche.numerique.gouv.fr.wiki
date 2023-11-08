@@ -95,10 +95,11 @@
     - [x] rassembler physiquement au premier trimestre 2023 les différents acteurs (admin, instructeurs, usagers, contributeurs, equipe coeur)
     - [x] contributeurs : faire avancer un sujet (sso par exemple) où ce sont les contributeurs qui sont moteurs
     - [ ] rencontrer davantage les admins/instructeurs
-    - [ ] **a faire** pour les usagers
+    - [x] **a faire** pour les usagers
 
 - gouvernance DS
-    - [ ] **a faire** pas de gros changement avec les ministeres
+    - [-] **a faire** pas de gros changement avec les ministeres
+       - bilateral en cours par Philippe
 
 - Améliorer la qualité des démarches
     - [x] Package Demarches de qualité
@@ -109,10 +110,10 @@
 
 - Améliorer l'expérience instructeur
   - [ ] informer des nouvelles fonctionnalités 
-  - [ ] etq instructeur, envoyer les dossiers par lots aux experts invités
+  - [-] etq instructeur, envoyer les dossiers par lots aux experts invités
   - [X] permettre aux instructeurs de rerouter les dossiers
   - [ ] interface instructeur
-  - [-] SVA/SVR
+  - [X] SVA/SVR
   - [ ] canal messagerie usager-instructeur (repondre a un mail par un mail)
   - [ ] permettre la modification et la soumission d'un dossier par un instructeur pour le compte d'un utilisateur avec son autorisation
 
