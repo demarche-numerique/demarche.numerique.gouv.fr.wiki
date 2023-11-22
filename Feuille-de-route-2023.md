@@ -2,7 +2,7 @@
 
 ## le top
 ### Le top 5 des fonctionnalités
-- [ ] [informer des nouvelles fonctionnalités](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/9235) (7 votes)
+- [x] [informer des nouvelles fonctionnalités](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/9235) (7 votes)
 - [ ] [amélioration de l'attestation](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/9200) (6)
 - [ ] finir la refonte du formulaire utilisateur/amélioration UX usager (6)
 - [ ] [prendre rdv avec un instructeur depuis DS](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/9236) (5)
