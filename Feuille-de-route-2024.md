@@ -30,9 +30,9 @@ Faciliter la vie des citoyens
 - modif dossier par instructeur
 - prise de rdv
 - traitement automatisé des PJ
+- accusé lecture
 
 ## Semestre 2 ?
-- acculé lecture
 - signer PDF
 - améliorer éditeur
 - sms
