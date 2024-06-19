@@ -23,16 +23,17 @@ Faciliter la vie des citoyens
 # Feuille de route 2024
 
 ## Semestre 1
-
 - Affichage PJ côté instructeur
 - Conditions avant dépôt
-- label sur dossiers
-- modif dossier par instructeur
-- prise de rdv
 - traitement automatisé des PJ
 - accusé lecture
 - améliorer éditeur
 
 ## Semestre 2 ?
+- modif dossier par instructeur
+- label sur dossiers
+- prise de rdv
+
+## annexes
 - signer PDF
 - sms
