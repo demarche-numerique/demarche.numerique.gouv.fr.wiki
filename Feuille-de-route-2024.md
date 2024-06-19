@@ -31,8 +31,8 @@ Faciliter la vie des citoyens
 - prise de rdv
 - traitement automatisé des PJ
 - accusé lecture
+- améliorer éditeur
 
 ## Semestre 2 ?
 - signer PDF
-- améliorer éditeur
 - sms
