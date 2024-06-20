@@ -38,7 +38,7 @@ TODO - a prioriser/cadrer et/ou repousser a 2025 :
 - documenter comment faire des stats (permettre aux administrations qui souhaitent faire du reporting/stats de cabler un superset ac leurs demarche)
 - conditionel – sur les sections (permettre aux administrateur de conditionné tous les champs d'une section en 1 seul endroit)
 - open data (sortir de la donnée des types de champs de DS afin de la mettre a dispo pour de la data science / ia)
-- label sur dossiers (cible etant : 1. permettre de la validation hierarchique / 2. utiliser les labels pour d'autres status)
+- label sur dossiers (cible etant : 1. permettre de la validation hierarchique / 2. utiliser les labels pour d'autres status / 3. équivalent aux post-it)
 - clippy, l'assistant pour l'éditeur de champs afin d'aider les administrateurs a construire des formulaire simple et sans redondance
 - personnaliser les mail sortant de ds (donc ajouter un minimum d'info personnelle sans pour autant leaker de la data et se faire retoquer par le RSSI)
 - refonte interface instructeur (donc digerer et agir sur les ITWs administrateur de notre UX)
@@ -48,7 +48,6 @@ TODO - a prioriser/cadrer et/ou repousser a 2025 :
 - prise de rdv
 
 ## annexes
-- signer PDF
 - sms -> **on a decidé d'abandonnée l'idée**
 
 
