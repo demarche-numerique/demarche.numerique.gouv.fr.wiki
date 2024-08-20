@@ -27,7 +27,7 @@ Cette liste recense [[tous les outils numériques utilisés|Outils]] pour dével
 - [Feuille de route 2024](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/wiki/Feuille-de-route-2024)
 - [Documentation du produit](https://doc.demarches-simplifiees.fr/)
   - [[Utilisation de GitBook]]
-- [Aide et FAQ du produit](https://faq.demarches-simplifiees.fr/)
+- [Aide et FAQ du produit](https://www.demarches-simplifiees.fr/faq)
 - [[Support client|Utilisation de HelpScout]]
 - [[Question fréquentes des administrateurs]]
 - [[Bonnes pratiques pour la création de démarches]]
