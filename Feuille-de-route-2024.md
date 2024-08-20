@@ -29,7 +29,7 @@ In progress :
 - [ ] export (plus de liberté / personnalisation sur les exports), @krichtof est dessus
 - [ ] modif dossier par instructeur, @tchak est dessus
 - [ ] filtrer les sous champs (ETQ instructeur, pouvoir filtrer les dossiers par les info d'un champs de type SIRET, mais en cherchant sur la réponse API entreprise), @mfo a fait un bébé POC
-- [ ] stop spam (assurer le COI, eviter la saisie de mail avec des typos, cleaner la db de la bad data), @mfo est dessus
+- [ ] stop spam (assurer le COI, eviter la saisie de mail avec des typos, cleaner la db de la bad data), @lisa-durand est dessus
 
 TODO - a prioriser/cadrer et/ou repousser a 2025 :
 
