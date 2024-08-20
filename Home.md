@@ -6,8 +6,8 @@ Une bonne partie de l'équipe travaille à distance.
 
 # 🧑‍💼 Réunions
 
-- [[Réunion de triage, priorisation et rétro]], un mardi toutes les 2 semaines à 16 h 30
-- [[Stand-ups]], tous les jours à 16 h 30
+- [[Réunion de triage, priorisation et rétro]], tous les jeudis à 15h
+- [[Stand-ups]], tous les jours à 11h45 (sauf le jeudi)
 
 # 🛠 Outils
 
@@ -24,7 +24,7 @@ Cette liste recense [[tous les outils numériques utilisés|Outils]] pour dével
 
 ## 📚 Documentation et support client
 
-- [[Feuille de route]]
+- [Feuille de route 2024](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/wiki/Feuille-de-route-2024)
 - [Documentation du produit](https://doc.demarches-simplifiees.fr/)
   - [[Utilisation de GitBook]]
 - [Aide et FAQ du produit](https://faq.demarches-simplifiees.fr/)
@@ -45,7 +45,6 @@ Cette liste recense [[tous les outils numériques utilisés|Outils]] pour dével
 
 - [Outils pour les emails](Emails) : transactionnels, newsletters, etc.
 - [[Outils pour la croissance]]
-- [[Utilisation de Pipedrive]]
 
 # 🗂 Métier
 
