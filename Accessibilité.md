@@ -1,4 +1,7 @@
 # En général
+
+* [Déclaration d'accessibilité de demarches-simplifiees.fr](https://www.demarches-simplifiees.fr/declaration-accessibilite)
+
 ## Référentiels
 * https://www.numerique.gouv.fr/publications/rgaa-accessibilite/
 * http://references.modernisation.gouv.fr/cerfa-numerique
