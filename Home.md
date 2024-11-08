@@ -9,6 +9,8 @@ Une bonne partie de l'équipe travaille à distance.
 - [[Réunion de triage, priorisation et rétro]], tous les jeudis à 15h
 - [[Stand-ups]], tous les jours à 11h45 (sauf le jeudi)
 
+Nous avons rédigé des [[accords de groupe]] que l'on tente de suivre à chacune de nos réunions.
+
 # 🛠 Outils
 
 Cette liste recense [[tous les outils numériques utilisés|Outils]] pour développer demarches-simplifiees.fr.
