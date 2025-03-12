@@ -1,0 +1,22 @@
+ETQ operateur, je veux migrer de helpscout à crisp	100
+Ne pas remplacer les pièces jointes à l'ajout de pièces dans la messagerie	100
+[ETQ instructeur, je souhaite que le retour a la ligne soit respecté dans : le message d'inéligibilité, motivation et avis externe](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11326)	100
+[ETQ instructeur je veux connaitre la date de publication de la démarche](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11323)	100
+[ETQ DS, catégoriser et interroger les usagers sur leurs besoins et leurs difficultés dans DS](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11431)	14
+[ETQ instructeur je peux clôturer un dossier instruit hors DS (avec un nouvel état)](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11428)	14
+[Pouvoir borner les champs date et les champs nombre](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11433)	12
+[ETQ usager je souhaite ne pas dire deux fois mon identité, voir pas dutout la dire](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11349)	12
+[ETQ admin, je peux dupliquer un champ ou un bloc de champ](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11315)	12
+[ETQ instructeur, je veux pouvoir exporter via une selection multiple les dossiers](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11321)	11
+[ETQ instructeur, j'aimerais editer une attestion avant de l'envoyer](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11319)	11
+[[EN PAUSE] ETQ usager, je veux identifier clairement les alternatives de connexion proposées (via FranceConnect, via ProConnect, ou via un compte DS)](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/10917)	11
+[ETQ admin je peux paraméttrer les champs sous forme de tableaux](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/8256)	11
+[ETQ usager, personnalisation de la liste des dossiers (SIRET, nom de l'entreprise etc..)](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11327)	9
+[ETQ Admin, je veux configurer des parties conditionnelles dans l'attestation](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11427)	8
+[ETQ administrateur, je souhaite pouvoir configurer le type de pj, le nombre et la taille.](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11316)	8
+[ETQ instructeur, je peux envoyer un mail via une selection multiple](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11322)	7
+[ETQ Administrateur, je veux conditionner sur les colonnes d un champ complexe (ex: SIRET)](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11435)	6
+[Valider les annotations privées lors de l'instruction des dossiers](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11432)	6
+[ETQ administrateur, je peux adapter le logo de l'attestation par groupe d'instructeur](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11320)	6
+[ETQ Administrateur, je veux configurer une attestation de refus](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11429)	4
+[ETQ Administrateur, je veux pouvoir organiser le formulaire sur plusieurs pages](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11434)	0
