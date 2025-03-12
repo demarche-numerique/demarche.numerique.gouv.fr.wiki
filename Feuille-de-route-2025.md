@@ -1,3 +1,20 @@
+**Pour engagement : **
+- FC V2 ;
+- remontée de données via API ;
+- sous réserve de financements : IA.
+
+**Reconduite 2024 :**
+- Agent connect
+- Refonte instructeur 
+- DNLUF 
+- Champ API 
+- Conditionnel section 
+- Personnaliser id des dossiers
+- Personnification mail
+- Signer les pdf
+
+**Besoins utilisateurs et demande équipe : **
+
 ETQ operateur, je veux migrer de helpscout à crisp	100
 
 Ne pas remplacer les pièces jointes à l'ajout de pièces dans la messagerie	100
