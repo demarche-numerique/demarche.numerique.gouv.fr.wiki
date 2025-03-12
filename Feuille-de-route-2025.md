@@ -1,4 +1,4 @@
-**Pour engagement : **
+**Pour engagement :**
 - FC V2 ;
 - remontée de données via API ;
 - sous réserve de financements : IA.
@@ -13,7 +13,7 @@
 - Personnification mail
 - Signer les pdf
 
-**Besoins utilisateurs et demande équipe : **
+**Besoins utilisateurs et demande équipe :**
 
 ETQ operateur, je veux migrer de helpscout à crisp	100
 
