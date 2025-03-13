@@ -5,13 +5,14 @@
 
 **Reconduite 2024 :**
 - Agent connect
-- Refonte instructeur 
-- DNLUF 
+- Refonte tableau de bord instructeur 
+- DNLUF interne
 - Champ API 
-- Conditionnel section 
-- Personnaliser id des dossiers
+- Conditionnel sur les section 
+- Personnaliser les ids des dossiers
 - Personnification mail
 - Signer les pdf
+- ETQ instructeur, je peux modifier le dossier d'un usager
 
 **Besoins utilisateurs et demande équipe :**
 
