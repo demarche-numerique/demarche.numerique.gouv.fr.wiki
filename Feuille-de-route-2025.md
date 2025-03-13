@@ -23,15 +23,17 @@ Ne pas remplacer les pièces jointes à l'ajout de pièces dans la messagerie	10
 
 [ETQ instructeur je veux connaitre la date de publication de la démarche](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11323)	100
 
+[ETQ instructeur, je souhaite pouvoir demander un avis d'expert via les actions multiples #9609](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/9609)
+
 [ETQ DS, catégoriser et interroger les usagers sur leurs besoins et leurs difficultés dans DS](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11431)	14
 
 [ETQ instructeur je peux clôturer un dossier instruit hors DS (avec un nouvel état)](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11428)	14
 
-[Pouvoir borner les champs date et les champs nombre](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11433)	12
+[ETQ administratur, Pouvoir borner les champs date et les champs nombre](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11433)	12
 
 [ETQ usager je souhaite ne pas dire deux fois mon identité, voir pas dutout la dire](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11349)	12
 
-[ETQ admin, je peux dupliquer un champ ou un bloc de champ](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11315)	12
+[ETQ administratur, je peux dupliquer un champ ou un bloc de champ](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11315)	12
 
 [ETQ instructeur, je veux pouvoir exporter via une selection multiple les dossiers](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11321)	11
 
