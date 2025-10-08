@@ -1,7 +1,8 @@
 # sujet structurant
+
 - [ ] a11y, passer les audits (cible 100%) sur les 5 démarches critiques de la culture
 - [ ] a11y, des pdfs : tous les pdf sur le nouveaux systeme
-- [ ] pref a décliner, a cadrer, cibler
+- [ ] perf (anticipation de doublement de traffic) : donc sujet a cadrer/cibler
 - [ ] support, sur des grosses démarches, aiguiller le support crisp sur les administrations
 - [ ] 2ddoc : API meublé, 1.2m de dossier théorique
 
