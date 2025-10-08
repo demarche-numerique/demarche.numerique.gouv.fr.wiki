@@ -1,19 +1,23 @@
 **Pour engagement :**
 - [x] FC V2 ;
 - [x] remontée de données via API ;
- - [ ] "resterait" a se connecter aux API particulier, qui n'est pas une mince affaire.
+  - [ ] "resterait" a se connecter aux API particulier, qui n'est pas une mince affaire.
 - [x] sous réserve de financements : IA.
- - [ ] côté financement OK
- - [ ] Coté tech, ca avance doucement
+  - [ ] côté financement OK
+  - [ ] Coté tech, ca avance doucement
 
 **Reconduite 2024 :**
-- [ ] Agent connect : refonte du design et de tous les boutons
+- [ ] a11y. Côté usager
+- [ ] Agent connect : refonte du design et de tous les boutons : 
 - [ ] Refonte tableau de bord instructeur 
-- [ ] DNLUF interne
-- Champ API 
-- Conditionnel sur les section 
-- Personnaliser les ids des dossiers
-- Personnification mail
+  - [x] notif
+  - [ ] filtres : en cours
+  - [x] actions en masses : demande d'expert, envoie de message en masse
+- [ ] DNLUF interne (retrouver et ressugerer de la saisie usager entre dossier)
+- [ ] Conditionnel sur les section : en cours, deux propositions d'implem, les gros cerveaux y sont dessus
+- [ ] Personnaliser les ids des dossiers : a reconduire, encore et encore
+- [ ] Personnification mail : a discuter avec le RSSI car les mails sont considérés comme un canal clair (non chiffré). Or mettre de la donnée privée ds les mails, c'est faire un compromis UX/Secu. 
+  - [ ] une approche serait de faire marche arriere sur les mails custom, pr ne pas permettre d'y mettre des infos custom.
 - Signer les pdf
 - ETQ instructeur, je peux modifier le dossier d'un usager
 
