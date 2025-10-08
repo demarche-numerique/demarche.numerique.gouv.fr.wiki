@@ -1,12 +1,15 @@
 **Pour engagement :**
-- FC V2 ;
-- remontée de données via API ;
-- sous réserve de financements : IA.
+- [x] FC V2 ;
+- [x] remontée de données via API ;
+ - [ ] "resterait" a se connecter aux API particulier, qui n'est pas une mince affaire.
+- [x] sous réserve de financements : IA.
+ - [ ] côté financement OK
+ - [ ] Coté tech, ca avance doucement
 
 **Reconduite 2024 :**
-- Agent connect
-- Refonte tableau de bord instructeur 
-- DNLUF interne
+- [ ] Agent connect : refonte du design et de tous les boutons
+- [ ] Refonte tableau de bord instructeur 
+- [ ] DNLUF interne
 - Champ API 
 - Conditionnel sur les section 
 - Personnaliser les ids des dossiers
