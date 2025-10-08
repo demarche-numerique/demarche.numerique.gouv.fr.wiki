@@ -1,10 +1,14 @@
-**Pour engagement :**
+# sujet structurant
 - [ ] a11y, passer les audits (cible 100%) sur les 5 démarches critiques de la culture
+- [ ] a11y, des pdfs : tous les pdf sur le nouveaux systeme
+- [ ] pref a décliner, a cadrer, cibler
+- [ ] support, sur des grosses démarches, aiguiller le support crisp sur les administrations
+- [ ] 2ddoc : API meublé, 1.2m de dossier théorique
+
+# nice to have
 
 - [ ] [ETQ admin je peux paramétrer les champs sous forme de grille](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/8256)	11
 - [ ] [ETQ admin je peux paramétrer les champs sous forme de tableaux]
-
-
 - [x] remontée de données via API ;
   - [ ] metriques de success du champ referentiel externe
   - [ ] introspection des API entreprise/particulier afin de gerer le flux des nouveaux endpoints
@@ -12,7 +16,6 @@
 - [x] sous réserve de financements : IA.
   - [ ] tech, ca avance doucement
   - [ ] analyse des PJs (quid de notre positionnement concernant la startup d'analyze de donnée)
-  - [ ] 2ddoc : API meublé, 1.2m de dossier théorique
   - [ ] DNLUF interne (retrouver et ressugerer de la saisie usager entre dossier)
      - [ ] quid d'agent connect, 30% sont des démarches internes
 
@@ -20,7 +23,6 @@
 - [ ] Personnaliser les ids des dossiers : a reconduire, encore et encore (il a fait des petits)
   - [ ] [ETQ usager, personnalisation de la liste des dossiers (SIRET, nom de l'entreprise etc..)](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11327)	9 : en cours
 
-- [ ] a11y des pdfs
 - [ ] ETQ instructeur, je peux modifier le dossier d'un usager
 - [ ] ETQ instructeur, je veux pouvoir modifier le propriétaire du dossier
 - [ ] Ne pas remplacer les pièces jointes à l'ajout de pièces dans la messagerie (voir avec le nouveau composant d'upload)
