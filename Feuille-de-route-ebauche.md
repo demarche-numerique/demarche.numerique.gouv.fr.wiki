@@ -1,10 +1,14 @@
 # sujet structurant
 
-- [ ] a11y, passer les audits (cible 100%) sur les 5 démarches critiques de la culture
-- [ ] a11y, des pdfs : tous les pdf sur le nouveaux systeme
-- [ ] perf (anticipation de doublement de traffic) : donc sujet a cadrer/cibler
-- [ ] support, sur des grosses démarches, aiguiller le support crisp sur les administrations
-- [ ] 2ddoc : API meublé, 1.2m de dossier théorique
+- [ ] a11y: passer les audits (cible 100%) sur les 5 démarches critiques de la culture
+- [ ] a11y: des pdfs : tous les pdf sur le nouveaux systeme
+- [ ] perf: (anticipation de doublement de traffic) : donc sujet a cadrer/cibler
+- [ ] support: sur des grosses démarches, aiguiller le support crisp sur les administrations
+- [ ] 2ddoc: API meublé, 1.2m de dossier théorique
+
+# Questions structurantes
+- [ ] routage: granularité des communes à clarifier avec API Meublé.
+- [ ] routage et refonte de Hubee. Discuter de leurs besoin fonctionnels et de nos réponses
 
 # nice to have
 
@@ -46,3 +50,12 @@
 
 A reporter sur la prochaine roadmap
 - [ ] [ETQ Administrateur, je veux pouvoir organiser le formulaire sur plusieurs pages](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11434)	14
+
+
+- [ ] ETQ administrateur, réorganisation des tuiles de l’écran de la démarche (cf. valoriser la tuile « Prise de RDV »)
+- [ ] ETQ instructeur, je peux visualiser les PJs dès le tableau-liste des dossiers
+- [ ] ETQ instructeur, je peux redimensionner les colonnes du tableau-liste des dossiers (les données sont tronquées si ça dépasse)
+- [ ] ETQ instructeur, sur la page Dossier, je peux voir tous les autres dossiers déposés par ce demandeur
+- [ ] ETQ administrateur – on ne propose plus les types de champs « Civilité » et « Oui/Non »
+- [ ] ETQ administrateur, je peux personnaliser en masse les informations de contact par groupe de routage
+- [ ] ETQ instructeur, je peux envoyer plusieurs dossiers en masse à un (ou plusieurs ?) autre(s) instructeur(s)
