@@ -7,8 +7,9 @@
 - [ ] 2ddoc: API meublé, 1.2m de dossier théorique
 
 # Questions structurantes
-- [ ] routage: granularité des communes à clarifier avec API Meublé.
-- [ ] routage et refonte de Hubee. Discuter de leurs besoin fonctionnels et de nos réponses
+- [ ] RDV anef/defenseur/prefecture du droit concernant les démarches de demande de titre de séjour
+- [ ] routage granularité des communes à clarifier avec API Meublé.
+- [ ] routage et refonte de Hubee. Discuter de leurs besoin fonctionnels et de nos réponses possible
 
 # nice to have
 
@@ -59,3 +60,5 @@ A reporter sur la prochaine roadmap
 - [ ] ETQ administrateur – on ne propose plus les types de champs « Civilité » et « Oui/Non »
 - [ ] ETQ administrateur, je peux personnaliser en masse les informations de contact par groupe de routage
 - [ ] ETQ instructeur, je peux envoyer plusieurs dossiers en masse à un (ou plusieurs ?) autre(s) instructeur(s)
+
+- [ ] ETQ admin je veux pouvoir router de prefecture vers mes sous pref
