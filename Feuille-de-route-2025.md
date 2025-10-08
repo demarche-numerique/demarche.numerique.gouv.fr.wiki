@@ -3,23 +3,23 @@
 - [x] remontée de données via API ;
   - [ ] "resterait" a se connecter aux API particulier, qui n'est pas une mince affaire.
 - [x] sous réserve de financements : IA.
-  - [ ] côté financement OK
-  - [ ] Coté tech, ca avance doucement
+  - [ ] financement OK
+  - [ ] tech, ca avance doucement
 
 **Reconduite 2024 :**
-- [ ] a11y. Côté usager
+- [ ] a11y. Côté usager, ça avance. Je crois qu'on est a pas loin de 77% sur un audit externe, en interne plutot 90%.
 - [ ] Agent connect : refonte du design et de tous les boutons : 
 - [ ] Refonte tableau de bord instructeur 
-  - [x] notif
-  - [ ] filtres : en cours
+  - [x] notif : reste des sujets de perf
   - [x] actions en masses : demande d'expert, envoie de message en masse
+  - [ ] filtres : en cours
 - [ ] DNLUF interne (retrouver et ressugerer de la saisie usager entre dossier)
-- [ ] Conditionnel sur les section : en cours, deux propositions d'implem, les gros cerveaux y sont dessus
+- [ ] Conditionnel sur les section : en cours, deux propositions d'implem, des cerveaux sont dessus
 - [ ] Personnaliser les ids des dossiers : a reconduire, encore et encore
 - [ ] Personnification mail : a discuter avec le RSSI car les mails sont considérés comme un canal clair (non chiffré). Or mettre de la donnée privée ds les mails, c'est faire un compromis UX/Secu. 
   - [ ] une approche serait de faire marche arriere sur les mails custom, pr ne pas permettre d'y mettre des infos custom.
-- Signer les pdf
-- ETQ instructeur, je peux modifier le dossier d'un usager
+- [ ] Signer les pdf : sujet de canaliser la fraude. Arrive 10x par an (pas hyper motivé donc). Par contre ca ouvre des portes à des demarches qui demandent un acte officiel. P-e un axe stratégique. Si on veut avancer : trouver un client / sponsor ? 
+- [ ] ETQ instructeur, je peux modifier le dossier d'un usager
 
 **Besoins utilisateurs et demande équipe :**
 
