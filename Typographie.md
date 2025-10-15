@@ -3,6 +3,8 @@
 - Signes de ponctuations précédés par une espace insécable et suivis par une espace simple : `:`, `;`, `?`, `!`
 - Signes de ponctuations suivis par une espace : `,`, `.`, `…`
 - Points de suspension : utiliser `…` et pas `...`
+  * Les points de suspension vont par trois, sans espace entre chaque point. Il n’y a pas d’espacement avant ce signe, mais un espacement après, sauf s’il est suivi d’une virgule, d’un point d’interrogation ou d’un point d’exclamation. Les points de suspension peuvent aussi se combiner avec d’autres signes de ponctuation. Ils sont suivis d’une minuscule ou d’une majuscule, selon qu’ils terminent la phrase ou non. ([ici](https://vitrinelinguistique.oqlf.gouv.qc.ca/23395/la-ponctuation/points-de-suspension/generalites-sur-les-points-de-suspension))
+
 - Utiliser des guillemets français (`«»`) et pas des guillemets anglais (`“”`) ou des guillemets droits (`""`)
   * le guillemet ouvrant est suivi par une espace insécable, tandis que le guillemet fermant est précédé par une espace insécable
     > « Comment est votre blanquette ? »
