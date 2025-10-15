@@ -46,7 +46,7 @@
 - [ ] [ETQ Admin, je veux configurer des parties conditionnelles dans l'attestation et mails](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11427)	8
 7
 - [ ] [ETQ Administrateur, je veux pouvoir organiser le formulaire sur plusieurs pages](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11434)	14
-- [ ] ETQ admin je veux pouvoir router de prefecture vers mes sous pref
+- [ ] [ETQ admin je veux pouvoir router de l'adresse ou la commune vers les sous préfectures](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/12196)
 - [ ] ETQ administrateur, réorganisation des tuiles de l’écran de la démarche (cf. valoriser la tuile « Prise de RDV »)
 - [ ] ETQ instructeur, je peux visualiser les PJs dès le tableau-liste des dossiers
 - [ ] ETQ instructeur, je peux redimensionner les colonnes du tableau-liste des dossiers (les données sont tronquées si ça dépasse)
