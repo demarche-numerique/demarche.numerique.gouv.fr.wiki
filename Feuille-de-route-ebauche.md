@@ -1,6 +1,6 @@
 # Les engagements qu'on a pris, qu'on doit faire, parcequ'on est payé pour ça
 
-- [ ] a11y: passer les audits (cible 100%) sur les 5 démarches critiques de la culture
+- [x] a11y: passer les audits (cible 100%) sur les 5 démarches critiques de la culture
 - [ ] a11y: des pdfs : tous les pdf sur le nouveaux systeme
 - [ ] a11y: interface instructeur
 - [ ] perf: (anticipation de doublement de traffic) : donc sujet a cadrer/cibler
