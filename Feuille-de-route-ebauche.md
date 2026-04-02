@@ -1,20 +1,27 @@
 # Les engagements qu'on a pris, qu'on doit faire, parcequ'on est payé pour ça
 
 - [x] a11y: passer les audits (cible 100%) sur les 5 démarches critiques de la culture
-- [ ] a11y: des pdfs : tous les pdf sur le nouveaux systeme
 - [ ] a11y: interface instructeur
-- [ ] perf: (anticipation de doublement de traffic) : donc sujet a cadrer/cibler
-- [ ] support: sur des grosses démarches, aiguiller le support crisp sur les administrations
-- [ ] 2ddoc: API meublé, 1.2m de dossier théorique
-- [ ] Simpliscore : IA.
-- [ ] Référentiel Parcelles Graphique
-- [ ] [Valider les annotations privées lors de l'instruction des dossiers](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11432)	6
+- [ ] perf: (anticipation de doublement de trafic) : donc sujet a cadrer/cibler
+- [ ] 2ddoc: API meublés, 1.2m de dossier théorique à partir d'octobre 2026
+- [x] Simpliscore : IA : 
+- [x] Référentiel Parcelles Graphique
+- [x] [Valider les annotations privées lors de l'instruction des dossiers](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11432)	
 
 
-# Questions structurantes
-- [ ] RDV anef/defenseur/prefecture du droit concernant les démarches de demande de titre de séjour
-- [ ] routage granularité des communes à clarifier avec API Meublé.
+# en cours
+- [ ] Conditionnel sur les section : en cours, deux propositions d'implem, des cerveaux sont dessus
+- [ ] ETQ instructeur, je peux modifier le dossier d'un usager
+- [ ] [ETQ usager je souhaite ne pas dire deux fois mon identité, voir pas dutout la dire](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11349)	12 : en cours lors des points UX
+- [ ] [ETQ usager, personnalisation de la liste des dossiers (SIRET, nom de l'entreprise etc..)]
+- [ ] [ETQ Administrateur, je veux conditionner sur les colonnes d un champ complexe (ex: SIRET)](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11435)	6
+- [ ] a11y: des pdfs : tous les pdf sur le nouveaux systeme
+
+
+# Questions structurantes en attente financements
+- [ ] routage granularité des communes à clarifier auprès des acteurs intéressés DGFIP, DILA, DGE
 - [ ] routage et refonte de Hubee. Discuter de leurs besoin fonctionnels et de nos réponses possible
+
 
 # important 
 - [ ] instructeur: ETQ instructeur, sur la page Dossier, je peux voir tous les autres dossiers déposés par ce demandeur
@@ -23,6 +30,7 @@
 - [ ] support: ETQ instructeur je peux envoyer plusieurs dossiers en masse à un (ou plusieurs ?) autre(s) instructeur(s)
 
 # Frigo/Glaciale/Cold storage
+- [ ] support: sur des grosses démarches, aiguiller le support crisp sur les administrations
 - [ ] [ETQ admin je peux paramétrer les champs sous forme de grille](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/8256)	11
 - [ ] [ETQ admin je peux paramétrer les champs sous forme de tableaux]
 - [x] remontée de données via API ;
@@ -54,10 +62,4 @@
 - [ ] ETQ administrateur, je peux personnaliser en masse les informations de contact par groupe de routage
 - [ ] [ETQ administrateur, je peux adapter le logo de l'attestation par groupe d'instructeur](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11320)	6
 
-# en cours
-- [ ] Conditionnel sur les section : en cours, deux propositions d'implem, des cerveaux sont dessus
-- [ ] ETQ instructeur, je peux modifier le dossier d'un usager
-- [ ] [ETQ usager je souhaite ne pas dire deux fois mon identité, voir pas dutout la dire](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11349)	12 : en cours lors des points UX
-- [ ] [ETQ usager, personnalisation de la liste des dossiers (SIRET, nom de l'entreprise etc..)]
-- [ ] [ETQ Administrateur, je veux conditionner sur les colonnes d un champ complexe (ex: SIRET)](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11435)	6
 
