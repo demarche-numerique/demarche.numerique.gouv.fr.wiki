@@ -1,3 +1,6 @@
+# en cours
+
+
 # Les engagements qu'on a pris, qu'on doit faire, parcequ'on est payé pour ça
 
 - [x] a11y: passer les audits (cible 100%) sur les 5 démarches critiques de la culture
@@ -7,20 +10,32 @@
 - [x] Simpliscore : IA : 
 - [x] Référentiel Parcelles Graphique
 - [x] [Valider les annotations privées lors de l'instruction des dossiers](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11432)	
+- [ ] a11y: des pdfs : tous les pdf sur le nouveaux systeme
+- [ ] Intégration GRIST
+- [ ] Connexion AMI
 
 
-# en cours
+
+-----
+- [ ] Champ tableau : 15/16.
+- [ ] cadrer et explorer le DLNUF interne
+- [ ] Supprimer la page d'identification / Lisa+ Paul. 14/16
+- [ ]  Marlène : combiner des et/ou dans le conditionnel 16/16
+- [ ]  ETQ usager, permettre d'ajouter un commentaire lié à un souci dans la complétude / Simon  / Eric 16/16
+- [ ]  Mieux suivre la création des démarches  : Christophe  14/16
+- [ ]  Redouane : : ETQ admin que je puisse voir les démarches de mon organisation. 16/16
+- [ ]  Annuaire : Mieux orienter les usagers  16/16
+---
 - [ ] Conditionnel sur les section : en cours, deux propositions d'implem, des cerveaux sont dessus
 - [ ] ETQ instructeur, je peux modifier le dossier d'un usager
-- [ ] [ETQ usager je souhaite ne pas dire deux fois mon identité, voir pas dutout la dire](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11349)	12 : en cours lors des points UX
+- [ ] [ETQ usager je souhaite ne pas dire deux fois mon identité, voire pas dutout la dire](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11349)	12 : en cours lors des points UX
 - [ ] [ETQ usager, personnalisation de la liste des dossiers (SIRET, nom de l'entreprise etc..)]
 - [ ] [ETQ Administrateur, je veux conditionner sur les colonnes d un champ complexe (ex: SIRET)](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11435)	6
-- [ ] a11y: des pdfs : tous les pdf sur le nouveaux systeme
-
 
 # Questions structurantes en attente financements
 - [ ] routage granularité des communes à clarifier auprès des acteurs intéressés DGFIP, DILA, DGE
 - [ ] routage et refonte de Hubee. Discuter de leurs besoin fonctionnels et de nos réponses possible
+- [ ] Amélioration de la vue des experts (demande du Ministère de la Culture).
 
 
 # important 
@@ -29,7 +44,11 @@
 - [ ] usager: espace usager: evolution
 - [ ] support: ETQ instructeur je peux envoyer plusieurs dossiers en masse à un (ou plusieurs ?) autre(s) instructeur(s)
 
+
 # Frigo/Glaciale/Cold storage
+-> Critères éligibilité - Kevin
+-> Prise en main de l'API graphql et découvrabilité : Colin / Mathieu 11/16
+
 - [ ] support: sur des grosses démarches, aiguiller le support crisp sur les administrations
 - [ ] [ETQ admin je peux paramétrer les champs sous forme de grille](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/8256)	11
 - [ ] [ETQ admin je peux paramétrer les champs sous forme de tableaux]
