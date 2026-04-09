@@ -25,24 +25,26 @@
 - [ ] Cadrer et explorer le DLNUF interne.
 - [ ] Mieux suivre la création des démarches  14/16
 
----
+----
 - [ ] Conditionnel sur les section : en cours, deux propositions d'implem, des cerveaux sont dessus
 - [ ] ETQ instructeur, je peux modifier le dossier d'un usager
 - [ ] [ETQ usager je souhaite ne pas dire deux fois mon identité, voire pas dutout la dire](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11349)	12 : en cours lors des points UX
 - [ ] [ETQ usager, personnalisation de la liste des dossiers (SIRET, nom de l'entreprise etc..)]
 - [ ] [ETQ Administrateur, je veux conditionner sur les colonnes d un champ complexe (ex: SIRET)](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11435)	6
 
-# Questions structurantes en attente financements
-- [ ] routage granularité des communes à clarifier auprès des acteurs intéressés DGFIP, DILA, DGE
-- [ ] routage et refonte de Hubee. Discuter de leurs besoin fonctionnels et de nos réponses possible
-- [ ] Amélioration de la vue des experts (demande du Ministère de la Culture).
-
-
 # important 
 - [ ] instructeur: ETQ instructeur, sur la page Dossier, je peux voir tous les autres dossiers déposés par ce demandeur
 - [ ] support: ETQ instructeur, je veux pouvoir modifier le propriétaire du dossier
 - [ ] usager: espace usager: evolution
 - [ ] support: ETQ instructeur je peux envoyer plusieurs dossiers en masse à un (ou plusieurs ?) autre(s) instructeur(s)
+
+# Questions structurantes en attente financements
+- [ ] routage granularité des communes à clarifier auprès des acteurs intéressés DGFIP, DILA, DGE
+- [ ] Amélioration de la vue des experts (demande du Ministère de la Culture).
+- [ ] Faciliter et accéléer l'instruction (éligibilité).
+
+
+
 
 
 # Frigo/Glaciale/Cold storage
