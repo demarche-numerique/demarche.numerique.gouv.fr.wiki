@@ -5,26 +5,26 @@
 
 - [x] a11y: passer les audits (cible 100%) sur les 5 démarches critiques de la culture
 - [ ] a11y: interface instructeur
+- [ ] a11y: des pdfs : tous les pdf sur le nouveaux systeme
 - [ ] perf: (anticipation de doublement de trafic) : donc sujet a cadrer/cibler
 - [ ] 2ddoc: API meublés, 1.2m de dossier théorique à partir d'octobre 2026
 - [x] Simpliscore : IA : 
 - [x] Référentiel Parcelles Graphique
 - [x] [Valider les annotations privées lors de l'instruction des dossiers](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11432)	
-- [ ] a11y: des pdfs : tous les pdf sur le nouveaux systeme
 - [ ] Intégration GRIST
 - [ ] Connexion AMI
-
-
+- [ ] Sécu : Amélioration de la résilience (2nde zone).
 
 -----
-- [ ] Champ tableau : 15/16.
-- [ ] cadrer et explorer le DLNUF interne
-- [ ] Supprimer la page d'identification / Lisa+ Paul. 14/16
-- [ ]  Marlène : combiner des et/ou dans le conditionnel 16/16
-- [ ]  ETQ usager, permettre d'ajouter un commentaire lié à un souci dans la complétude / Simon  / Eric 16/16
-- [ ]  Mieux suivre la création des démarches  : Christophe  14/16
-- [ ]  Redouane : : ETQ admin que je puisse voir les démarches de mon organisation. 16/16
-- [ ]  Annuaire : Mieux orienter les usagers  16/16
+- [ ] ETQ Admin Nouveau champ tableau : 15/16.
+- [ ] ETQ Usager Améliorer l'UX d'identification des UX (1ère page). 14/16.
+- [ ] ETQ Admin Combiner des et/ou dans le conditionnel 16/16.
+- [ ] ETQ usager, permettre d'ajouter un commentaire lié à un souci dans la complétude / Simon  / Eric 16/16
+- [ ] ETQ admin je veux mieux voir les démarches de mon organisation. 16/16
+- [ ] ETQ usager, je veux mieux retrouver ma démarche  16/16
+- [ ] Cadrer et explorer le DLNUF interne.
+- [ ] Mieux suivre la création des démarches  14/16
+
 ---
 - [ ] Conditionnel sur les section : en cours, deux propositions d'implem, des cerveaux sont dessus
 - [ ] ETQ instructeur, je peux modifier le dossier d'un usager
