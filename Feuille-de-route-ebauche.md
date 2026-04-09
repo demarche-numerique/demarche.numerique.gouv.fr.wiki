@@ -32,11 +32,12 @@
 - [ ] [ETQ usager, personnalisation de la liste des dossiers (SIRET, nom de l'entreprise etc..)]
 - [ ] [ETQ Administrateur, je veux conditionner sur les colonnes d un champ complexe (ex: SIRET)](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11435)	6
 
-# important 
+# important
 - [ ] instructeur: ETQ instructeur, sur la page Dossier, je peux voir tous les autres dossiers déposés par ce demandeur
 - [ ] support: ETQ instructeur, je veux pouvoir modifier le propriétaire du dossier
 - [ ] usager: espace usager: evolution
 - [ ] support: ETQ instructeur je peux envoyer plusieurs dossiers en masse à un (ou plusieurs ?) autre(s) instructeur(s)
+- [ ] ETQ admin je veux configurer des acteurs à notifier durant l'instruction.
 
 # Questions structurantes en attente financements
 - [ ] routage granularité des communes à clarifier auprès des acteurs intéressés DGFIP, DILA, DGE
@@ -45,23 +46,18 @@
 
 
 
-
-
 # Frigo/Glaciale/Cold storage
--> Critères éligibilité - Kevin
--> Prise en main de l'API graphql et découvrabilité : Colin / Mathieu 11/16
-
+- [ ] Ne pas remplacer les pièces jointes à l'ajout de pièces dans la messagerie (voir avec le nouveau composant d'upload)
+- [ ]  Critères éligibilité aide à l'instruction - Kevin
+- [ ]  Prise en main de l'API graphql et découvrabilité : Colin / Mathieu 11/16
 - [ ] support: sur des grosses démarches, aiguiller le support crisp sur les administrations
 - [ ] [ETQ admin je peux paramétrer les champs sous forme de grille](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/8256)	11
 - [ ] [ETQ admin je peux paramétrer les champs sous forme de tableaux]
 - [x] remontée de données via API ;
   - [ ] metriques de success du champ referentiel externe
   - [ ] introspection des API entreprise/particulier afin de gerer le flux des nouveaux endpoints
-- [ ] DNLUF interne (retrouver et ressugerer de la saisie usager entre dossier)
-   - [ ] quid d'agent connect, 30% sont des démarches internes
 - [ ] Personnaliser les ids des dossiers : a reconduire, encore et encore (il a fait des petits)
 (https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11327)	9 : en cours
-- [ ] Ne pas remplacer les pièces jointes à l'ajout de pièces dans la messagerie (voir avec le nouveau composant d'upload)
 - [ ] [ETQ instructeur, je souhaite que le retour a la ligne soit respecté dans : le message d'inéligibilité, motivation et avis externe](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11326)	100
   - [ ] verifier sur le sujet des attestations
 - [ ] [ETQ instructeur je veux connaitre la date de publication de la démarche](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11323)
