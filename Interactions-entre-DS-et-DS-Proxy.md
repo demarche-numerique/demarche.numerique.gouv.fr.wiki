@@ -10,12 +10,12 @@ sequenceDiagram
     participant R as rails_app
     participant D as ds_proxy
     participant O as OVH bucket
-    C->>R: POST dev.dn.gouv.fr/active_storage/direct_uploads
+    C->>R: POST<br/>dev.dn.gouv.fr/active_storage/direct_uploads
     R-->>C: URL openstack (/v1/AUTH)
-    C->>D: OPTIONS qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
+    C->>D: OPTIONS<br/>qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
     D->>O: OPTIONS object_desc
     O-->>C: response
-    C->>D: PUT qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
+    C->>D: PUT<br/>qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
     D->>D: encrypt
     D->>O: PUT object_desc
     O-->>C: response
@@ -31,9 +31,9 @@ sequenceDiagram
     participant R as rails_app
     participant D as ds_proxy
     participant O as OVH bucket
-    C->>R: GET dev.dn.gouv.fr/attachments/xxx?signed_id=yyy
-    R->>C: GET qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
-    C->>D: GET qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
+    C->>R: GET<br/>dev.dn.gouv.fr/attachments/xxx?signed_id=yyy
+    R->>C: GET<br/>qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
+    C->>D: GET<br/>qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
     D->>O: GET object_desc
     O-->>D: response (encrypted)
     D->>D: decrypt
@@ -47,10 +47,10 @@ sequenceDiagram
     participant R as rails_app
     participant D as ds_proxy
     participant O as OVH bucket
-    C->>R: DELETE dev.dn.gouv.fr/attachments/xxx?signed_id=yyy
+    C->>R: DELETE<br/>dev.dn.gouv.fr/attachments/xxx?signed_id=yyy
     R-->>C: response 200
     R->>R: active storage DelayedPurgeJob
-    R->>D: DELETE qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
-    D->>O: DELETE qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
+    R->>D: header(X-Delete-At: x days) <br/> qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
+    D->>O: header(X-Delete-At: x days) <br/> qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
     O-->>R: response 200
 ```
