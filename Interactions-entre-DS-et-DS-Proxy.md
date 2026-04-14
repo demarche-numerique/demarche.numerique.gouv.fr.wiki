@@ -11,15 +11,15 @@ sequenceDiagram
     participant R as rails_app
     participant D as ds_proxy
     participant O as OVH bucket
-    C->>H: POST dev.ds.fr/active_storage/direct_uploads
-    H->>R: POST dev.ds.fr/active_storage/direct_uploads
+    C->>H: POST dev.dn.gouv.fr/active_storage/direct_uploads
+    H->>R: POST dev.dn.gouv.fr/active_storage/direct_uploads
     R-->>C: URL openstack (/v1/AUTH)
-    C->>H: OPTIONS qa.ds.fr/v1/AUTH_xxx/object_desc
-    H->>D: OPTIONS qa.ds.fr/v1/AUTH_xxx/object_desc
+    C->>H: OPTIONS qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
+    H->>D: OPTIONS qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
     D->>O: OPTIONS object_desc
     O-->>C: response
-    C->>H: PUT qa.ds.fr/v1/AUTH_xxx/object_desc
-    H->>D: PUT qa.ds.fr/v1/AUTH_xxx/object_desc
+    C->>H: PUT qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
+    H->>D: PUT qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
     D->>D: encrypt
     D->>O: PUT object_desc
     O-->>C: response
@@ -35,9 +35,9 @@ sequenceDiagram
     participant R as rails_app
     participant D as ds_proxy
     participant O as OVH bucket
-    C->>R: GET dev.ds.fr/attachments/xxx?signed_id=yyy
-    R->>C: GET qa.ds.fr/v1/AUTH_xxx/object_desc
-    C->>D: GET qa.ds.fr/v1/AUTH_xxx/object_desc
+    C->>R: GET dev.dn.gouv.fr/attachments/xxx?signed_id=yyy
+    R->>C: GET qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
+    C->>D: GET qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
     D->>O: GET object_desc
     O-->>D: response (encrypted)
     D->>D: decrypt
@@ -52,13 +52,13 @@ sequenceDiagram
     participant R as rails_app
     participant D as ds_proxy
     participant O as OVH bucket
-    C->>H: DELETE dev.ds.fr/attachments/xxx?signed_id=yyy
-    H->>R: DELETE dev.ds.fr/attachments/xxx?signed_id=yyy
+    C->>H: DELETE dev.dn.gouv.fr/attachments/xxx?signed_id=yyy
+    H->>R: DELETE dev.dn.gouv.fr/attachments/xxx?signed_id=yyy
     R-->>C: response 200
     R->>R: active storage DelayedPurgeJob
-    R->>H: DELETE qa.ds.fr/v1/AUTH_xxx/object_desc
-    H->>D: DELETE qa.ds.fr/v1/AUTH_xxx/object_desc
-    D->>O: DELETE qa.ds.fr/v1/AUTH_xxx/object_desc
+    R->>H: DELETE qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
+    H->>D: DELETE qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
+    D->>O: DELETE qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
     O-->>H: response 200
     H-->>R: response 200
 ```
