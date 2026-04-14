@@ -41,11 +41,10 @@ sequenceDiagram
     R->>C: GET qa.ds.fr/v1/AUTH_xxx/object_desc
     C->>D: GET qa.ds.fr/v1/AUTH_xxx/object_desc
     D->>O: GET object_desc
-    O-->>H: response (encrypted)
-    H-->>D: response (encrypted)
+    O-->>D: response (encrypted)
     D->>D: decrypt
-    D-->>H: response (uncrypted)
-    H-->>R: response (uncrypted)
+    D-->>H: response (clear)
+    H-->>R: response (clear)
     R-->>C: response
 ```
 ## Suppression d'une PJ
