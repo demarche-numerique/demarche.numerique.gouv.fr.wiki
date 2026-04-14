@@ -37,8 +37,8 @@ sequenceDiagram
     participant D as ds_proxy
     participant O as OVH bucket
     C->>H: GET dev.ds.fr/attachments/xxx?signed_id=yyy
-    H->>R: GET dev.ds.fr/attachments/xxx?signed_id=yyy
-    R->>H: GET qa.ds.fr/v1/AUTH_xxx/object_desc
+    C->>R: GET dev.ds.fr/attachments/xxx?signed_id=yyy
+    R->>C: GET qa.ds.fr/v1/AUTH_xxx/object_desc
     H->>D: GET qa.ds.fr/v1/AUTH_xxx/object_desc
     D->>O: GET object_desc
     O-->>H: response (encrypted)
