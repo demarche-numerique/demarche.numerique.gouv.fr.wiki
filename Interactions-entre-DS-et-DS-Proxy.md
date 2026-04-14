@@ -7,19 +7,15 @@ Au boot de l'app, ou à la première requête (à vérifier), chaque processus r
 ```mermaid
 sequenceDiagram
     participant C as client
-    participant H as haproxy
     participant R as rails_app
     participant D as ds_proxy
     participant O as OVH bucket
-    C->>H: POST dev.dn.gouv.fr/active_storage/direct_uploads
-    H->>R: POST dev.dn.gouv.fr/active_storage/direct_uploads
+    C->>R: POST dev.dn.gouv.fr/active_storage/direct_uploads
     R-->>C: URL openstack (/v1/AUTH)
-    C->>H: OPTIONS qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
-    H->>D: OPTIONS qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
+    C->>D: OPTIONS qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
     D->>O: OPTIONS object_desc
     O-->>C: response
-    C->>H: PUT qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
-    H->>D: PUT qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
+    C->>D: PUT qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
     D->>D: encrypt
     D->>O: PUT object_desc
     O-->>C: response
@@ -48,17 +44,13 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     participant C as client
-    participant H as haproxy
     participant R as rails_app
     participant D as ds_proxy
     participant O as OVH bucket
-    C->>H: DELETE dev.dn.gouv.fr/attachments/xxx?signed_id=yyy
-    H->>R: DELETE dev.dn.gouv.fr/attachments/xxx?signed_id=yyy
+    C->>R: DELETE dev.dn.gouv.fr/attachments/xxx?signed_id=yyy
     R-->>C: response 200
     R->>R: active storage DelayedPurgeJob
-    R->>H: DELETE qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
-    H->>D: DELETE qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
+    R->>D: DELETE qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
     D->>O: DELETE qa.dn.gouv.fr/v1/AUTH_xxx/object_desc
-    O-->>H: response 200
-    H-->>R: response 200
+    O-->>R: response 200
 ```
