@@ -32,7 +32,6 @@ sequenceDiagram
 ```mermaid
 sequenceDiagram
     participant C as client
-    participant H as haproxy
     participant R as rails_app
     participant D as ds_proxy
     participant O as OVH bucket
@@ -43,9 +42,7 @@ sequenceDiagram
     D->>O: GET object_desc
     O-->>D: response (encrypted)
     D->>D: decrypt
-    D-->>H: response (clear)
-    H-->>R: response (clear)
-    R-->>C: response
+    D-->>C: response (clear)
 ```
 ## Suppression d'une PJ
 
