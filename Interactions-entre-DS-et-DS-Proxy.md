@@ -35,7 +35,6 @@ sequenceDiagram
     participant R as rails_app
     participant D as ds_proxy
     participant O as OVH bucket
-    C->>H: GET dev.ds.fr/attachments/xxx?signed_id=yyy
     C->>R: GET dev.ds.fr/attachments/xxx?signed_id=yyy
     R->>C: GET qa.ds.fr/v1/AUTH_xxx/object_desc
     C->>D: GET qa.ds.fr/v1/AUTH_xxx/object_desc
