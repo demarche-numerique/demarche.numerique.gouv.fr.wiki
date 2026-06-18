@@ -12,7 +12,7 @@
 - [x] Référentiel Parcelles Graphique
 - [x] [Valider les annotations privées lors de l'instruction des dossiers](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11432)	
 - [ ] Intégration GRIST
-- [ ] Connexion AMI
+- [x] Connexion AMI
 - [ ] Sécu : Amélioration de la résilience (2nde zone).
 
 -----
