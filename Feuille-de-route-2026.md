@@ -76,7 +76,7 @@
 - [ ] ETQ instructeur, je peux visualiser les PJs dès le tableau-liste des dossiers
 - [ ] ETQ instructeur, je peux redimensionner les colonnes du tableau-liste des dossiers (les données sont tronquées si ça dépasse)
 - [ ] ETQ administrateur – on ne propose plus les types de champs « Civilité » et « Oui/Non »
-- [ ] ETQ administrateur, je peux personnaliser en masse les informations de contact par groupe de routage
+- [x] ETQ administrateur, je peux personnaliser en masse les informations de contact par groupe de routage
 - [ ] [ETQ administrateur, je peux adapter le logo de l'attestation par groupe d'instructeur](https://github.com/demarches-simplifiees/demarches-simplifiees.fr/issues/11320)	6
 
 
